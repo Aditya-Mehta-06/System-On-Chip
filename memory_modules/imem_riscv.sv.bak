@@ -1,0 +1,11 @@
+module imem_riscv
+(
+    input logic [31:0] imem_addr,
+    output  logic [31:0] imem_rdata
+);
+
+    logic [31:0] imem [0:255];
+
+    assign imem_rdata  = imem[imem_addr[9:2]];
+
+endmodule
