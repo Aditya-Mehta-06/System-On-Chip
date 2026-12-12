@@ -1,0 +1,1750 @@
+Using Liberty: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+1. Executing SLANG frontend.
+Top level design units:
+    axi_lite_interconnect_wrap
+
+
+Build succeeded: 0 errors, 0 warnings
+
+1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$280'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$275'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$266'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$262'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$195'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$178'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$156'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$153'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$146'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$120'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$74'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$66'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$54'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$51'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$44'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$18'.
+Cleaned up 16 empty switches.
+
+1.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $280 in module axi_lite_interconnect_wrap.
+Marked 1 switch rules as full_case in process $275 in module axi_lite_interconnect_wrap.
+Marked 3 switch rules as full_case in process $266 in module axi_lite_interconnect_wrap.
+Marked 1 switch rules as full_case in process $262 in module axi_lite_interconnect_wrap.
+Marked 24 switch rules as full_case in process $195 in module axi_lite_interconnect_wrap.
+Marked 3 switch rules as full_case in process $178 in module axi_lite_interconnect_wrap.
+Marked 7 switch rules as full_case in process $156 in module axi_lite_interconnect_wrap.
+Marked 1 switch rules as full_case in process $153 in module axi_lite_interconnect_wrap.
+Marked 7 switch rules as full_case in process $146 in module axi_lite_interconnect_wrap.
+Marked 5 switch rules as full_case in process $120 in module axi_lite_interconnect_wrap.
+Removed 3 dead cases from process $74 in module axi_lite_interconnect_wrap.
+Marked 16 switch rules as full_case in process $74 in module axi_lite_interconnect_wrap.
+Removed 1 dead cases from process $66 in module axi_lite_interconnect_wrap.
+Marked 3 switch rules as full_case in process $66 in module axi_lite_interconnect_wrap.
+Marked 2 switch rules as full_case in process $54 in module axi_lite_interconnect_wrap.
+Marked 1 switch rules as full_case in process $51 in module axi_lite_interconnect_wrap.
+Marked 7 switch rules as full_case in process $44 in module axi_lite_interconnect_wrap.
+Marked 5 switch rules as full_case in process $18 in module axi_lite_interconnect_wrap.
+Removed a total of 4 dead cases.
+
+1.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 71 redundant assignments.
+Promoted 0 assignments to connections.
+
+1.4. Executing PROC_INIT pass (extract init attributes).
+
+1.5. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~104 debug messages>
+
+1.6. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\axi_lite_interconnect_wrap.$280'.
+     1/6: $u_dut.u_error_slave.w_seen_next$289
+     2/6: $u_dut.u_error_slave.b_resp_next$288
+     3/6: $u_dut.u_error_slave.aw_seen_next$287
+     4/6: $u_dut.u_error_slave.b_resp_next$292
+     5/6: $u_dut.u_error_slave.w_seen_next$291
+     6/6: $u_dut.u_error_slave.aw_seen_next$290
+Creating decoders for process `\axi_lite_interconnect_wrap.$275'.
+     1/3: $u_dut.u_error_slave.b_resp_reg$279
+     2/3: $u_dut.u_error_slave.w_seen$278
+     3/3: $u_dut.u_error_slave.aw_seen$277
+Creating decoders for process `\axi_lite_interconnect_wrap.$266'.
+     1/4: $u_dut.u_error_slave.r_resp_next$271
+     2/4: $u_dut.u_error_slave.r_valid_next$270
+     3/4: $u_dut.u_error_slave.r_resp_next$273
+     4/4: $u_dut.u_error_slave.r_valid_next$272
+Creating decoders for process `\axi_lite_interconnect_wrap.$262'.
+     1/2: $u_dut.u_error_slave.r_resp_reg$265
+     2/2: $u_dut.u_error_slave.r_valid_reg$264
+Creating decoders for process `\axi_lite_interconnect_wrap.$195'.
+     1/72: $u_dut.write_if.out[150]$247
+     2/72: $u_dut.write_if.out[76]$246
+     3/72: $u_dut.write_if.out[2]$245
+     4/72: $u_dut.u_write_path.sel_bready$242
+     5/72: $u_dut.write_if.out[231:229]$244
+     6/72: $u_dut.write_if.out[226:224]$243
+     7/72: $u_dut.u_write_path.sel_bvalid$241
+     8/72: $u_dut.u_write_path.sel_bresp$240
+     9/72: $u_dut.u_write_path.next_state$239
+    10/72: $u_dut.write_if.out$260 [233:232]
+    11/72: $u_dut.write_if.out$260 [231:229]
+    12/72: $u_dut.write_if.out$260 [228:227]
+    13/72: $u_dut.write_if.out$260 [226:224]
+    14/72: $u_dut.write_if.out$260 [223:151]
+    15/72: $u_dut.write_if.out$260 [150]
+    16/72: $u_dut.write_if.out$260 [149:77]
+    17/72: $u_dut.write_if.out$260 [76]
+    18/72: $u_dut.write_if.out$260 [75:3]
+    19/72: $u_dut.write_if.out$260 [2]
+    20/72: $u_dut.write_if.out$260 [1:0]
+    21/72: $u_dut.write_if.out[227]$228
+    22/72: $u_dut.u_write_path.sel_wready$224
+    23/72: $u_dut.write_if.out[187:151]$227
+    24/72: $u_dut.write_if.out[113:77]$226
+    25/72: $u_dut.write_if.out[39:3]$225
+    26/72: $u_dut.u_write_path.sel_wvalid$223
+    27/72: $u_dut.u_write_path.sel_wstrb$222
+    28/72: $u_dut.u_write_path.sel_wdata$221
+    29/72: $u_dut.write_if.out[232]$238
+    30/72: $u_dut.write_if.out[227]$237
+    31/72: $u_dut.write_if.out[187:151]$236
+    32/72: $u_dut.write_if.out[113:77]$235
+    33/72: $u_dut.write_if.out[39:3]$234
+    34/72: $u_dut.u_write_path.sel_wready$233
+    35/72: $u_dut.u_write_path.sel_wvalid$232
+    36/72: $u_dut.u_write_path.sel_wstrb$231
+    37/72: $u_dut.u_write_path.sel_wdata$230
+    38/72: $u_dut.write_if.out[233]$209
+    39/72: $u_dut.write_if.out[228]$208
+    40/72: $u_dut.u_write_path.sel_awready$203
+    41/72: $u_dut.write_if.out[223:188]$207
+    42/72: $u_dut.write_if.out[149:114]$206
+    43/72: $u_dut.write_if.out[75:40]$205
+    44/72: $u_dut.write_if.out[1:0]$204
+    45/72: $u_dut.u_write_path.sel_awvalid$202
+    46/72: $u_dut.u_write_path.sel_awprot$201
+    47/72: $u_dut.u_write_path.sel_awaddr$200
+    48/72: $u_dut.write_if.out[233]$219
+    49/72: $u_dut.write_if.out[228]$218
+    50/72: $u_dut.write_if.out[223:188]$217
+    51/72: $u_dut.write_if.out[149:114]$216
+    52/72: $u_dut.write_if.out[75:40]$215
+    53/72: $u_dut.write_if.out[1:0]$214
+    54/72: $u_dut.u_write_path.sel_awready$213
+    55/72: $u_dut.u_write_path.sel_awvalid$212
+    56/72: $u_dut.u_write_path.sel_awprot$211
+    57/72: $u_dut.u_write_path.sel_awaddr$210
+    58/72: $u_dut.u_write_path.next_state$198
+    59/72: $u_dut.u_write_path.next_state$248
+    60/72: $u_dut.u_write_path.next_state$196
+    61/72: $u_dut.write_if.out[232]$229
+    62/72: $u_dut.u_write_path.sel_bready$259
+    63/72: $u_dut.u_write_path.sel_bvalid$258
+    64/72: $u_dut.u_write_path.sel_wready$257
+    65/72: $u_dut.u_write_path.sel_wvalid$256
+    66/72: $u_dut.u_write_path.sel_awready$255
+    67/72: $u_dut.u_write_path.sel_awvalid$254
+    68/72: $u_dut.u_write_path.sel_bresp$253
+    69/72: $u_dut.u_write_path.sel_wstrb$252
+    70/72: $u_dut.u_write_path.sel_awprot$251
+    71/72: $u_dut.u_write_path.sel_wdata$250
+    72/72: $u_dut.u_write_path.sel_awaddr$249
+Creating decoders for process `\axi_lite_interconnect_wrap.$178'.
+     1/6: $u_dut.u_write_path.sel_s_bvalid$184
+     2/6: $u_dut.u_write_path.sel_s_wready$183
+     3/6: $u_dut.u_write_path.sel_s_awready$182
+     4/6: $u_dut.u_write_path.sel_m_bready$181
+     5/6: $u_dut.u_write_path.sel_m_wvalid$180
+     6/6: $u_dut.u_write_path.sel_m_awvalid$179
+Creating decoders for process `\axi_lite_interconnect_wrap.$156'.
+     1/18: $u_dut.u_write_path.w_done_reg$164
+     2/18: $u_dut.u_write_path.aw_done_reg$163
+     3/18: $u_dut.u_write_path.w_done_reg$166
+     4/18: $u_dut.u_write_path.aw_done_reg$165
+     5/18: $u_dut.u_write_path.w_done_reg$171
+     6/18: $u_dut.u_write_path.aw_done_reg$170
+     7/18: $u_dut.u_write_path.err_resp_reg$161
+     8/18: $u_dut.u_write_path.active_slave_reg$160
+     9/18: $u_dut.u_write_path.active_master_reg$159
+    10/18: $u_dut.u_write_path.err_resp_reg$169
+    11/18: $u_dut.u_write_path.active_slave_reg$168
+    12/18: $u_dut.u_write_path.active_master_reg$167
+    13/18: $u_dut.u_write_path.w_done_reg$177
+    14/18: $u_dut.u_write_path.aw_done_reg$176
+    15/18: $u_dut.u_write_path.err_resp_reg$175
+    16/18: $u_dut.u_write_path.active_slave_reg$174
+    17/18: $u_dut.u_write_path.active_master_reg$173
+    18/18: $u_dut.u_write_path.present_state$172
+Creating decoders for process `\axi_lite_interconnect_wrap.$153'.
+     1/1: $u_dut.u_write_path.dec_addr_in$154
+Creating decoders for process `\axi_lite_interconnect_wrap.$146'.
+     1/4: $u_dut.u_write_path.addr_decoder_if.out$149
+     2/4: $u_dut.u_write_path.addr_decoder_if.out$150
+     3/4: $u_dut.u_write_path.addr_decoder_if.out$151
+     4/4: $u_dut.u_write_path.addr_decoder_if.out$148
+Creating decoders for process `\axi_lite_interconnect_wrap.$120'.
+     1/3: $u_dut.u_write_path.arbiter_if.out$130
+     2/3: $u_dut.u_write_path.arbiter_if.out$131
+     3/3: $u_dut.u_write_path.arbiter_if.out$132
+Creating decoders for process `\axi_lite_interconnect_wrap.$74'.
+     1/50: $u_dut.read_if.out[113]$100
+     2/50: $u_dut.read_if.out[76]$99
+     3/50: $u_dut.read_if.out[39]$98
+     4/50: $u_dut.read_if.out[2]$97
+     5/50: $u_dut.u_read_path.sel_rready$96
+     6/50: $u_dut.read_if.out[256:222]$95
+     7/50: $u_dut.read_if.out[220:186]$94
+     8/50: $u_dut.read_if.out[184:150]$93
+     9/50: $u_dut.u_read_path.sel_rvalid$92
+    10/50: $u_dut.u_read_path.sel_rresp$91
+    11/50: $u_dut.u_read_path.sel_rdata$90
+    12/50: $u_dut.u_read_path.next_state$89
+    13/50: $u_dut.read_if.out$101 [257]
+    14/50: $u_dut.read_if.out$101 [256:222]
+    15/50: $u_dut.read_if.out$101 [221]
+    16/50: $u_dut.read_if.out$101 [220:186]
+    17/50: $u_dut.read_if.out$101 [185]
+    18/50: $u_dut.read_if.out$101 [184:150]
+    19/50: $u_dut.read_if.out$101 [149:114]
+    20/50: $u_dut.read_if.out$101 [113]
+    21/50: $u_dut.read_if.out$101 [112:77]
+    22/50: $u_dut.read_if.out$101 [76]
+    23/50: $u_dut.read_if.out$101 [75:40]
+    24/50: $u_dut.read_if.out$101 [39]
+    25/50: $u_dut.read_if.out$101 [38:3]
+    26/50: $u_dut.read_if.out$101 [2]
+    27/50: $u_dut.read_if.out$101 [1:0]
+    28/50: $u_dut.read_if.out[221]$87
+    29/50: $u_dut.read_if.out[185]$86
+    30/50: $u_dut.u_read_path.sel_arready$85
+    31/50: $u_dut.read_if.out[149:114]$84
+    32/50: $u_dut.read_if.out[112:77]$83
+    33/50: $u_dut.read_if.out[75:40]$82
+    34/50: $u_dut.read_if.out[38:3]$81
+    35/50: $u_dut.read_if.out[1:0]$80
+    36/50: $u_dut.u_read_path.sel_arvalid$79
+    37/50: $u_dut.u_read_path.sel_arprot$78
+    38/50: $u_dut.u_read_path.sel_araddr$77
+    39/50: $u_dut.u_read_path.next_state$76
+    40/50: $u_dut.u_read_path.next_state$102
+    41/50: $u_dut.u_read_path.next_state$75
+    42/50: $u_dut.u_read_path.sel_rready$110
+    43/50: $u_dut.u_read_path.sel_rvalid$109
+    44/50: $u_dut.u_read_path.sel_arready$108
+    45/50: $u_dut.u_read_path.sel_arvalid$107
+    46/50: $u_dut.u_read_path.sel_rresp$106
+    47/50: $u_dut.u_read_path.sel_arprot$105
+    48/50: $u_dut.u_read_path.sel_rdata$104
+    49/50: $u_dut.u_read_path.sel_araddr$103
+    50/50: $u_dut.read_if.out[257]$88
+Creating decoders for process `\axi_lite_interconnect_wrap.$66'.
+     1/4: $u_dut.u_read_path.sel_s_rvalid$70
+     2/4: $u_dut.u_read_path.sel_s_arready$69
+     3/4: $u_dut.u_read_path.sel_m_rready$68
+     4/4: $u_dut.u_read_path.sel_m_arvalid$67
+Creating decoders for process `\axi_lite_interconnect_wrap.$54'.
+     1/7: $u_dut.u_read_path.err_resp_reg$61
+     2/7: $u_dut.u_read_path.active_slave_reg$60
+     3/7: $u_dut.u_read_path.active_master_reg$59
+     4/7: $u_dut.u_read_path.err_resp_reg$65
+     5/7: $u_dut.u_read_path.active_slave_reg$64
+     6/7: $u_dut.u_read_path.active_master_reg$63
+     7/7: $u_dut.u_read_path.present_state$62
+Creating decoders for process `\axi_lite_interconnect_wrap.$51'.
+     1/1: $u_dut.u_read_path.dec_addr_in$52
+Creating decoders for process `\axi_lite_interconnect_wrap.$44'.
+     1/4: $u_dut.u_read_path.addr_decoder_if.out$47
+     2/4: $u_dut.u_read_path.addr_decoder_if.out$48
+     3/4: $u_dut.u_read_path.addr_decoder_if.out$49
+     4/4: $u_dut.u_read_path.addr_decoder_if.out$46
+Creating decoders for process `\axi_lite_interconnect_wrap.$18'.
+     1/3: $u_dut.u_read_path.arbiter_if.out$28
+     2/3: $u_dut.u_read_path.arbiter_if.out$29
+     3/3: $u_dut.u_read_path.arbiter_if.out$30
+
+1.7. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `\axi_lite_interconnect_wrap.$280'.
+Removing empty process `axi_lite_interconnect_wrap.$280'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$275'.
+Removing empty process `axi_lite_interconnect_wrap.$275'.
+Found and cleaned up 3 empty switches in `\axi_lite_interconnect_wrap.$266'.
+Removing empty process `axi_lite_interconnect_wrap.$266'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$262'.
+Removing empty process `axi_lite_interconnect_wrap.$262'.
+Found and cleaned up 29 empty switches in `\axi_lite_interconnect_wrap.$195'.
+Removing empty process `axi_lite_interconnect_wrap.$195'.
+Found and cleaned up 3 empty switches in `\axi_lite_interconnect_wrap.$178'.
+Removing empty process `axi_lite_interconnect_wrap.$178'.
+Found and cleaned up 11 empty switches in `\axi_lite_interconnect_wrap.$156'.
+Removing empty process `axi_lite_interconnect_wrap.$156'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$153'.
+Removing empty process `axi_lite_interconnect_wrap.$153'.
+Found and cleaned up 7 empty switches in `\axi_lite_interconnect_wrap.$146'.
+Removing empty process `axi_lite_interconnect_wrap.$146'.
+Found and cleaned up 5 empty switches in `\axi_lite_interconnect_wrap.$120'.
+Removing empty process `axi_lite_interconnect_wrap.$120'.
+Found and cleaned up 19 empty switches in `\axi_lite_interconnect_wrap.$74'.
+Removing empty process `axi_lite_interconnect_wrap.$74'.
+Found and cleaned up 3 empty switches in `\axi_lite_interconnect_wrap.$66'.
+Removing empty process `axi_lite_interconnect_wrap.$66'.
+Found and cleaned up 3 empty switches in `\axi_lite_interconnect_wrap.$54'.
+Removing empty process `axi_lite_interconnect_wrap.$54'.
+Found and cleaned up 1 empty switch in `\axi_lite_interconnect_wrap.$51'.
+Removing empty process `axi_lite_interconnect_wrap.$51'.
+Found and cleaned up 7 empty switches in `\axi_lite_interconnect_wrap.$44'.
+Removing empty process `axi_lite_interconnect_wrap.$44'.
+Found and cleaned up 5 empty switches in `\axi_lite_interconnect_wrap.$18'.
+Removing empty process `axi_lite_interconnect_wrap.$18'.
+Cleaned up 104 empty switches.
+
+1.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+Couldn't topologically sort cells, optimizing module axi_lite_interconnect_wrap may take a longer time.
+Couldn't topologically sort cells, optimizing module axi_lite_interconnect_wrap may take a longer time.
+Couldn't topologically sort cells, optimizing module axi_lite_interconnect_wrap may take a longer time.
+<suppressed ~130 debug messages>
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \axi_lite_interconnect_wrap
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \axi_lite_interconnect_wrap
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+Couldn't topologically sort cells, optimizing module axi_lite_interconnect_wrap may take a longer time.
+
+2.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+Couldn't topologically sort cells, optimizing module axi_lite_interconnect_wrap may take a longer time.
+Couldn't topologically sort cells, optimizing module axi_lite_interconnect_wrap may take a longer time.
+
+2.4. Executing CHECK pass (checking for obvious problems).
+Checking module axi_lite_interconnect_wrap...
+Found and reported 0 problems.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 70 unused cells and 478 unused wires.
+<suppressed ~241 debug messages>
+
+2.6. Executing OPT pass (performing simple optimizations).
+
+2.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+<suppressed ~5 debug messages>
+
+2.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 567 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 367 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+<suppressed ~600 debug messages>
+Removed a total of 200 cells.
+
+2.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$271.
+    dead port 2/2 on $mux $procmux$830.
+    dead port 2/2 on $mux $procmux$263.
+    dead port 1/2 on $mux $procmux$261.
+    dead port 2/2 on $mux $procmux$253.
+    dead port 2/2 on $mux $procmux$836.
+    dead port 1/2 on $mux $procmux$251.
+    dead port 2/2 on $mux $procmux$243.
+    dead port 1/2 on $mux $procmux$241.
+    dead port 2/2 on $mux $procmux$694.
+    dead port 2/2 on $mux $procmux$233.
+    dead port 2/2 on $mux $procmux$552.
+    dead port 1/2 on $mux $procmux$231.
+    dead port 2/2 on $mux $procmux$223.
+    dead port 1/2 on $mux $procmux$550.
+    dead port 1/2 on $mux $procmux$221.
+    dead port 2/2 on $mux $procmux$212.
+    dead port 2/2 on $mux $procmux$691.
+    dead port 1/2 on $mux $procmux$210.
+    dead port 2/2 on $mux $procmux$541.
+    dead port 2/2 on $mux $procmux$200.
+    dead port 1/2 on $mux $procmux$198.
+    dead port 2/2 on $mux $procmux$686.
+    dead port 2/2 on $mux $procmux$189.
+    dead port 1/2 on $mux $procmux$187.
+    dead port 2/2 on $mux $procmux$526.
+    dead port 2/2 on $mux $procmux$844.
+    dead port 2/2 on $mux $procmux$678.
+    dead port 2/2 on $mux $procmux$853.
+    dead port 2/2 on $mux $procmux$670.
+    dead port 1/2 on $mux $procmux$667.
+    dead port 2/2 on $mux $procmux$129.
+    dead port 2/2 on $mux $procmux$861.
+    dead port 2/2 on $mux $procmux$124.
+    dead port 2/2 on $mux $procmux$661.
+    dead port 2/2 on $mux $procmux$488.
+    dead port 2/2 on $mux $procmux$116.
+    dead port 1/2 on $mux $procmux$658.
+    dead port 2/2 on $mux $procmux$480.
+    dead port 2/2 on $mux $procmux$108.
+    dead port 2/2 on $mux $procmux$472.
+    dead port 2/2 on $mux $procmux$101.
+    dead port 2/2 on $mux $procmux$652.
+    dead port 2/2 on $mux $procmux$93.
+    dead port 2/2 on $mux $procmux$464.
+    dead port 1/2 on $mux $procmux$649.
+    dead port 2/2 on $mux $procmux$86.
+    dead port 2/2 on $mux $procmux$456.
+    dead port 2/2 on $mux $procmux$646.
+    dead port 2/2 on $mux $procmux$79.
+    dead port 2/2 on $mux $procmux$448.
+    dead port 2/2 on $mux $procmux$71.
+    dead port 1/2 on $mux $procmux$48.
+    dead port 1/2 on $mux $procmux$42.
+    dead port 1/2 on $mux $procmux$15.
+    dead port 1/2 on $mux $procmux$10.
+    dead port 1/2 on $mux $procmux$5.
+    dead port 2/2 on $mux $procmux$1161.
+    dead port 2/2 on $mux $procmux$1156.
+    dead port 2/2 on $mux $procmux$1151.
+    dead port 2/2 on $mux $procmux$440.
+    dead port 2/2 on $mux $procmux$642.
+    dead port 1/2 on $mux $procmux$438.
+    dead port 1/2 on $mux $procmux$639.
+    dead port 2/2 on $mux $procmux$636.
+    dead port 2/2 on $mux $procmux$430.
+    dead port 1/2 on $mux $procmux$428.
+    dead port 2/2 on $mux $procmux$420.
+    dead port 2/2 on $mux $procmux$1126.
+    dead port 1/2 on $mux $procmux$418.
+    dead port 1/2 on $mux $procmux$765.
+    dead port 1/2 on $mux $procmux$768.
+    dead port 1/2 on $mux $procmux$775.
+    dead port 2/2 on $mux $procmux$786.
+    dead port 1/2 on $mux $procmux$792.
+    dead port 1/2 on $mux $procmux$795.
+    dead port 1/2 on $mux $procmux$802.
+    dead port 2/2 on $mux $procmux$1080.
+    dead port 2/2 on $mux $procmux$1065.
+    dead port 2/2 on $mux $procmux$410.
+    dead port 2/2 on $mux $procmux$1059.
+    dead port 2/2 on $mux $procmux$731.
+    dead port 1/2 on $mux $procmux$408.
+    dead port 2/2 on $mux $procmux$1050.
+    dead port 2/2 on $mux $procmux$400.
+    dead port 1/2 on $mux $procmux$398.
+    dead port 2/2 on $mux $procmux$1041.
+    dead port 2/2 on $mux $procmux$724.
+    dead port 2/2 on $mux $procmux$390.
+    dead port 1/2 on $mux $procmux$388.
+    dead port 2/2 on $mux $procmux$1032.
+    dead port 2/2 on $mux $procmux$1025.
+    dead port 2/2 on $mux $procmux$379.
+    dead port 2/2 on $mux $procmux$1018.
+    dead port 1/2 on $mux $procmux$377.
+    dead port 2/2 on $mux $procmux$1010.
+    dead port 2/2 on $mux $procmux$367.
+    dead port 2/2 on $mux $procmux$1001.
+    dead port 1/2 on $mux $procmux$365.
+    dead port 2/2 on $mux $procmux$991.
+    dead port 2/2 on $mux $procmux$717.
+    dead port 2/2 on $mux $procmux$356.
+    dead port 2/2 on $mux $procmux$710.
+    dead port 2/2 on $mux $procmux$982.
+    dead port 1/2 on $mux $procmux$354.
+    dead port 2/2 on $mux $procmux$884.
+    dead port 2/2 on $mux $procmux$707.
+    dead port 2/2 on $mux $procmux$346.
+    dead port 1/2 on $mux $procmux$344.
+    dead port 2/2 on $mux $procmux$974.
+    dead port 1/2 on $mux $procmux$1188.
+    dead port 1/2 on $mux $procmux$1191.
+    dead port 2/2 on $mux $procmux$868.
+    dead port 1/2 on $mux $procmux$1215.
+    dead port 1/2 on $mux $procmux$1218.
+    dead port 2/2 on $mux $procmux$815.
+    dead port 1/2 on $mux $procmux$1198.
+    dead port 2/2 on $mux $procmux$876.
+    dead port 2/2 on $mux $procmux$702.
+    dead port 2/2 on $mux $procmux$303.
+    dead port 2/2 on $mux $procmux$1209.
+    dead port 2/2 on $mux $procmux$823.
+    dead port 1/2 on $mux $procmux$1225.
+    dead port 2/2 on $mux $procmux$295.
+    dead port 2/2 on $mux $procmux$287.
+    dead port 2/2 on $mux $procmux$897.
+    dead port 2/2 on $mux $procmux$279.
+    dead port 2/2 on $mux $procmux$892.
+    dead port 2/2 on $mux $procmux$699.
+Removed 129 multiplexer ports.
+<suppressed ~537 debug messages>
+
+2.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 238 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 228 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+2.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 1 unused cells and 345 unused wires.
+<suppressed ~2 debug messages>
+
+2.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~264 debug messages>
+
+2.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 227 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 227 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~264 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 227 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $driver$u_dut.u_read_path.present_state ($dff) from module axi_lite_interconnect_wrap (D = \u_dut.u_read_path.next_state, Q = \u_dut.u_read_path.present_state, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1231 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_read_path.next_state, Q = \u_dut.u_read_path.present_state).
+Adding SRST signal on $driver$u_dut.u_read_path.active_master_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$1158_Y, Q = \u_dut.u_read_path.active_master_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1241 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_read_path.arbiter_if.out [1:0], Q = \u_dut.u_read_path.active_master_reg).
+Adding SRST signal on $driver$u_dut.u_read_path.active_slave_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$1153_Y, Q = \u_dut.u_read_path.active_slave_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1243 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_read_path.addr_decoder_if.out [3:2], Q = \u_dut.u_read_path.active_slave_reg).
+Adding SRST signal on $driver$u_dut.u_read_path.err_resp_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$1148_Y, Q = \u_dut.u_read_path.err_resp_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1245 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_read_path.addr_decoder_if.out [1:0], Q = \u_dut.u_read_path.err_resp_reg).
+Adding SRST signal on $driver$u_dut.u_write_path.present_state ($dff) from module axi_lite_interconnect_wrap (D = \u_dut.u_write_path.next_state, Q = \u_dut.u_write_path.present_state, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1247 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_write_path.next_state, Q = \u_dut.u_write_path.present_state).
+Adding SRST signal on $driver$u_dut.u_write_path.active_master_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$728_Y, Q = \u_dut.u_write_path.active_master_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1257 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_write_path.arbiter_if.out [1:0], Q = \u_dut.u_write_path.active_master_reg).
+Adding SRST signal on $driver$u_dut.u_write_path.active_slave_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$721_Y, Q = \u_dut.u_write_path.active_slave_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1261 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_write_path.addr_decoder_if.out [3:2], Q = \u_dut.u_write_path.active_slave_reg).
+Adding SRST signal on $driver$u_dut.u_write_path.err_resp_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$714_Y, Q = \u_dut.u_write_path.err_resp_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1265 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_write_path.addr_decoder_if.out [1:0], Q = \u_dut.u_write_path.err_resp_reg).
+Adding SRST signal on $driver$u_dut.u_write_path.aw_done_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$664_Y, Q = \u_dut.u_write_path.aw_done_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1269 ($sdff) from module axi_lite_interconnect_wrap (D = 1'1, Q = \u_dut.u_write_path.aw_done_reg).
+Adding SRST signal on $driver$u_dut.u_write_path.w_done_reg ($dff) from module axi_lite_interconnect_wrap (D = $procmux$655_Y, Q = \u_dut.u_write_path.w_done_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1277 ($sdff) from module axi_lite_interconnect_wrap (D = 1'1, Q = \u_dut.u_write_path.w_done_reg).
+Adding SRST signal on $driver$u_dut.u_error_slave.r_valid_reg ($dff) from module axi_lite_interconnect_wrap (D = \u_dut.u_error_slave.r_valid_next, Q = \u_dut.u_error_slave.r_valid_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1285 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_error_slave.r_valid_next, Q = \u_dut.u_error_slave.r_valid_reg).
+Adding SRST signal on $driver$u_dut.u_error_slave.r_resp_reg ($dff) from module axi_lite_interconnect_wrap (D = \u_dut.u_error_slave.r_resp_next, Q = \u_dut.u_error_slave.r_resp_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1289 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.u_error_slave.r_resp_next, Q = \u_dut.u_error_slave.r_resp_reg).
+Adding SRST signal on $driver$u_dut.u_error_slave.aw_seen ($dff) from module axi_lite_interconnect_wrap (D = $procmux$12_Y, Q = \u_dut.u_error_slave.aw_seen, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1293 ($sdff) from module axi_lite_interconnect_wrap (D = 1'1, Q = \u_dut.u_error_slave.aw_seen).
+Adding SRST signal on $driver$u_dut.u_error_slave.w_seen ($dff) from module axi_lite_interconnect_wrap (D = $procmux$2_Y, Q = \u_dut.u_error_slave.w_seen, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1299 ($sdff) from module axi_lite_interconnect_wrap (D = 1'1, Q = \u_dut.u_error_slave.w_seen).
+Adding SRST signal on $driver$u_dut.u_error_slave.b_resp_reg ($dff) from module axi_lite_interconnect_wrap (D = \u_dut.u_error_slave.b_resp_next, Q = \u_dut.u_error_slave.b_resp_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1305 ($sdff) from module axi_lite_interconnect_wrap (D = \u_dut.err_slave_if.in [3:2], Q = \u_dut.u_error_slave.b_resp_reg).
+
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 36 unused cells and 36 unused wires.
+<suppressed ~40 debug messages>
+
+2.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+<suppressed ~2 debug messages>
+
+2.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~206 debug messages>
+
+2.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 216 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 210 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 208 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+2.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~206 debug messages>
+
+2.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 208 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$auto$simple.cc:194:make_patterns_logic$1254 ($ne).
+Removed top 2 bits (of 16) from port B of cell axi_lite_interconnect_wrap.$37 ($eq).
+Removed top 1 bits (of 18) from port B of cell axi_lite_interconnect_wrap.$41 ($eq).
+Removed top 2 bits (of 16) from port B of cell axi_lite_interconnect_wrap.$139 ($eq).
+Removed top 1 bits (of 18) from port B of cell axi_lite_interconnect_wrap.$143 ($eq).
+Removed top 35 bits (of 73) from mux cell axi_lite_interconnect_wrap.$procmux$170 ($mux).
+Removed top 35 bits (of 36) from mux cell axi_lite_interconnect_wrap.$procmux$478 ($mux).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$553_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$620_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$631_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$759_CMP0 ($eq).
+Removed top 1 bits (of 4) from mux cell axi_lite_interconnect_wrap.$procmux$762 ($mux).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$822_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$842_CMP0 ($eq).
+Removed top 35 bits (of 36) from mux cell axi_lite_interconnect_wrap.$procmux$956 ($mux).
+Removed top 35 bits (of 36) from mux cell axi_lite_interconnect_wrap.$procmux$1023 ($mux).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$1127_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell axi_lite_interconnect_wrap.$procmux$1182_CMP0 ($eq).
+Removed top 1 bits (of 4) from mux cell axi_lite_interconnect_wrap.$procmux$1185 ($mux).
+Removed top 35 bits (of 36) from mux cell axi_lite_interconnect_wrap.$procmux$396 ($mux).
+Removed top 35 bits (of 36) from wire axi_lite_interconnect_wrap.$procmux$478_Y.
+Removed top 1 bits (of 4) from wire axi_lite_interconnect_wrap.$procmux$762_Y.
+Removed top 1 bits (of 4) from wire axi_lite_interconnect_wrap.$procmux$1185_Y.
+Removed top 35 bits (of 36) from wire axi_lite_interconnect_wrap.$procmux$1023_Y.
+Removed top 35 bits (of 36) from wire axi_lite_interconnect_wrap.$procmux$396_Y.
+
+2.9. Executing PEEPOPT pass (run peephole optimizers).
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+2.11. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module axi_lite_interconnect_wrap:
+  created 0 $alu and 0 $macc cells.
+
+2.12. Executing SHARE pass (SAT-based resource sharing).
+
+2.13. Executing OPT pass (performing simple optimizations).
+
+2.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 208 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~202 debug messages>
+
+2.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 208 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.13.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.14. Executing MEMORY pass.
+
+2.14.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.14.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.14.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.14.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.14.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.14.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.14.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.14.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.14.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.14.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.16. Executing OPT pass (performing simple optimizations).
+
+2.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+<suppressed ~49 debug messages>
+
+2.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 193 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.16.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+2.16.5. Finished fast OPT passes.
+
+2.17. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.18. Executing OPT pass (performing simple optimizations).
+
+2.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 193 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.18.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~142 debug messages>
+
+2.18.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+    Consolidated identical input bits for $mux cell $procmux$799:
+      Old ports: A=3'000, B=3'101, Y=$procmux$799_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$799_Y [0]
+      New connections: $procmux$799_Y [2:1] = { $procmux$799_Y [0] 1'0 }
+    New ctrl vector for $pmux cell $procmux$1069: { $procmux$1002_CMP $56y }
+    Consolidated identical input bits for $mux cell $procmux$762:
+      Old ports: A=3'111, B=3'000, Y=$auto$wreduce.cc:513:run$1312 [2:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:513:run$1312 [0]
+      New connections: $auto$wreduce.cc:513:run$1312 [2:1] = { $auto$wreduce.cc:513:run$1312 [0] $auto$wreduce.cc:513:run$1312 [0] }
+    Consolidated identical input bits for $mux cell $procmux$1185:
+      Old ports: A=3'111, B=3'000, Y=$auto$wreduce.cc:513:run$1313 [2:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:513:run$1313 [0]
+      New connections: $auto$wreduce.cc:513:run$1313 [2:1] = { $auto$wreduce.cc:513:run$1313 [0] $auto$wreduce.cc:513:run$1313 [0] }
+    New ctrl vector for $pmux cell $procmux$530: { $162y $158y }
+    Consolidated identical input bits for $mux cell $procmux$1212:
+      Old ports: A=3'000, B=3'110, Y=$procmux$1212_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$1212_Y [1]
+      New connections: { $procmux$1212_Y [2] $procmux$1212_Y [0] } = { $procmux$1212_Y [1] 1'0 }
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+    Consolidated identical input bits for $mux cell $procmux$772:
+      Old ports: A={ 1'1 $auto$wreduce.cc:513:run$1312 [2:0] }, B=4'0100, Y=$procmux$772_Y
+      New ports: A={ 1'1 $auto$wreduce.cc:513:run$1312 [0] $auto$wreduce.cc:513:run$1312 [0] }, B=3'010, Y={ $procmux$772_Y [3:2] $procmux$772_Y [0] }
+      New connections: $procmux$772_Y [1] = $procmux$772_Y [0]
+    Consolidated identical input bits for $mux cell $procmux$1195:
+      Old ports: A={ 1'1 $auto$wreduce.cc:513:run$1313 [2:0] }, B=4'0100, Y=$procmux$1195_Y
+      New ports: A={ 1'1 $auto$wreduce.cc:513:run$1313 [0] $auto$wreduce.cc:513:run$1313 [0] }, B=3'010, Y={ $procmux$1195_Y [3:2] $procmux$1195_Y [0] }
+      New connections: $procmux$1195_Y [1] = $procmux$1195_Y [0]
+    Consolidated identical input bits for $mux cell $procmux$806:
+      Old ports: A=$procmux$799_Y, B=3'100, Y=\u_dut.u_write_path.arbiter_if.out
+      New ports: A={ $procmux$799_Y [0] $procmux$799_Y [0] }, B=2'10, Y={ \u_dut.u_write_path.arbiter_if.out [2] \u_dut.u_write_path.arbiter_if.out [0] }
+      New connections: \u_dut.u_write_path.arbiter_if.out [1] = 1'0
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+    Consolidated identical input bits for $mux cell $procmux$1203:
+      Old ports: A=$procmux$1195_Y, B=4'0000, Y=\u_dut.u_read_path.addr_decoder_if.out
+      New ports: A={ $procmux$1195_Y [3:2] $procmux$1195_Y [0] }, B=3'000, Y={ \u_dut.u_read_path.addr_decoder_if.out [3:2] \u_dut.u_read_path.addr_decoder_if.out [0] }
+      New connections: \u_dut.u_read_path.addr_decoder_if.out [1] = \u_dut.u_read_path.addr_decoder_if.out [0]
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 10 changes.
+
+2.18.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 193 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.18.6. Executing OPT_SHARE pass.
+
+2.18.7. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$1258 ($sdffe) from module axi_lite_interconnect_wrap.
+
+2.18.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.18.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+<suppressed ~9 debug messages>
+
+2.18.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.18.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~138 debug messages>
+
+2.18.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.18.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 189 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.18.14. Executing OPT_SHARE pass.
+
+2.18.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+2.18.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.18.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.18.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \axi_lite_interconnect_wrap..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~138 debug messages>
+
+2.18.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \axi_lite_interconnect_wrap.
+Performed a total of 0 changes.
+
+2.18.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 189 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Removed a total of 0 cells.
+
+2.18.22. Executing OPT_SHARE pass.
+
+2.18.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+
+2.18.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.18.26. Finished fast OPT passes. (There is nothing left to do.)
+
+2.19. Executing TECHMAP pass (map to technology primitives).
+
+2.19.1. Executing Verilog-2005 frontend: /home/aditya-mehta/Downloads/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/aditya-mehta/Downloads/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.19.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $pmux.
+No more expansions possible.
+<suppressed ~266 debug messages>
+
+2.20. Executing OPT pass (performing simple optimizations).
+
+2.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+<suppressed ~1133 debug messages>
+
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 2240 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 2196 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 2180 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 2179 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 2178 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 2177 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 2176 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+<suppressed ~192 debug messages>
+Removed a total of 64 cells.
+
+2.20.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 222 unused cells and 297 unused wires.
+<suppressed ~225 debug messages>
+
+2.20.5. Finished fast OPT passes.
+
+2.21. Executing ABC pass (technology mapping using ABC).
+
+2.21.1. Extracting gate netlist of module `\axi_lite_interconnect_wrap' to `<abc-temp-dir>/input.blif'..
+
+2.21.1.1. Executed ABC.
+Extracted 1932 gates and 2334 wires to a netlist network with 400 inputs and 407 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+2.21.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      550
+ABC RESULTS:            ANDNOT cells:       32
+ABC RESULTS:               MUX cells:       84
+ABC RESULTS:              NAND cells:      365
+ABC RESULTS:               NOR cells:       38
+ABC RESULTS:                OR cells:       13
+ABC RESULTS:             ORNOT cells:        3
+ABC RESULTS:        internal signals:     1527
+ABC RESULTS:           input signals:      400
+ABC RESULTS:          output signals:      407
+Removing temp directory.
+Removing global temp directory.
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module axi_lite_interconnect_wrap.
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\axi_lite_interconnect_wrap'.
+Computing hashes of 1107 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+Computing hashes of 1106 cells of `\axi_lite_interconnect_wrap'.
+Finding duplicate cells in `\axi_lite_interconnect_wrap'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 0 unused cells and 1679 unused wires.
+<suppressed ~22 debug messages>
+
+2.22.5. Finished fast OPT passes.
+
+2.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `axi_lite_interconnect_wrap'. Setting top module to axi_lite_interconnect_wrap.
+
+2.23.1. Analyzing design hierarchy..
+Top module:  \axi_lite_interconnect_wrap
+
+2.23.2. Analyzing design hierarchy..
+Top module:  \axi_lite_interconnect_wrap
+Removed 0 unused modules.
+
+2.24. Printing statistics.
+
+=== axi_lite_interconnect_wrap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      747 wires
+     3368 wire bits
+       60 public wires
+     2681 public wire bits
+        4 ports
+      756 port bits
+     1106 cells
+       31   $_ANDNOT_
+      550   $_AND_
+       84   $_MUX_
+      365   $_NAND_
+       38   $_NOR_
+        3   $_ORNOT_
+       13   $_OR_
+       18   $_SDFFE_PN0P_
+        4   $_SDFFE_PP0P_
+
+2.25. Executing CHECK pass (checking for obvious problems).
+Checking module axi_lite_interconnect_wrap...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_1 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  cell sky130_fd_sc_hd__dlxtn_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_N_.
+  cell sky130_fd_sc_hd__lpflow_inputisolatch_1 (noninv, pins=3, area=13.76) is a direct match for cell type $_DLATCH_P_.
+  cell sky130_fd_sc_hd__dlrtn_1 (noninv, pins=4, area=17.52) is a direct match for cell type $_DLATCH_NN0_.
+  cell sky130_fd_sc_hd__dlrtp_1 (noninv, pins=4, area=16.27) is a direct match for cell type $_DLATCH_PN0_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_1 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    \sky130_fd_sc_hd__dlxtn_1 _DLATCH_N_ (.D( D), .GATE_N( E), .Q( Q));
+    \sky130_fd_sc_hd__lpflow_inputisolatch_1 _DLATCH_P_ (.D( D), .Q( Q), .SLEEP_B( E));
+    \sky130_fd_sc_hd__dlrtn_1 _DLATCH_NN0_ (.D( D), .GATE_N( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    \sky130_fd_sc_hd__dlrtp_1 _DLATCH_PN0_ (.D( D), .GATE( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF/DLATCH cells in module `\axi_lite_interconnect_wrap':
+  mapped 22 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\axi_lite_interconnect_wrap' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache-1000/yosys_merged_efc5f7f4.scl (1 files)
+
+4.1.1. Executed ABC.
+Extracted 1128 gates and 1530 wires to a netlist network with 400 inputs and 399 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_efc5f7f4.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       76
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:       71
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__and3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       78
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:       38
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      385
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or2_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:        1
+ABC RESULTS:        internal signals:      731
+ABC RESULTS:           input signals:      400
+ABC RESULTS:          output signals:      399
+Removing temp directory.
+Removing global temp directory.
+
+5. Executing HILOMAP pass (mapping to constant drivers).
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \axi_lite_interconnect_wrap..
+Removed 71 unused cells and 1622 unused wires.
+<suppressed ~115 debug messages>
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module axi_lite_interconnect_wrap...
+Warning: Wire axi_lite_interconnect_wrap.\out [376] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [375] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [374] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [373] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [372] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [371] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [370] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [369] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [368] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [367] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [366] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [365] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [364] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [363] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [362] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [361] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [360] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [359] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [358] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [357] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [356] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [355] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [354] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [353] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [352] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [351] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [350] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [349] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [348] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [347] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [346] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [345] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [344] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [343] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [342] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [341] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [340] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [339] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [338] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [337] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [336] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [335] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [334] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [333] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [332] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [331] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [330] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [329] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [328] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [327] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [326] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [325] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [324] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [323] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [322] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [321] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [320] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [319] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [318] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [317] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [316] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [315] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [314] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [313] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [312] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [311] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [310] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [309] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [308] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [307] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [306] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [305] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [304] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [303] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [302] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [301] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [300] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [299] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [298] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [297] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [296] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [295] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [294] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [293] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [292] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [291] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [290] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [289] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [288] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [287] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [286] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [285] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [284] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [283] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [282] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [281] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [280] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [279] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [278] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [277] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [276] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [275] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [274] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [273] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [272] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [271] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [270] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [269] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [268] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [267] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [266] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [265] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [264] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [263] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [262] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [261] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [260] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [259] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [258] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [257] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [256] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [255] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [254] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [253] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [252] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [251] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [250] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [249] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [248] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [247] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [246] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [245] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [244] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [243] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [242] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [241] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [240] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [239] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [238] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [237] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [236] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [235] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [234] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [233] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [232] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [231] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [230] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [229] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [228] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [227] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [226] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [225] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [224] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [223] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [222] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [221] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [220] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [219] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [218] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [217] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [216] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [215] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [214] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [213] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [212] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [211] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [210] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [209] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [208] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [207] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [206] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [205] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [204] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [203] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [202] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [201] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [200] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [199] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [198] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [197] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [196] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [195] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [194] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [193] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [192] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [191] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [190] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [189] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [188] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [187] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [186] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [185] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [184] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [183] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [182] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [181] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [180] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [179] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [178] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [177] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [176] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [175] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [174] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [173] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [172] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [171] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [170] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [169] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [168] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [167] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [166] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [165] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [164] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [163] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [162] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [161] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [160] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [159] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [158] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [157] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [156] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [155] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [154] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [153] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [152] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [151] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [150] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [149] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [148] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [147] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [146] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [145] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [144] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [143] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [142] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [141] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [140] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [139] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [138] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [137] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [136] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [135] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [134] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [133] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [132] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [131] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [130] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [129] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [128] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [127] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [126] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [125] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [124] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [123] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [122] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [121] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [120] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [119] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [118] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [117] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [116] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [115] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [114] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [113] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [112] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [111] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [110] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [109] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [108] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [107] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [106] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [105] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [104] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [103] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [102] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [101] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [100] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [99] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [98] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [97] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [96] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [95] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [94] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [93] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [92] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [91] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [90] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [89] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [88] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [87] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [86] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [85] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [84] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [83] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [82] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [81] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [80] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [79] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [78] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [77] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [76] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [75] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [74] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [73] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [72] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [71] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [70] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [69] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [68] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [67] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [66] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [65] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [64] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [63] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [62] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [61] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [60] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [59] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [58] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [57] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [56] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [55] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [54] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [53] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [52] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [51] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [50] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [49] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [48] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [47] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [46] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [45] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [44] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [43] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [42] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [41] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [40] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [39] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [38] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [37] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [36] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [35] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [34] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [33] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [32] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [31] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [30] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [29] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [28] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [27] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [26] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [25] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [24] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [23] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [22] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [21] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [20] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [19] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [18] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [17] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [16] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [15] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [14] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [13] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [12] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [11] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [10] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [9] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [8] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [7] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [6] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [5] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [4] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [3] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [2] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [1] is used but has no driver.
+Warning: Wire axi_lite_interconnect_wrap.\out [0] is used but has no driver.
+Found and reported 377 problems.
+
+8. Printing statistics.
+
+=== axi_lite_interconnect_wrap ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      433        - wires
+     1233        - wire bits
+       17        - public wires
+      817        - public wire bits
+        4        - ports
+      756        - port bits
+      815 4.72E+03 cells
+        1    7.507   sky130_fd_sc_hd__a211oi_1
+        2   15.014   sky130_fd_sc_hd__a21boi_0
+       76  380.365   sky130_fd_sc_hd__a21oi_1
+        1    10.01   sky130_fd_sc_hd__a221o_1
+        4   35.034   sky130_fd_sc_hd__a221oi_1
+       71  621.846   sky130_fd_sc_hd__a22o_1
+        8   60.058   sky130_fd_sc_hd__a22oi_1
+        2   12.512   sky130_fd_sc_hd__a31oi_1
+        9   56.304   sky130_fd_sc_hd__and2_0
+       13   81.328   sky130_fd_sc_hd__and3_1
+        1    8.758   sky130_fd_sc_hd__and3b_1
+        1    8.758   sky130_fd_sc_hd__and4_1
+        3   11.261   sky130_fd_sc_hd__clkinv_1
+       22  440.422   sky130_fd_sc_hd__dfxtp_1
+        1   11.261   sky130_fd_sc_hd__mux2_1
+       78  780.749   sky130_fd_sc_hd__mux2i_1
+       38  142.637   sky130_fd_sc_hd__nand2_1
+        5    31.28   sky130_fd_sc_hd__nand2b_1
+        4   20.019   sky130_fd_sc_hd__nand3_1
+        1    6.256   sky130_fd_sc_hd__nand4_1
+      385 1.45E+03   sky130_fd_sc_hd__nor2_1
+       18  112.608   sky130_fd_sc_hd__nor2b_1
+       17   85.082   sky130_fd_sc_hd__nor3_1
+        1    7.507   sky130_fd_sc_hd__nor3b_1
+        8   50.048   sky130_fd_sc_hd__nor4_1
+        2   17.517   sky130_fd_sc_hd__nor4b_1
+        2   15.014   sky130_fd_sc_hd__o21a_1
+       27   135.13   sky130_fd_sc_hd__o21ai_0
+        1    7.507   sky130_fd_sc_hd__o21bai_1
+        5   37.536   sky130_fd_sc_hd__o31ai_1
+        5   43.792   sky130_fd_sc_hd__o41ai_1
+        1    6.256   sky130_fd_sc_hd__or2_0
+        1    8.758   sky130_fd_sc_hd__or3b_1
+        1    7.507   sky130_fd_sc_hd__or4_1
+
+   Chip area for module '\axi_lite_interconnect_wrap': 4720.777600
+     of which used for sequential elements: 440.422400 (9.33%)
+
+9. Executing Verilog backend.
+Dumping module `\axi_lite_interconnect_wrap'.
+
+Warnings: 377 unique messages, 377 total
+End of script. Logfile hash: 6277ae9e12, time: 0.51s, user: 0.28s, system: 0.04s, MEM: 60.26 MB peak
+Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 42% 2x abc (0 sec), 9% 19x opt_expr (0 sec), ...

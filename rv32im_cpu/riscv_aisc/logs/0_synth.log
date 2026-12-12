@@ -1,0 +1,2507 @@
+Using Liberty: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+1. Executing SLANG frontend.
+Top level design units:
+    riscv_top
+
+
+Build succeeded: 0 errors, 0 warnings
+
+1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\riscv_top.$621'.
+Found and cleaned up 1 empty switch in `\riscv_top.$582'.
+Found and cleaned up 1 empty switch in `\riscv_top.$578'.
+Found and cleaned up 1 empty switch in `\riscv_top.$552'.
+Removing empty process `riscv_top.$550'.
+Found and cleaned up 1 empty switch in `\riscv_top.$547'.
+Found and cleaned up 1 empty switch in `\riscv_top.$541'.
+Found and cleaned up 1 empty switch in `\riscv_top.$538'.
+Found and cleaned up 1 empty switch in `\riscv_top.$535'.
+Found and cleaned up 1 empty switch in `\riscv_top.$531'.
+Found and cleaned up 1 empty switch in `\riscv_top.$528'.
+Found and cleaned up 1 empty switch in `\riscv_top.$339'.
+Found and cleaned up 1 empty switch in `\riscv_top.$333'.
+Found and cleaned up 1 empty switch in `\riscv_top.$311'.
+Found and cleaned up 1 empty switch in `\riscv_top.$303'.
+Found and cleaned up 1 empty switch in `\riscv_top.$299'.
+Found and cleaned up 1 empty switch in `\riscv_top.$292'.
+Found and cleaned up 1 empty switch in `\riscv_top.$289'.
+Found and cleaned up 1 empty switch in `\riscv_top.$277'.
+Found and cleaned up 1 empty switch in `\riscv_top.$250'.
+Removing empty process `riscv_top.$248'.
+Found and cleaned up 1 empty switch in `\riscv_top.$244'.
+Found and cleaned up 1 empty switch in `\riscv_top.$236'.
+Found and cleaned up 1 empty switch in `\riscv_top.$205'.
+Found and cleaned up 1 empty switch in `\riscv_top.$40'.
+Found and cleaned up 1 empty switch in `\riscv_top.$10'.
+Found and cleaned up 1 empty switch in `\riscv_top.$0'.
+Cleaned up 25 empty switches.
+
+1.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $578 in module riscv_top.
+Removed 1 dead cases from process $552 in module riscv_top.
+Marked 1 switch rules as full_case in process $552 in module riscv_top.
+Marked 4 switch rules as full_case in process $621 in module riscv_top.
+Removed 1 dead cases from process $547 in module riscv_top.
+Marked 1 switch rules as full_case in process $547 in module riscv_top.
+Marked 1 switch rules as full_case in process $541 in module riscv_top.
+Marked 1 switch rules as full_case in process $538 in module riscv_top.
+Marked 1 switch rules as full_case in process $535 in module riscv_top.
+Marked 1 switch rules as full_case in process $531 in module riscv_top.
+Removed 1 dead cases from process $528 in module riscv_top.
+Marked 1 switch rules as full_case in process $528 in module riscv_top.
+Marked 54 switch rules as full_case in process $339 in module riscv_top.
+Marked 1 switch rules as full_case in process $333 in module riscv_top.
+Marked 3 switch rules as full_case in process $311 in module riscv_top.
+Removed 2 dead cases from process $303 in module riscv_top.
+Marked 9 switch rules as full_case in process $303 in module riscv_top.
+Marked 3 switch rules as full_case in process $299 in module riscv_top.
+Marked 1 switch rules as full_case in process $292 in module riscv_top.
+Marked 1 switch rules as full_case in process $289 in module riscv_top.
+Marked 7 switch rules as full_case in process $277 in module riscv_top.
+Marked 9 switch rules as full_case in process $250 in module riscv_top.
+Marked 3 switch rules as full_case in process $582 in module riscv_top.
+Marked 3 switch rules as full_case in process $244 in module riscv_top.
+Marked 2 switch rules as full_case in process $236 in module riscv_top.
+Marked 3 switch rules as full_case in process $205 in module riscv_top.
+Marked 3 switch rules as full_case in process $40 in module riscv_top.
+Marked 2 switch rules as full_case in process $10 in module riscv_top.
+Marked 1 switch rules as full_case in process $0 in module riscv_top.
+Removed a total of 5 dead cases.
+
+1.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 99 redundant assignments.
+Promoted 0 assignments to connections.
+
+1.4. Executing PROC_INIT pass (extract init attributes).
+
+1.5. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~134 debug messages>
+
+1.6. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\riscv_top.$578'.
+     1/2: $fwd_if.out[63:32]$579
+     2/2: $fwd_if.out[63:32]$580
+Creating decoders for process `\riscv_top.$552'.
+     1/1: $reg_store_mux_if.writedata$553
+Creating decoders for process `\riscv_top.$621'.
+     1/3: $hazard_if.out$622
+     2/3: $hazard_if.out$623
+     3/3: $hazard_if.out$624
+Creating decoders for process `\riscv_top.$547'.
+     1/1: $mem_fwd_mux_if.writedata$548
+Creating decoders for process `\riscv_top.$541'.
+     1/1: $store_red_if.out$542
+Creating decoders for process `\riscv_top.$538'.
+     1/1: $load_ext_if.out$539
+Creating decoders for process `\riscv_top.$535'.
+     1/1: $ex_mem_if.out$537
+Creating decoders for process `\riscv_top.$531'.
+     1/1: $result_mux_if.out$533
+Creating decoders for process `\riscv_top.$528'.
+     1/1: $alusrc_mux_if.out$529
+Creating decoders for process `\riscv_top.$339'.
+     1/110: $mdu_if.out[32:1]$511
+     2/110: $mdu_if.out[32:1]$512
+     3/110: $u_mdu.next_pdt_rem[64:32]$499
+     4/110: $u_mdu.next_pdt_rem[0]$498
+     5/110: $u_mdu.next_state$504
+     6/110: $u_mdu.next_pdt_rem$503
+     7/110: $u_mdu.next_counter$501
+     8/110: $mdu_if.out[0]$500
+     9/110: $u_mdu.next_pdt_rem$492
+    10/110: $u_mdu.next_pdt_rem$493
+    11/110: $u_mdu.next_pdt_rem$494
+    12/110: $u_mdu.trial_q$502
+    13/110: $u_mdu.next_state$519
+    14/110: $mdu_if.out$513 [32:1]
+    15/110: $mdu_if.out$513 [0]
+    16/110: $u_mdu.next_pdt_rem$455
+    17/110: $u_mdu.next_mul_div_reg2$454
+    18/110: $u_mdu.next_sign$459
+    19/110: $u_mdu.next_pdt_rem$458
+    20/110: $u_mdu.next_mul_div_reg2$457
+    21/110: $u_mdu.next_sign$462
+    22/110: $u_mdu.next_pdt_rem$461
+    23/110: $u_mdu.next_mul_div_reg2$460
+    24/110: $u_mdu.next_sign$465
+    25/110: $u_mdu.next_pdt_rem$464
+    26/110: $u_mdu.next_mul_div_reg2$463
+    27/110: $u_mdu.next_state$470
+    28/110: $u_mdu.next_sign$469
+    29/110: $u_mdu.next_pdt_rem$468
+    30/110: $u_mdu.next_mul_div_reg2$467
+    31/110: $mdu_if.out[0]$466
+    32/110: $u_mdu.next_pdt_rem$434 [64:32]
+    33/110: $u_mdu.next_pdt_rem$430 [31:0]
+    34/110: $u_mdu.next_sign$423
+    35/110: $u_mdu.next_pdt_rem$422
+    36/110: $u_mdu.next_mul_div_reg2$421
+    37/110: $u_mdu.next_state$428
+    38/110: $u_mdu.next_sign$427
+    39/110: $u_mdu.next_pdt_rem$426
+    40/110: $u_mdu.next_mul_div_reg2$425
+    41/110: $u_mdu.next_state$432
+    42/110: $u_mdu.next_pdt_rem$430 [63:32]
+    43/110: $u_mdu.next_sign$431
+    44/110: $u_mdu.next_state$424
+    45/110: $u_mdu.next_mul_div_reg2$429
+    46/110: $u_mdu.next_state$436
+    47/110: $u_mdu.next_pdt_rem$430 [64]
+    48/110: $u_mdu.next_sign$435
+    49/110: $u_mdu.next_pdt_rem$434 [31:0]
+    50/110: $u_mdu.next_mul_div_reg2$433
+    51/110: $u_mdu.next_state$475
+    52/110: $u_mdu.next_sign$456
+    53/110: $mdu_if.out[0]$471
+    54/110: $u_mdu.next_pdt_rem[63:32]$412
+    55/110: $u_mdu.next_pdt_rem[63:0]$413 [63:32]
+    56/110: $u_mdu.next_pdt_rem[63:0]$413 [31:0]
+    57/110: $u_mdu.next_sign$474
+    58/110: $u_mdu.next_pdt_rem$473 [63:0]
+    59/110: $u_mdu.next_mul_div_reg2$472
+    60/110: $u_mdu.next_state$480
+    61/110: $u_mdu.next_sign$479
+    62/110: $u_mdu.next_pdt_rem$478
+    63/110: $u_mdu.next_mul_div_reg2$477
+    64/110: $mdu_if.out[0]$476
+    65/110: $u_mdu.next_sign$518
+    66/110: $u_mdu.next_pdt_rem$517
+    67/110: $u_mdu.trial_q$516
+    68/110: $u_mdu.next_mul_div_reg2$515
+    69/110: $u_mdu.next_counter$514
+    70/110: $u_mdu.next_pdt_rem$473 [64]
+    71/110: $u_mdu.next_state$526
+    72/110: $u_mdu.next_sign$525
+    73/110: $u_mdu.next_pdt_rem$524
+    74/110: $u_mdu.next_mul_div_reg2$522
+    75/110: $u_mdu.next_counter$521
+    76/110: $mdu_if.out$520
+    77/110: $mdu_if.out[32:1]$397
+    78/110: $mdu_if.out[32:1]$398
+    79/110: $u_mdu.next_pdt_rem$389 [64]
+    80/110: $u_mdu.next_state$390
+    81/110: $u_mdu.next_pdt_rem[64:32]$385
+    82/110: $u_mdu.next_counter$388
+    83/110: $mdu_if.out[0]$387
+    84/110: $u_mdu.next_pdt_rem[63:0]$382
+    85/110: $u_mdu.next_pdt_rem$389 [63:0]
+    86/110: $u_mdu.next_state$404
+    87/110: $mdu_if.out$399 [32:1]
+    88/110: $mdu_if.out$399 [0]
+    89/110: $u_mdu.next_pdt_rem$363
+    90/110: $u_mdu.next_mul_div_reg2$362
+    91/110: $u_mdu.next_sign$367
+    92/110: $u_mdu.next_pdt_rem$366
+    93/110: $u_mdu.next_mul_div_reg2$365
+    94/110: $u_mdu.next_sign$370
+    95/110: $u_mdu.next_pdt_rem$369
+    96/110: $u_mdu.next_mul_div_reg2$368
+    97/110: $u_mdu.next_sign$373
+    98/110: $u_mdu.next_pdt_rem$372
+    99/110: $u_mdu.next_mul_div_reg2$371
+   100/110: $u_mdu.next_state$378
+   101/110: $u_mdu.next_sign$377
+   102/110: $u_mdu.next_pdt_rem$376
+   103/110: $u_mdu.next_mul_div_reg2$375
+   104/110: $mdu_if.out[0]$374
+   105/110: $u_mdu.next_sign$403
+   106/110: $u_mdu.next_pdt_rem$402
+   107/110: $u_mdu.next_mul_div_reg2$401
+   108/110: $u_mdu.next_counter$400
+   109/110: $u_mdu.next_sign$364
+   110/110: $u_mdu.trial_q$523
+Creating decoders for process `\riscv_top.$333'.
+     1/5: $u_mdu.present_state$338
+     2/5: $u_mdu.sign$337
+     3/5: $u_mdu.pdt_rem$336
+     4/5: $u_mdu.mul_div_reg2$335
+     5/5: $u_mdu.counter$334
+Creating decoders for process `\riscv_top.$311'.
+     1/2: $alu_if.out$328
+     2/2: $alu_if.out[32:1]$325
+Creating decoders for process `\riscv_top.$303'.
+     1/5: $alu_ctrl_if.out$308
+     2/5: $alu_ctrl_if.out$306
+     3/5: $alu_ctrl_if.out$307
+     4/5: $alu_ctrl_if.out$305
+     5/5: $alu_ctrl_if.out$309
+Creating decoders for process `\riscv_top.$299'.
+     1/2: $id_ex_if.out$301
+     2/2: $id_ex_if.out$302
+Creating decoders for process `\riscv_top.$292'.
+     1/1: $jump_branch_addr_if.out$297
+Creating decoders for process `\riscv_top.$289'.
+     1/1: $immext_if.immext$290
+Creating decoders for process `\riscv_top.$277'.
+     1/4: $reg_file_if.out[31:0]$286
+     2/4: $reg_file_if.out[31:0]$287
+     3/4: $reg_file_if.out[63:32]$281
+     4/4: $reg_file_if.out[63:32]$282
+Creating decoders for process `\riscv_top.$271'.
+     1/1: $275
+Creating decoders for process `\riscv_top.$250'.
+     1/7: $u_instr_decoder.controls$256
+     2/7: $u_instr_decoder.controls$255
+     3/7: $u_instr_decoder.controls$254
+     4/7: $u_instr_decoder.controls$258
+     5/7: $u_instr_decoder.controls$253
+     6/7: $instr_dec_if.out[0]$252
+     7/7: $instr_dec_if.out[0]$257
+Creating decoders for process `\riscv_top.$582'.
+     1/2: $fwd_if.out[31:0]$583
+     2/2: $fwd_if.out[31:0]$584
+Creating decoders for process `\riscv_top.$244'.
+     1/2: $if_id_if.out$246
+     2/2: $if_id_if.out$247
+Creating decoders for process `\riscv_top.$236'.
+     1/2: $pc_mux_if.out$237
+     2/2: $pc_mux_if.out$238
+Creating decoders for process `\riscv_top.$205'.
+     1/2: $pc_if.out$206
+     2/2: $pc_if.out$207
+Creating decoders for process `\riscv_top.$40'.
+     1/2: $jalr_rs1_data$51
+     2/2: $jalr_rs1_data$52
+Creating decoders for process `\riscv_top.$10'.
+     1/2: $ex_branch_taken$17
+     2/2: $ex_branch_taken$18
+Creating decoders for process `\riscv_top.$0'.
+     1/2: $id_uses_rs2$2
+     2/2: $id_uses_rs1$1
+
+1.7. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\riscv_top.$578'.
+Removing empty process `riscv_top.$578'.
+Found and cleaned up 1 empty switch in `\riscv_top.$552'.
+Removing empty process `riscv_top.$552'.
+Found and cleaned up 5 empty switches in `\riscv_top.$621'.
+Removing empty process `riscv_top.$621'.
+Found and cleaned up 1 empty switch in `\riscv_top.$547'.
+Removing empty process `riscv_top.$547'.
+Found and cleaned up 1 empty switch in `\riscv_top.$541'.
+Removing empty process `riscv_top.$541'.
+Found and cleaned up 1 empty switch in `\riscv_top.$538'.
+Removing empty process `riscv_top.$538'.
+Found and cleaned up 1 empty switch in `\riscv_top.$535'.
+Removing empty process `riscv_top.$535'.
+Found and cleaned up 1 empty switch in `\riscv_top.$531'.
+Removing empty process `riscv_top.$531'.
+Found and cleaned up 1 empty switch in `\riscv_top.$528'.
+Removing empty process `riscv_top.$528'.
+Found and cleaned up 65 empty switches in `\riscv_top.$339'.
+Removing empty process `riscv_top.$339'.
+Found and cleaned up 1 empty switch in `\riscv_top.$333'.
+Removing empty process `riscv_top.$333'.
+Found and cleaned up 3 empty switches in `\riscv_top.$311'.
+Removing empty process `riscv_top.$311'.
+Found and cleaned up 9 empty switches in `\riscv_top.$303'.
+Removing empty process `riscv_top.$303'.
+Found and cleaned up 3 empty switches in `\riscv_top.$299'.
+Removing empty process `riscv_top.$299'.
+Found and cleaned up 1 empty switch in `\riscv_top.$292'.
+Removing empty process `riscv_top.$292'.
+Found and cleaned up 1 empty switch in `\riscv_top.$289'.
+Removing empty process `riscv_top.$289'.
+Found and cleaned up 7 empty switches in `\riscv_top.$277'.
+Removing empty process `riscv_top.$277'.
+Found and cleaned up 1 empty switch in `\riscv_top.$271'.
+Removing empty process `riscv_top.$271'.
+Found and cleaned up 9 empty switches in `\riscv_top.$250'.
+Removing empty process `riscv_top.$250'.
+Found and cleaned up 3 empty switches in `\riscv_top.$582'.
+Removing empty process `riscv_top.$582'.
+Found and cleaned up 3 empty switches in `\riscv_top.$244'.
+Removing empty process `riscv_top.$244'.
+Found and cleaned up 3 empty switches in `\riscv_top.$236'.
+Removing empty process `riscv_top.$236'.
+Found and cleaned up 3 empty switches in `\riscv_top.$205'.
+Removing empty process `riscv_top.$205'.
+Found and cleaned up 3 empty switches in `\riscv_top.$40'.
+Removing empty process `riscv_top.$40'.
+Found and cleaned up 3 empty switches in `\riscv_top.$10'.
+Removing empty process `riscv_top.$10'.
+Found and cleaned up 1 empty switch in `\riscv_top.$0'.
+Removing empty process `riscv_top.$0'.
+Cleaned up 134 empty switches.
+
+1.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~234 debug messages>
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \riscv_top
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \riscv_top
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.4. Executing CHECK pass (checking for obvious problems).
+Checking module riscv_top...
+Found and reported 0 problems.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 15 unused cells and 678 unused wires.
+<suppressed ~204 debug messages>
+
+2.6. Executing OPT pass (performing simple optimizations).
+
+2.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 1070 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 865 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 843 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 837 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 836 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 835 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 834 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 833 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 832 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~714 debug messages>
+Removed a total of 238 cells.
+
+2.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $443: \alu_if.in [63:32] -> { 1'0 \alu_if.in [62:32] }
+      Replacing known input bits on port A of cell $452: \alu_if.in [63:32] -> { 1'0 \alu_if.in [62:32] }
+      Replacing known input bits on port A of cell $440: \alusrc_mux_if.in [64:33] -> { 1'0 \alusrc_mux_if.in [63:33] }
+      Replacing known input bits on port A of cell $449: \alusrc_mux_if.in [64:33] -> { 1'0 \alusrc_mux_if.in [63:33] }
+      Replacing known input bits on port A of cell $344: \alu_if.in [63:32] -> { 1'0 \alu_if.in [62:32] }
+      Replacing known input bits on port A of cell $352: \alu_if.in [63:32] -> { 1'0 \alu_if.in [62:32] }
+      Replacing known input bits on port A of cell $360: \alu_if.in [63:32] -> { 1'0 \alu_if.in [62:32] }
+      Replacing known input bits on port A of cell $procmux$85: $496y -> { 1'0 $496y [31:0] }
+      Replacing known input bits on port A of cell $347: \alusrc_mux_if.in [64:33] -> { 1'0 \alusrc_mux_if.in [63:33] }
+      Replacing known input bits on port A of cell $355: \alusrc_mux_if.in [64:33] -> { 1'0 \alusrc_mux_if.in [63:33] }
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$949.
+    dead port 1/2 on $mux $procmux$947.
+    dead port 2/2 on $mux $procmux$944.
+    dead port 2/2 on $mux $procmux$934.
+    dead port 2/2 on $mux $procmux$931.
+    dead port 1/2 on $mux $procmux$1496.
+    dead port 2/2 on $mux $procmux$929.
+    dead port 1/2 on $mux $procmux$927.
+    dead port 2/2 on $mux $procmux$924.
+    dead port 1/2 on $mux $procmux$922.
+    dead port 2/2 on $mux $procmux$911.
+    dead port 2/2 on $mux $procmux$908.
+    dead port 1/2 on $mux $procmux$1493.
+    dead port 2/2 on $mux $procmux$906.
+    dead port 1/2 on $mux $procmux$904.
+    dead port 2/2 on $mux $procmux$901.
+    dead port 1/2 on $mux $procmux$899.
+    dead port 1/2 on $mux $procmux$896.
+    dead port 1/2 on $mux $procmux$893.
+    dead port 2/2 on $mux $procmux$884.
+    dead port 2/2 on $mux $procmux$881.
+    dead port 2/2 on $mux $procmux$879.
+    dead port 1/2 on $mux $procmux$877.
+    dead port 2/2 on $mux $procmux$874.
+    dead port 1/2 on $mux $procmux$872.
+    dead port 2/2 on $mux $procmux$861.
+    dead port 2/2 on $mux $procmux$858.
+    dead port 1/2 on $mux $procmux$1484.
+    dead port 2/2 on $mux $procmux$856.
+    dead port 1/2 on $mux $procmux$854.
+    dead port 2/2 on $mux $procmux$851.
+    dead port 1/2 on $mux $procmux$849.
+    dead port 2/2 on $mux $procmux$838.
+    dead port 2/2 on $mux $procmux$835.
+    dead port 2/2 on $mux $procmux$1482.
+    dead port 2/2 on $mux $procmux$833.
+    dead port 1/2 on $mux $procmux$831.
+    dead port 2/2 on $mux $procmux$828.
+    dead port 1/2 on $mux $procmux$826.
+    dead port 2/2 on $mux $procmux$815.
+    dead port 2/2 on $mux $procmux$812.
+    dead port 2/2 on $mux $procmux$810.
+    dead port 1/2 on $mux $procmux$808.
+    dead port 2/2 on $mux $procmux$805.
+    dead port 1/2 on $mux $procmux$803.
+    dead port 1/2 on $mux $procmux$800.
+    dead port 2/2 on $mux $procmux$789.
+    dead port 2/2 on $mux $procmux$786.
+    dead port 2/2 on $mux $procmux$1480.
+    dead port 2/2 on $mux $procmux$784.
+    dead port 1/2 on $mux $procmux$782.
+    dead port 2/2 on $mux $procmux$779.
+    dead port 1/2 on $mux $procmux$777.
+    dead port 1/2 on $mux $procmux$774.
+    dead port 2/2 on $mux $procmux$763.
+    dead port 2/2 on $mux $procmux$760.
+    dead port 1/2 on $mux $procmux$1478.
+    dead port 2/2 on $mux $procmux$758.
+    dead port 1/2 on $mux $procmux$756.
+    dead port 2/2 on $mux $procmux$753.
+    dead port 1/2 on $mux $procmux$751.
+    dead port 1/2 on $mux $procmux$748.
+    dead port 2/2 on $mux $procmux$737.
+    dead port 2/2 on $mux $procmux$734.
+    dead port 1/2 on $mux $procmux$1475.
+    dead port 2/2 on $mux $procmux$732.
+    dead port 1/2 on $mux $procmux$730.
+    dead port 2/2 on $mux $procmux$727.
+    dead port 1/2 on $mux $procmux$725.
+    dead port 1/2 on $mux $procmux$722.
+    dead port 2/2 on $mux $procmux$711.
+    dead port 2/2 on $mux $procmux$708.
+    dead port 1/2 on $mux $procmux$1472.
+    dead port 2/2 on $mux $procmux$706.
+    dead port 1/2 on $mux $procmux$704.
+    dead port 2/2 on $mux $procmux$701.
+    dead port 1/2 on $mux $procmux$699.
+    dead port 1/2 on $mux $procmux$696.
+    dead port 1/2 on $mux $procmux$693.
+    dead port 2/2 on $mux $procmux$684.
+    dead port 2/2 on $mux $procmux$681.
+    dead port 2/2 on $mux $procmux$679.
+    dead port 1/2 on $mux $procmux$677.
+    dead port 2/2 on $mux $procmux$674.
+    dead port 1/2 on $mux $procmux$672.
+    dead port 1/2 on $mux $procmux$669.
+    dead port 1/2 on $mux $procmux$666.
+    dead port 2/2 on $mux $procmux$657.
+    dead port 2/2 on $mux $procmux$654.
+    dead port 1/2 on $mux $procmux$1463.
+    dead port 2/2 on $mux $procmux$652.
+    dead port 1/2 on $mux $procmux$650.
+    dead port 2/2 on $mux $procmux$647.
+    dead port 1/2 on $mux $procmux$645.
+    dead port 1/2 on $mux $procmux$642.
+    dead port 1/2 on $mux $procmux$639.
+    dead port 2/2 on $mux $procmux$630.
+    dead port 2/2 on $mux $procmux$627.
+    dead port 1/2 on $mux $procmux$1599.
+    dead port 2/2 on $mux $procmux$625.
+    dead port 1/2 on $mux $procmux$623.
+    dead port 2/2 on $mux $procmux$620.
+    dead port 1/2 on $mux $procmux$618.
+    dead port 2/2 on $mux $procmux$607.
+    dead port 2/2 on $mux $procmux$604.
+    dead port 2/2 on $mux $procmux$602.
+    dead port 1/2 on $mux $procmux$600.
+    dead port 2/2 on $mux $procmux$597.
+    dead port 2/2 on $mux $procmux$587.
+    dead port 2/2 on $mux $procmux$584.
+    dead port 2/2 on $mux $procmux$582.
+    dead port 1/2 on $mux $procmux$580.
+    dead port 2/2 on $mux $procmux$570.
+    dead port 2/2 on $mux $procmux$567.
+    dead port 1/2 on $mux $procmux$1453.
+    dead port 2/2 on $mux $procmux$565.
+    dead port 1/2 on $mux $procmux$563.
+    dead port 2/2 on $mux $procmux$552.
+    dead port 2/2 on $mux $procmux$549.
+    dead port 2/2 on $mux $procmux$547.
+    dead port 1/2 on $mux $procmux$545.
+    dead port 2/2 on $mux $procmux$534.
+    dead port 2/2 on $mux $procmux$531.
+    dead port 2/2 on $mux $procmux$529.
+    dead port 1/2 on $mux $procmux$527.
+    dead port 2/2 on $mux $procmux$516.
+    dead port 2/2 on $mux $procmux$513.
+    dead port 1/2 on $mux $procmux$1446.
+    dead port 2/2 on $mux $procmux$511.
+    dead port 1/2 on $mux $procmux$509.
+    dead port 2/2 on $mux $procmux$498.
+    dead port 2/2 on $mux $procmux$495.
+    dead port 2/2 on $mux $procmux$1597.
+    dead port 2/2 on $mux $procmux$493.
+    dead port 1/2 on $mux $procmux$491.
+    dead port 1/2 on $mux $procmux$488.
+    dead port 2/2 on $mux $procmux$478.
+    dead port 2/2 on $mux $procmux$475.
+    dead port 2/2 on $mux $procmux$473.
+    dead port 1/2 on $mux $procmux$471.
+    dead port 1/2 on $mux $procmux$468.
+    dead port 2/2 on $mux $procmux$458.
+    dead port 2/2 on $mux $procmux$455.
+    dead port 2/2 on $mux $procmux$453.
+    dead port 1/2 on $mux $procmux$451.
+    dead port 1/2 on $mux $procmux$448.
+    dead port 2/2 on $mux $procmux$438.
+    dead port 2/2 on $mux $procmux$435.
+    dead port 1/2 on $mux $procmux$1435.
+    dead port 2/2 on $mux $procmux$433.
+    dead port 1/2 on $mux $procmux$431.
+    dead port 1/2 on $mux $procmux$428.
+    dead port 1/2 on $mux $procmux$425.
+    dead port 2/2 on $mux $procmux$415.
+    dead port 2/2 on $mux $procmux$412.
+    dead port 2/2 on $mux $procmux$1433.
+    dead port 2/2 on $mux $procmux$410.
+    dead port 1/2 on $mux $procmux$408.
+    dead port 1/2 on $mux $procmux$405.
+    dead port 1/2 on $mux $procmux$402.
+    dead port 2/2 on $mux $procmux$392.
+    dead port 2/2 on $mux $procmux$389.
+    dead port 2/2 on $mux $procmux$1595.
+    dead port 2/2 on $mux $procmux$387.
+    dead port 1/2 on $mux $procmux$385.
+    dead port 1/2 on $mux $procmux$382.
+    dead port 1/2 on $mux $procmux$379.
+    dead port 2/2 on $mux $procmux$369.
+    dead port 2/2 on $mux $procmux$366.
+    dead port 2/2 on $mux $procmux$364.
+    dead port 1/2 on $mux $procmux$362.
+    dead port 1/2 on $mux $procmux$359.
+    dead port 1/2 on $mux $procmux$356.
+    dead port 1/2 on $mux $procmux$353.
+    dead port 2/2 on $mux $procmux$343.
+    dead port 2/2 on $mux $procmux$340.
+    dead port 1/2 on $mux $procmux$1423.
+    dead port 2/2 on $mux $procmux$338.
+    dead port 1/2 on $mux $procmux$336.
+    dead port 1/2 on $mux $procmux$333.
+    dead port 1/2 on $mux $procmux$330.
+    dead port 1/2 on $mux $procmux$327.
+    dead port 2/2 on $mux $procmux$317.
+    dead port 2/2 on $mux $procmux$314.
+    dead port 2/2 on $mux $procmux$1421.
+    dead port 2/2 on $mux $procmux$312.
+    dead port 1/2 on $mux $procmux$310.
+    dead port 1/2 on $mux $procmux$307.
+    dead port 1/2 on $mux $procmux$304.
+    dead port 1/2 on $mux $procmux$301.
+    dead port 2/2 on $mux $procmux$291.
+    dead port 2/2 on $mux $procmux$288.
+    dead port 1/2 on $mux $procmux$1593.
+    dead port 2/2 on $mux $procmux$286.
+    dead port 1/2 on $mux $procmux$284.
+    dead port 1/2 on $mux $procmux$281.
+    dead port 1/2 on $mux $procmux$278.
+    dead port 1/2 on $mux $procmux$275.
+    dead port 1/2 on $mux $procmux$272.
+    dead port 2/2 on $mux $procmux$264.
+    dead port 2/2 on $mux $procmux$261.
+    dead port 2/2 on $mux $procmux$1419.
+    dead port 2/2 on $mux $procmux$259.
+    dead port 1/2 on $mux $procmux$257.
+    dead port 1/2 on $mux $procmux$254.
+    dead port 1/2 on $mux $procmux$251.
+    dead port 1/2 on $mux $procmux$248.
+    dead port 1/2 on $mux $procmux$245.
+    dead port 2/2 on $mux $procmux$237.
+    dead port 1/2 on $mux $procmux$1411.
+    dead port 2/2 on $mux $procmux$227.
+    dead port 2/2 on $mux $procmux$1409.
+    dead port 2/2 on $mux $procmux$220.
+    dead port 1/2 on $mux $procmux$1400.
+    dead port 2/2 on $mux $procmux$1640.
+    dead port 2/2 on $mux $procmux$1398.
+    dead port 2/2 on $mux $procmux$1642.
+    dead port 2/2 on $mux $procmux$198.
+    dead port 2/2 on $mux $procmux$195.
+    dead port 1/2 on $mux $procmux$1582.
+    dead port 2/2 on $mux $procmux$193.
+    dead port 2/2 on $mux $procmux$185.
+    dead port 2/2 on $mux $procmux$182.
+    dead port 2/2 on $mux $procmux$180.
+    dead port 2/2 on $mux $procmux$178.
+    dead port 2/2 on $mux $procmux$169.
+    dead port 2/2 on $mux $procmux$166.
+    dead port 1/2 on $mux $procmux$1388.
+    dead port 2/2 on $mux $procmux$164.
+    dead port 2/2 on $mux $procmux$162.
+    dead port 1/2 on $mux $procmux$160.
+    dead port 2/2 on $mux $procmux$152.
+    dead port 2/2 on $mux $procmux$149.
+    dead port 2/2 on $mux $procmux$1386.
+    dead port 2/2 on $mux $procmux$141.
+    dead port 2/2 on $mux $procmux$138.
+    dead port 2/2 on $mux $procmux$1580.
+    dead port 2/2 on $mux $procmux$129.
+    dead port 2/2 on $mux $procmux$126.
+    dead port 1/2 on $mux $procmux$1384.
+    dead port 2/2 on $mux $procmux$117.
+    dead port 2/2 on $mux $procmux$114.
+    dead port 2/2 on $mux $procmux$105.
+    dead port 2/2 on $mux $procmux$102.
+    dead port 1/2 on $mux $procmux$1376.
+    dead port 1/2 on $mux $procmux$100.
+    dead port 2/2 on $mux $procmux$93.
+    dead port 2/2 on $mux $procmux$90.
+    dead port 2/2 on $mux $procmux$1374.
+    dead port 1/2 on $mux $procmux$88.
+    dead port 2/2 on $mux $procmux$81.
+    dead port 2/2 on $mux $procmux$78.
+    dead port 1/2 on $mux $procmux$1616.
+    dead port 2/2 on $mux $procmux$71.
+    dead port 2/2 on $mux $procmux$68.
+    dead port 1/2 on $mux $procmux$66.
+    dead port 1/2 on $mux $procmux$29.
+    dead port 1/2 on $mux $procmux$22.
+    dead port 1/2 on $mux $procmux$19.
+    dead port 1/2 on $mux $procmux$5.
+    dead port 1/2 on $mux $procmux$1364.
+    dead port 2/2 on $mux $procmux$1362.
+    dead port 2/2 on $mux $procmux$1578.
+    dead port 2/2 on $mux $procmux$1037.
+    dead port 2/2 on $mux $procmux$2053.
+    dead port 1/2 on $mux $procmux$1644.
+    dead port 1/2 on $mux $procmux$1353.
+    dead port 2/2 on $mux $procmux$1351.
+    dead port 1/2 on $mux $procmux$1576.
+    dead port 1/2 on $mux $procmux$1343.
+    dead port 2/2 on $mux $procmux$1341.
+    dead port 1/2 on $mux $procmux$1339.
+    dead port 2/2 on $mux $procmux$1654.
+    dead port 2/2 on $mux $procmux$1034.
+    dead port 1/2 on $mux $procmux$1505.
+    dead port 2/2 on $mux $procmux$1301.
+    dead port 2/2 on $mux $procmux$1298.
+    dead port 2/2 on $mux $procmux$1032.
+    dead port 1/2 on $mux $procmux$1565.
+    dead port 1/2 on $mux $procmux$1030.
+    dead port 2/2 on $mux $procmux$1296.
+    dead port 2/2 on $mux $procmux$1287.
+    dead port 2/2 on $mux $procmux$1563.
+    dead port 2/2 on $mux $procmux$1279.
+    dead port 2/2 on $mux $procmux$1027.
+    dead port 2/2 on $mux $procmux$1614.
+    dead port 2/2 on $mux $procmux$1561.
+    dead port 2/2 on $mux $procmux$1628.
+    dead port 1/2 on $mux $procmux$1630.
+    dead port 2/2 on $mux $procmux$1262.
+    dead port 1/2 on $mux $procmux$1559.
+    dead port 1/2 on $mux $procmux$1556.
+    dead port 2/2 on $mux $procmux$1252.
+    dead port 2/2 on $mux $procmux$1017.
+    dead port 2/2 on $mux $procmux$1243.
+    dead port 2/2 on $mux $procmux$1014.
+    dead port 2/2 on $mux $procmux$1240.
+    dead port 2/2 on $mux $procmux$1503.
+    dead port 1/2 on $mux $procmux$1545.
+    dead port 2/2 on $mux $procmux$1232.
+    dead port 2/2 on $mux $procmux$1012.
+    dead port 2/2 on $mux $procmux$1229.
+    dead port 1/2 on $mux $procmux$1010.
+    dead port 2/2 on $mux $procmux$1543.
+    dead port 2/2 on $mux $procmux$1221.
+    dead port 2/2 on $mux $procmux$1007.
+    dead port 1/2 on $mux $procmux$2039.
+    dead port 2/2 on $mux $procmux$1656.
+    dead port 1/2 on $mux $procmux$1658.
+    dead port 2/2 on $mux $procmux$1218.
+    dead port 1/2 on $mux $procmux$2029.
+    dead port 2/2 on $mux $procmux$1210.
+    dead port 1/2 on $mux $procmux$2019.
+    dead port 2/2 on $mux $procmux$1207.
+    dead port 2/2 on $mux $procmux$1541.
+    dead port 1/2 on $mux $procmux$2010.
+    dead port 1/2 on $mux $procmux$2000.
+    dead port 1/2 on $mux $procmux$1499.
+    dead port 2/2 on $mux $procmux$977.
+    dead port 2/2 on $mux $procmux$997.
+    dead port 2/2 on $mux $procmux$951.
+    dead port 2/2 on $mux $procmux$974.
+    dead port 2/2 on $mux $procmux$1199.
+    dead port 2/2 on $mux $procmux$994.
+    dead port 2/2 on $mux $procmux$1196.
+    dead port 2/2 on $mux $procmux$954.
+    dead port 2/2 on $mux $procmux$1501.
+    dead port 1/2 on $mux $procmux$1610.
+    dead port 1/2 on $mux $procmux$1539.
+    dead port 2/2 on $mux $procmux$972.
+    dead port 2/2 on $mux $procmux$992.
+    dead port 2/2 on $mux $procmux$1188.
+    dead port 1/2 on $mux $procmux$965.
+    dead port 1/2 on $mux $procmux$970.
+    dead port 2/2 on $mux $procmux$1185.
+    dead port 1/2 on $mux $procmux$990.
+    dead port 1/2 on $mux $procmux$1536.
+    dead port 2/2 on $mux $procmux$967.
+    dead port 2/2 on $mux $procmux$987.
+    dead port 2/2 on $mux $procmux$1183.
+    dead port 2/2 on $mux $procmux$1982.
+    dead port 2/2 on $mux $procmux$1174.
+    dead port 2/2 on $mux $procmux$1968.
+    dead port 2/2 on $mux $procmux$1171.
+    dead port 2/2 on $mux $procmux$1169.
+    dead port 2/2 on $mux $procmux$1159.
+    dead port 2/2 on $mux $procmux$1156.
+    dead port 1/2 on $mux $procmux$1525.
+    dead port 2/2 on $mux $procmux$1940.
+    dead port 2/2 on $mux $procmux$1154.
+    dead port 2/2 on $mux $procmux$1928.
+    dead port 2/2 on $mux $procmux$1145.
+    dead port 2/2 on $mux $procmux$1142.
+    dead port 2/2 on $mux $procmux$1523.
+    dead port 2/2 on $mux $procmux$1919.
+    dead port 2/2 on $mux $procmux$1140.
+    dead port 2/2 on $mux $procmux$1138.
+    dead port 2/2 on $mux $procmux$1129.
+    dead port 2/2 on $mux $procmux$1126.
+    dead port 1/2 on $mux $procmux$1902.
+    dead port 1/2 on $mux $procmux$1892.
+    dead port 1/2 on $mux $procmux$1870.
+    dead port 2/2 on $mux $procmux$1857.
+    dead port 2/2 on $mux $procmux$1612.
+    dead port 2/2 on $mux $procmux$1855.
+    dead port 2/2 on $mux $procmux$1124.
+    dead port 2/2 on $mux $procmux$1842.
+    dead port 2/2 on $mux $procmux$1122.
+    dead port 2/2 on $mux $procmux$1112.
+    dead port 2/2 on $mux $procmux$1109.
+    dead port 2/2 on $mux $procmux$1521.
+    dead port 2/2 on $mux $procmux$1107.
+    dead port 2/2 on $mux $procmux$1105.
+    dead port 1/2 on $mux $procmux$1103.
+    dead port 2/2 on $mux $procmux$1828.
+    dead port 2/2 on $mux $procmux$1094.
+    dead port 2/2 on $mux $procmux$1826.
+    dead port 2/2 on $mux $procmux$1091.
+    dead port 2/2 on $mux $procmux$1818.
+    dead port 1/2 on $mux $procmux$1519.
+    dead port 2/2 on $mux $procmux$1626.
+    dead port 1/2 on $mux $procmux$1770.
+    dead port 2/2 on $mux $procmux$1768.
+    dead port 2/2 on $mux $procmux$1089.
+    dead port 2/2 on $mux $procmux$1766.
+    dead port 1/2 on $mux $procmux$1764.
+    dead port 1/2 on $mux $procmux$1761.
+    dead port 1/2 on $mux $procmux$1758.
+    dead port 1/2 on $mux $procmux$1749.
+    dead port 1/2 on $mux $procmux$1741.
+    dead port 2/2 on $mux $procmux$1079.
+    dead port 1/2 on $mux $procmux$1732.
+    dead port 2/2 on $mux $procmux$1076.
+    dead port 1/2 on $mux $procmux$1516.
+    dead port 1/2 on $mux $procmux$1722.
+    dead port 2/2 on $mux $procmux$1074.
+    dead port 1/2 on $mux $procmux$1713.
+    dead port 2/2 on $mux $procmux$1711.
+    dead port 1/2 on $mux $procmux$1072.
+    dead port 1/2 on $mux $procmux$1702.
+    dead port 2/2 on $mux $procmux$1700.
+    dead port 1/2 on $mux $procmux$1069.
+    dead port 1/2 on $mux $procmux$1691.
+    dead port 2/2 on $mux $procmux$1689.
+    dead port 1/2 on $mux $procmux$1066.
+    dead port 1/2 on $mux $procmux$1063.
+    dead port 1/2 on $mux $procmux$1060.
+    dead port 1/2 on $mux $procmux$1680.
+    dead port 2/2 on $mux $procmux$1678.
+    dead port 2/2 on $mux $procmux$1052.
+    dead port 2/2 on $mux $procmux$1049.
+    dead port 1/2 on $mux $procmux$1669.
+    dead port 2/2 on $mux $procmux$1667.
+    dead port 2/2 on $mux $procmux$1047.
+Removed 414 multiplexer ports.
+<suppressed ~932 debug messages>
+
+2.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+    New ctrl vector for $pmux cell $procmux$2063: $auto$opt_reduce.cc:137:opt_pmux$2067
+    Consolidated identical input bits for $mux cell $276:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$276y
+      New ports: A=1'0, B=1'1, Y=$276y [0]
+      New connections: $276y [31:1] = { $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] $276y [0] }
+    New ctrl vector for $pmux cell $procmux$1912: { $procmux$1913_CMP $procmux$1914_CMP $procmux$1935_CMP $procmux$1936_CMP $auto$opt_reduce.cc:137:opt_pmux$2069 }
+    New ctrl vector for $pmux cell $procmux$1877: { $auto$opt_reduce.cc:137:opt_pmux$2071 $procmux$1879_CMP }
+    New ctrl vector for $pmux cell $procmux$1812: { $procmux$1813_CMP $auto$opt_reduce.cc:137:opt_pmux$2075 $auto$opt_reduce.cc:137:opt_pmux$2073 }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$2066: { $procmux$2064_CMP $procmux$2061_CMP }
+  Optimizing cells in module \riscv_top.
+Performed a total of 7 changes.
+
+2.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 422 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 408 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 406 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+2.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Changing const-value async load to async reset on $driver$mem_wb_if.out.wb_pc4 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$mem_wb_if.out.wb_writereg ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$mem_wb_if.out.wb_regwrite ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$mem_wb_if.out.wb_memtoreg ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_memtoreg ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_memwrite ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$if_id_if.out.id_instr ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$if_id_if.out.id_pc ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$if_id_if.out.id_pc4 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_regwrite ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_readdata1 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_readdata2 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_immext ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_pc4 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_addr ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_rs ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_rt ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_rd ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_regwrite ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_memread ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_memwrite ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_branch ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_opb5 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_mdu_en ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_memtoreg ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_funct7b5 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_funct3 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_instr_sel ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_alusrc ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$id_ex_if.out.ex_aluop ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$mem_wb_if.out.wb_memorydata ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$mem_wb_if.out.wb_aluresult ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_aluresult ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_data2 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_pc4 ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_writereg ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_instr_sel ($aldff) from module riscv_top.
+Changing const-value async load to async reset on $driver$ex_mem_if.out.mem_memread ($aldff) from module riscv_top.
+
+2.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 1 unused cells and 662 unused wires.
+<suppressed ~2 debug messages>
+
+2.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~1 debug messages>
+
+2.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~274 debug messages>
+
+2.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 404 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+2.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.6.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.6.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~274 debug messages>
+
+2.6.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.6.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 404 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.6.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.6.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.6.23. Finished fast OPT passes. (There is nothing left to do.)
+
+2.7. Executing FSM pass (extract and optimize FSM).
+
+2.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register riscv_top.u_mdu.present_state.
+
+2.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\u_mdu.present_state' from module `\riscv_top'.
+  found $dff cell for state register: $driver$u_mdu.present_state
+  root of input selection tree: $procmux$1777_Y
+  found reset state: 2'00 (guessed from mux tree)
+  found ctrl input: \reset
+  found ctrl input: \u_mdu.mul_div_sel
+  found ctrl input: $procmux$103_CMP
+  found ctrl input: $procmux$1015_CMP
+  found state code: 2'00
+  found ctrl input: $379y
+  found state code: 2'01
+  found state code: 2'10
+  found ctrl input: \id_ex_if.out [13]
+  found ctrl input: $405y
+  found ctrl input: $416y
+  found ctrl input: $216y
+  found ctrl input: $225y
+  found ctrl input: $221y
+  found ctrl input: $230y
+  found ctrl output: $procmux$1342_CMP
+  found ctrl output: $procmux$103_CMP
+  found ctrl output: $procmux$1015_CMP
+  ctrl inputs: { $416y $405y $379y $230y $225y $221y $216y \u_mdu.mul_div_sel \id_ex_if.out [13] \reset }
+  ctrl outputs: { $procmux$1777_Y $procmux$1342_CMP $procmux$1015_CMP $procmux$103_CMP }
+  transition:       2'00 10'-------000 ->       2'00 5'00010
+  transition:       2'00 10'-------010 ->       2'01 5'01010
+  transition:       2'00 10'-------100 ->       2'00 5'00010
+  transition:       2'00 10'00-----110 ->       2'01 5'01010
+  transition:       2'00 10'10-0000110 ->       2'00 5'00010
+  transition:       2'00 10'10-1---110 ->       2'01 5'01010
+  transition:       2'00 10'10---1-110 ->       2'01 5'01010
+  transition:       2'00 10'10--1--110 ->       2'10 5'10010
+  transition:       2'00 10'10----1110 ->       2'10 5'10010
+  transition:       2'00 10'-1-----110 ->       2'10 5'10010
+  transition:       2'00 10'---------1 ->       2'00 5'00010
+  transition:       2'10 10'-------0-0 ->       2'00 5'00100
+  transition:       2'10 10'-------1-0 ->       2'00 5'00100
+  transition:       2'10 10'---------1 ->       2'00 5'00100
+  transition:       2'01 10'--0----0-0 ->       2'01 5'01001
+  transition:       2'01 10'--1----0-0 ->       2'10 5'10001
+  transition:       2'01 10'--0----1-0 ->       2'01 5'01001
+  transition:       2'01 10'--1----1-0 ->       2'10 5'10001
+  transition:       2'01 10'---------1 ->       2'00 5'00001
+
+2.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_mdu.present_state$2076' from module `\riscv_top'.
+  Merging pattern 10'-------000 and 10'-------100 from group (0 0 5'00010).
+  Merging pattern 10'-------100 and 10'-------000 from group (0 0 5'00010).
+  Merging pattern 10'-------0-0 and 10'-------1-0 from group (1 0 5'00100).
+  Merging pattern 10'-------1-0 and 10'-------0-0 from group (1 0 5'00100).
+  Merging pattern 10'---------0 and 10'---------1 from group (1 0 5'00100).
+  Merging pattern 10'---------1 and 10'---------0 from group (1 0 5'00100).
+  Merging pattern 10'--1----0-0 and 10'--1----1-0 from group (2 1 5'10001).
+  Merging pattern 10'--1----1-0 and 10'--1----0-0 from group (2 1 5'10001).
+  Merging pattern 10'--0----0-0 and 10'--0----1-0 from group (2 2 5'01001).
+  Merging pattern 10'--0----1-0 and 10'--0----0-0 from group (2 2 5'01001).
+
+2.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 17 unused cells and 17 unused wires.
+<suppressed ~19 debug messages>
+
+2.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_mdu.present_state$2076' from module `\riscv_top'.
+  Removing unused output signal $procmux$1777_Y [0].
+  Removing unused output signal $procmux$1777_Y [1].
+
+2.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\u_mdu.present_state$2076' from module `\riscv_top' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> --1
+  10 -> -1-
+  01 -> 1--
+
+2.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\u_mdu.present_state$2076' from module `riscv_top':
+-------------------------------------
+
+  Information on FSM $fsm$\u_mdu.present_state$2076 (\u_mdu.present_state):
+
+  Number of input signals:   10
+  Number of output signals:   3
+  Number of state bits:       3
+
+  Input signals:
+    0: \reset
+    1: \id_ex_if.out [13]
+    2: \u_mdu.mul_div_sel
+    3: $216y
+    4: $221y
+    5: $225y
+    6: $230y
+    7: $379y
+    8: $405y
+    9: $416y
+
+  Output signals:
+    0: $procmux$103_CMP
+    1: $procmux$1015_CMP
+    2: $procmux$1342_CMP
+
+  State encoding:
+    0:      3'--1  <RESET STATE>
+    1:      3'-1-
+    2:      3'1--
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 10'--------00   ->     0 3'010
+      1:     0 10'10-0000110   ->     0 3'010
+      2:     0 10'---------1   ->     0 3'010
+      3:     0 10'10----1110   ->     1 3'010
+      4:     0 10'10--1--110   ->     1 3'010
+      5:     0 10'-1-----110   ->     1 3'010
+      6:     0 10'-------010   ->     2 3'010
+      7:     0 10'10---1-110   ->     2 3'010
+      8:     0 10'10-1---110   ->     2 3'010
+      9:     0 10'00-----110   ->     2 3'010
+     10:     1 10'----------   ->     0 3'100
+     11:     2 10'---------1   ->     0 3'001
+     12:     2 10'--1------0   ->     1 3'001
+     13:     2 10'--0------0   ->     2 3'001
+
+-------------------------------------
+
+2.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\u_mdu.present_state$2076' from module `\riscv_top'.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~3 debug messages>
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 413 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~257 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 413 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $driver$pc_if.out.pc ($dff) from module riscv_top (D = $pc_if.out$206, Q = \pc_if.out, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$2134 ($sdff) from module riscv_top (D = \pc_mux_if.out, Q = \pc_if.out).
+Adding EN signal on $driver$if_id_if.out.id_instr ($adff) from module riscv_top (D = $if_id_if.out$246 [95:64], Q = \if_id_if.out [95:64]).
+Adding EN signal on $driver$if_id_if.out.id_pc ($adff) from module riscv_top (D = $if_id_if.out$246 [63:32], Q = \if_id_if.out [63:32]).
+Adding EN signal on $driver$if_id_if.out.id_pc4 ($adff) from module riscv_top (D = $if_id_if.out$246 [31:0], Q = \if_id_if.out [31:0]).
+Adding EN signal on $driver$id_ex_if.out.ex_readdata1 ($adff) from module riscv_top (D = $id_ex_if.out$301 [193:162], Q = \id_ex_if.out [193:162]).
+Adding EN signal on $driver$id_ex_if.out.ex_readdata2 ($adff) from module riscv_top (D = $id_ex_if.out$301 [161:130], Q = \id_ex_if.out [161:130]).
+Adding EN signal on $driver$id_ex_if.out.ex_immext ($adff) from module riscv_top (D = $id_ex_if.out$301 [129:98], Q = \id_ex_if.out [129:98]).
+Adding EN signal on $driver$id_ex_if.out.ex_pc4 ($adff) from module riscv_top (D = $id_ex_if.out$301 [97:66], Q = \id_ex_if.out [97:66]).
+Adding EN signal on $driver$id_ex_if.out.ex_addr ($adff) from module riscv_top (D = $id_ex_if.out$301 [65:34], Q = \id_ex_if.out [65:34]).
+Adding EN signal on $driver$id_ex_if.out.ex_rs ($adff) from module riscv_top (D = $id_ex_if.out$301 [33:29], Q = \id_ex_if.out [33:29]).
+Adding EN signal on $driver$id_ex_if.out.ex_rt ($adff) from module riscv_top (D = $id_ex_if.out$301 [28:24], Q = \id_ex_if.out [28:24]).
+Adding EN signal on $driver$id_ex_if.out.ex_rd ($adff) from module riscv_top (D = $id_ex_if.out$301 [23:19], Q = \id_ex_if.out [23:19]).
+Adding EN signal on $driver$id_ex_if.out.ex_regwrite ($adff) from module riscv_top (D = $id_ex_if.out$301 [18], Q = \id_ex_if.out [18]).
+Adding EN signal on $driver$id_ex_if.out.ex_memread ($adff) from module riscv_top (D = $id_ex_if.out$301 [17], Q = \id_ex_if.out [17]).
+Adding EN signal on $driver$id_ex_if.out.ex_memwrite ($adff) from module riscv_top (D = $id_ex_if.out$301 [16], Q = \id_ex_if.out [16]).
+Adding EN signal on $driver$id_ex_if.out.ex_branch ($adff) from module riscv_top (D = $id_ex_if.out$301 [15], Q = \id_ex_if.out [15]).
+Adding EN signal on $driver$id_ex_if.out.ex_opb5 ($adff) from module riscv_top (D = $id_ex_if.out$301 [14], Q = \id_ex_if.out [14]).
+Adding EN signal on $driver$id_ex_if.out.ex_mdu_en ($adff) from module riscv_top (D = $id_ex_if.out$301 [13], Q = \id_ex_if.out [13]).
+Adding EN signal on $driver$id_ex_if.out.ex_memtoreg ($adff) from module riscv_top (D = $id_ex_if.out$301 [12:11], Q = \id_ex_if.out [12:11]).
+Adding EN signal on $driver$id_ex_if.out.ex_funct7b5 ($adff) from module riscv_top (D = $id_ex_if.out$301 [10], Q = \id_ex_if.out [10]).
+Adding EN signal on $driver$id_ex_if.out.ex_funct3 ($adff) from module riscv_top (D = $id_ex_if.out$301 [9:7], Q = \id_ex_if.out [9:7]).
+Adding EN signal on $driver$id_ex_if.out.ex_instr_sel ($adff) from module riscv_top (D = $id_ex_if.out$301 [6:3], Q = \id_ex_if.out [6:3]).
+Adding EN signal on $driver$id_ex_if.out.ex_alusrc ($adff) from module riscv_top (D = $id_ex_if.out$301 [2], Q = \id_ex_if.out [2]).
+Adding SRST signal on $driver$u_mdu.counter ($dff) from module riscv_top (D = \u_mdu.next_counter, Q = \u_mdu.counter, rval = 6'100000).
+Adding EN signal on $auto$ff.cc:337:slice$2158 ($sdff) from module riscv_top (D = $procmux$136_Y, Q = \u_mdu.counter).
+Adding SRST signal on $driver$u_mdu.mul_div_reg2 ($dff) from module riscv_top (D = \u_mdu.next_mul_div_reg2, Q = \u_mdu.mul_div_reg2, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$2160 ($sdff) from module riscv_top (D = \u_mdu.next_mul_div_reg2, Q = \u_mdu.mul_div_reg2).
+Adding SRST signal on $driver$u_mdu.pdt_rem ($dff) from module riscv_top (D = \u_mdu.next_pdt_rem, Q = \u_mdu.pdt_rem, rval = 65'00000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$2176 ($sdff) from module riscv_top (D = \u_mdu.next_pdt_rem [31:0], Q = \u_mdu.pdt_rem [31:0]).
+Adding EN signal on $auto$ff.cc:337:slice$2176 ($sdff) from module riscv_top (D = \u_mdu.next_pdt_rem [63:32], Q = \u_mdu.pdt_rem [63:32]).
+Adding EN signal on $auto$ff.cc:337:slice$2176 ($sdff) from module riscv_top (D = \u_mdu.next_pdt_rem [64], Q = \u_mdu.pdt_rem [64]).
+Adding SRST signal on $driver$u_mdu.sign ($dff) from module riscv_top (D = \u_mdu.next_sign, Q = \u_mdu.sign, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2232 ($sdff) from module riscv_top (D = \u_mdu.next_sign, Q = \u_mdu.sign).
+Adding EN signal on $driver$id_ex_if.out.ex_aluop ($adff) from module riscv_top (D = $id_ex_if.out$301 [1:0], Q = \id_ex_if.out [1:0]).
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 9 unused cells and 16 unused wires.
+<suppressed ~11 debug messages>
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~9 debug messages>
+
+2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~248 debug messages>
+
+2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 442 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 431 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 430 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 16 unused wires.
+<suppressed ~1 debug messages>
+
+2.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~248 debug messages>
+
+2.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 430 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.8.23. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 4 bits (of 6) from port B of cell riscv_top.$auto$simple.cc:194:make_patterns_logic$2219 ($ne).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$auto$simple.cc:194:make_patterns_logic$2210 ($ne).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$auto$simple.cc:194:make_patterns_logic$2206 ($ne).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$auto$simple.cc:194:make_patterns_logic$2189 ($ne).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$auto$simple.cc:194:make_patterns_logic$2187 ($ne).
+Removed top 2 bits (of 5) from port B of cell riscv_top.$auto$fsm_map.cc:77:implement_pattern_cache$2126 ($eq).
+Removed top 1 bits (of 3) from port B of cell riscv_top.$auto$fsm_map.cc:77:implement_pattern_cache$2114 ($eq).
+Removed top 29 bits (of 32) from port B of cell riscv_top.$240 ($add).
+Removed top 31 bits (of 32) from mux cell riscv_top.$319 ($mux).
+Removed top 31 bits (of 32) from mux cell riscv_top.$321 ($mux).
+Removed top 63 bits (of 64) from port B of cell riscv_top.$381 ($add).
+Removed top 1 bits (of 33) from port A of cell riscv_top.$384 ($add).
+Removed top 1 bits (of 33) from port B of cell riscv_top.$384 ($add).
+Removed top 1 bits (of 3) from port B of cell riscv_top.$393 ($eq).
+Removed top 1 bits (of 3) from port B of cell riscv_top.$395 ($eq).
+Removed top 31 bits (of 32) from port B of cell riscv_top.$448 ($add).
+Removed top 31 bits (of 32) from port B of cell riscv_top.$451 ($add).
+Removed top 31 bits (of 32) from port B of cell riscv_top.$486 ($add).
+Removed top 31 bits (of 32) from port B of cell riscv_top.$491 ($add).
+Removed top 5 bits (of 6) from port B of cell riscv_top.$495 ($sub).
+Removed top 1 bits (of 33) from port B of cell riscv_top.$496 ($sub).
+Removed top 29 bits (of 32) from port B of cell riscv_top.$545 ($sub).
+Removed top 29 bits (of 32) from port B of cell riscv_top.$556 ($sub).
+Removed top 2 bits (of 3) from port B of cell riscv_top.$596 ($eq).
+Removed top 1 bits (of 2) from port B of cell riscv_top.$procmux$14_CMP0 ($eq).
+Removed top 2 bits (of 4) from mux cell riscv_top.$procmux$16 ($mux).
+Removed top 2 bits (of 4) from mux cell riscv_top.$procmux$26 ($mux).
+Removed top 1 bits (of 2) from port B of cell riscv_top.$procmux$38_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$47_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell riscv_top.$procmux$48_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell riscv_top.$procmux$49_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell riscv_top.$procmux$50_CMP0 ($eq).
+Removed top 1 bits (of 65) from mux cell riscv_top.$procmux$157 ($mux).
+Removed top 1 bits (of 65) from mux cell riscv_top.$procmux$176 ($mux).
+Removed top 1 bits (of 65) from mux cell riscv_top.$procmux$191 ($mux).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1801_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1802_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1803_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1804_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell riscv_top.$procmux$1805_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell riscv_top.$procmux$1806_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell riscv_top.$procmux$1807_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1815_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1816_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell riscv_top.$procmux$1817_CMP0 ($eq).
+Removed top 3 bits (of 4) from mux cell riscv_top.$procmux$1824 ($mux).
+Removed top 3 bits (of 4) from mux cell riscv_top.$procmux$1853 ($mux).
+Removed top 1 bits (of 2) from port B of cell riscv_top.$procmux$1864_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell riscv_top.$procmux$1879_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell riscv_top.$procmux$1884_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell riscv_top.$procmux$1885_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell riscv_top.$procmux$1886_CMP0 ($eq).
+Removed top 6 bits (of 17) from mux cell riscv_top.$procmux$1924 ($pmux).
+Removed top 3 bits (of 17) from mux cell riscv_top.$procmux$1934 ($pmux).
+Removed top 1 bits (of 3) from port B of cell riscv_top.$procmux$1937_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell riscv_top.$procmux$1938_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell riscv_top.$procmux$1951_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell riscv_top.$procmux$1952_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell riscv_top.$procmux$2061_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell riscv_top.$procmux$2061_CMP1 ($eq).
+Removed top 2 bits (of 7) from port B of cell riscv_top.$procmux$2064_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell riscv_top.$procmux$2064_CMP1 ($eq).
+Removed top 2 bits (of 4) from wire riscv_top.$hazard_if.out$623.
+Removed top 2 bits (of 4) from wire riscv_top.$hazard_if.out$622.
+Removed top 1 bits (of 65) from wire riscv_top.$procmux$176_Y.
+Removed top 6 bits (of 17) from wire riscv_top.$procmux$1924_Y.
+Removed top 3 bits (of 17) from wire riscv_top.$procmux$1934_Y.
+Removed top 1 bits (of 65) from wire riscv_top.$procmux$157_Y.
+Removed top 31 bits (of 32) from wire riscv_top.$321y.
+Removed top 31 bits (of 32) from wire riscv_top.$319y.
+Removed top 3 bits (of 4) from wire riscv_top.$alu_ctrl_if.out$306.
+Removed top 3 bits (of 4) from wire riscv_top.$alu_ctrl_if.out$305.
+Removed top 1 bits (of 65) from wire riscv_top.$procmux$191_Y.
+
+2.10. Executing PEEPOPT pass (run peephole optimizers).
+
+2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~1 debug messages>
+
+2.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module riscv_top:
+  creating $macc model for $496 ($sub).
+  creating $macc model for $495 ($sub).
+  creating $macc model for $491 ($add).
+  creating $macc model for $486 ($add).
+  creating $macc model for $451 ($add).
+  creating $macc model for $448 ($add).
+  creating $macc model for $384 ($add).
+  creating $macc model for $381 ($add).
+  creating $macc model for $314 ($sub).
+  creating $macc model for $313 ($add).
+  creating $macc model for $296 ($add).
+  creating $macc model for $294 ($add).
+  creating $macc model for $545 ($sub).
+  creating $macc model for $240 ($add).
+  creating $macc model for $544 ($add).
+  creating $macc model for $556 ($sub).
+  creating $macc model for $555 ($add).
+  merging $macc model for $555 into $556.
+  merging $macc model for $544 into $545.
+  creating $alu model for $macc $240.
+  creating $alu model for $macc $294.
+  creating $alu model for $macc $296.
+  creating $alu model for $macc $313.
+  creating $alu model for $macc $314.
+  creating $alu model for $macc $381.
+  creating $alu model for $macc $384.
+  creating $alu model for $macc $448.
+  creating $alu model for $macc $451.
+  creating $alu model for $macc $486.
+  creating $alu model for $macc $491.
+  creating $alu model for $macc $495.
+  creating $alu model for $macc $496.
+  creating $macc cell for $545: $auto$alumacc.cc:399:replace_macc$2260
+  creating $macc cell for $556: $auto$alumacc.cc:399:replace_macc$2261
+  creating $alu model for $320 ($lt): merged with $314.
+  creating $alu model for $318 ($lt): merged with $314.
+  creating $alu model for $16 ($ge): new $alu
+  creating $alu model for $15 ($lt): merged with $16.
+  creating $alu model for $14 ($ge): merged with $16.
+  creating $alu model for $13 ($lt): merged with $16.
+  creating $alu model for $12 ($ne): merged with $16.
+  creating $alu model for $11 ($eq): merged with $16.
+  creating $alu cell for $16, $15, $14, $13, $12, $11: $auto$alumacc.cc:548:replace_alu$2263
+  creating $alu cell for $496: $auto$alumacc.cc:548:replace_alu$2288
+  creating $alu cell for $495: $auto$alumacc.cc:548:replace_alu$2291
+  creating $alu cell for $491: $auto$alumacc.cc:548:replace_alu$2294
+  creating $alu cell for $486: $auto$alumacc.cc:548:replace_alu$2297
+  creating $alu cell for $451: $auto$alumacc.cc:548:replace_alu$2300
+  creating $alu cell for $448: $auto$alumacc.cc:548:replace_alu$2303
+  creating $alu cell for $384: $auto$alumacc.cc:548:replace_alu$2306
+  creating $alu cell for $381: $auto$alumacc.cc:548:replace_alu$2309
+  creating $alu cell for $314, $320, $318: $auto$alumacc.cc:548:replace_alu$2312
+  creating $alu cell for $313: $auto$alumacc.cc:548:replace_alu$2321
+  creating $alu cell for $296: $auto$alumacc.cc:548:replace_alu$2324
+  creating $alu cell for $294: $auto$alumacc.cc:548:replace_alu$2327
+  creating $alu cell for $240: $auto$alumacc.cc:548:replace_alu$2330
+  created 14 $alu and 2 $macc cells.
+
+2.13. Executing SHARE pass (SAT-based resource sharing).
+Found 5 cells in module riscv_top that may be considered for resource sharing.
+  Analyzing resource sharing options for $279 ($memrd_v2):
+    Found 3 activation_patterns using ctrl signal { $procmux$1879_CMP $278y $50y $46y \u_hazard_unit.branch_hazard \u_reg_file.write_condition1 \id_jump_eff \id_ex_if.id_ex_flush }.
+    Found 1 candidates: $284
+    Analyzing resource sharing with $284 ($memrd_v2):
+      Found 1 activation_patterns using ctrl signal { $283y \u_reg_file.write_condition2 \id_ex_if.id_ex_flush }.
+      Activation pattern for cell $279: { $procmux$1879_CMP $278y $50y $46y \u_hazard_unit.branch_hazard \u_reg_file.write_condition1 \id_jump_eff } = 7'1000001
+      Activation pattern for cell $279: { $procmux$1879_CMP $278y $50y $46y \u_reg_file.write_condition1 \id_ex_if.id_ex_flush } = 6'100000
+      Activation pattern for cell $279: { $278y \u_reg_file.write_condition1 \id_ex_if.id_ex_flush } = 3'000
+      Activation pattern for cell $284: { $283y \u_reg_file.write_condition2 \id_ex_if.id_ex_flush } = 3'000
+      Size of SAT problem: 200 cells, 10686 variables, 28199 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { $procmux$1879_CMP $283y $278y $50y $46y \u_hazard_unit.branch_hazard \u_reg_file.write_condition2 \u_reg_file.write_condition1 \id_jump_eff \id_ex_if.id_ex_flush } = 10'0000000000
+  Analyzing resource sharing options for $284 ($memrd_v2):
+    Found 1 activation_patterns using ctrl signal { $283y \u_reg_file.write_condition2 \id_ex_if.id_ex_flush }.
+    No candidates found.
+  Analyzing resource sharing options for $322 ($shl):
+    Found 1 activation_patterns using ctrl signal { $procmux$1801_CMP \id_ex_if.out [13] }.
+    No candidates found.
+  Analyzing resource sharing options for $323 ($shr):
+    Found 1 activation_patterns using ctrl signal { $procmux$1800_CMP \id_ex_if.out [13] }.
+    No candidates found.
+  Analyzing resource sharing options for $324 ($sshr):
+    Found 1 activation_patterns using ctrl signal { $procmux$1799_CMP \id_ex_if.out [13] }.
+    No candidates found.
+
+2.14. Executing OPT pass (performing simple optimizations).
+
+2.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~1 debug messages>
+
+2.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 437 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~248 debug messages>
+
+2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 437 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 3 unused cells and 11 unused wires.
+<suppressed ~4 debug messages>
+
+2.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~248 debug messages>
+
+2.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 434 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.14.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.15. Executing MEMORY pass.
+
+2.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing riscv_top.u_reg_file.reg_mem write port 0.
+
+2.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\u_reg_file.reg_mem'[0] in module `\riscv_top': no output FF found.
+Checking read port `\u_reg_file.reg_mem'[1] in module `\riscv_top': FF found, but with a mux select that doesn't seem to correspond to transparency logic.
+Checking read port address `\u_reg_file.reg_mem'[0] in module `\riscv_top': no address FF found.
+Checking read port address `\u_reg_file.reg_mem'[1] in module `\riscv_top': no address FF found.
+
+2.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory riscv_top.u_reg_file.reg_mem by address:
+
+2.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.17. Executing OPT pass (performing simple optimizations).
+
+2.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~58 debug messages>
+
+2.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 388 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$2135 ($sdffe) from module riscv_top (D = \pc_mux_if.out [1:0], Q = \pc_if.out [1:0]).
+
+2.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 8 unused cells and 49 unused wires.
+<suppressed ~9 debug messages>
+
+2.17.5. Rerunning OPT passes. (Removed registers in this run.)
+
+2.17.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~2 debug messages>
+
+2.17.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 384 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.17.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.17.10. Finished fast OPT passes.
+
+2.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \u_reg_file.reg_mem in module \riscv_top:
+  created 32 $dff cells and 0 static cells of width 32.
+  read interface: 0 $dff and 62 $mux cells.
+  write interface: 32 write mux blocks.
+
+2.19. Executing OPT pass (performing simple optimizations).
+
+2.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~10 debug messages>
+
+2.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 594 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~389 debug messages>
+
+2.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+    Consolidated identical input bits for $mux cell $procmux$1331:
+      Old ports: A=$mdu_if.out$399, B={ $mdu_if.out$513 [32:1] $mdu_if.out$399 [0] }, Y=\mdu_if.out
+      New ports: A=$mdu_if.out$399 [32:1], B=$mdu_if.out$513 [32:1], Y=\mdu_if.out [32:1]
+      New connections: \mdu_if.out [0] = $mdu_if.out$399 [0]
+    Consolidated identical input bits for $mux cell $procmux$2007:
+      Old ports: A={ \imem_rdata \pc_if.out \pc4_if.out [31:2] \pc_if.out [1:0] }, B=96'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, Y=$if_id_if.out$246
+      New ports: A={ \imem_rdata \pc_if.out [31:2] \pc4_if.out [31:2] \pc_if.out [1:0] }, B=94'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, Y={ $if_id_if.out$246 [95:34] $if_id_if.out$246 [31:0] }
+      New connections: $if_id_if.out$246 [33:32] = $if_id_if.out$246 [1:0]
+    Consolidated identical input bits for $mux cell $procmux$33:
+      Old ports: A={ 2'00 $auto$wreduce.cc:513:run$2249 [1:0] }, B=4'1101, Y=\hazard_if.out
+      New ports: A={ 1'0 $auto$wreduce.cc:513:run$2249 [1:0] }, B=3'101, Y=\hazard_if.out [2:0]
+      New connections: \hazard_if.out [3] = \hazard_if.out [2]
+    Consolidated identical input bits for $mux cell $procmux$1590:
+      Old ports: A={ 33'000000000000000000000000000000000 \alusrc_mux_if.in [64:33] }, B={ 33'000000000000000000000000000000000 $347y }, Y=$procmux$1590_Y
+      New ports: A=\alusrc_mux_if.in [64:33], B=$347y, Y=$procmux$1590_Y [31:0]
+      New connections: $procmux$1590_Y [64:32] = 33'000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $procmux$16:
+      Old ports: A=2'00, B=2'10, Y=$auto$wreduce.cc:513:run$2250 [1:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:513:run$2250 [1]
+      New connections: $auto$wreduce.cc:513:run$2250 [0] = 1'0
+    Consolidated identical input bits for $pmux cell $procmux$1934:
+      Old ports: A=14'00000000000000, B=70'1110001000000011100010000001111000100000101110001000001111100010000100, Y=$auto$wreduce.cc:513:run$2253 [13:0]
+      New ports: A=4'0000, B=20'10001001101010111100, Y={ $auto$wreduce.cc:513:run$2253 [7] $auto$wreduce.cc:513:run$2253 [2:0] }
+      New connections: { $auto$wreduce.cc:513:run$2253 [13:8] $auto$wreduce.cc:513:run$2253 [6:3] } = { $auto$wreduce.cc:513:run$2253 [7] $auto$wreduce.cc:513:run$2253 [7] $auto$wreduce.cc:513:run$2253 [7] 7'0000000 }
+    Consolidated identical input bits for $pmux cell $procmux$1924:
+      Old ports: A=11'00000000000, B=33'100100110101001001101110010011001, Y=$auto$wreduce.cc:513:run$2252 [10:0]
+      New ports: A=3'000, B=9'110111101, Y={ $auto$wreduce.cc:513:run$2252 [3] $auto$wreduce.cc:513:run$2252 [1:0] }
+      New connections: { $auto$wreduce.cc:513:run$2252 [10:4] $auto$wreduce.cc:513:run$2252 [2] } = { $auto$wreduce.cc:513:run$2252 [3] 2'00 $auto$wreduce.cc:513:run$2252 [3] 2'00 $auto$wreduce.cc:513:run$2252 [3] 1'0 }
+    Consolidated identical input bits for $pmux cell $procmux$1912:
+      Old ports: A=17'00000000000000000, B=85'110000010001010001100000100010011111000001000100110110000010001001010100000100010xxxx, Y=$procmux$1912_Y
+      New ports: A=6'000000, B=30'11100011011111011011010101xxxx, Y={ $procmux$1912_Y [16] $procmux$1912_Y [5] $procmux$1912_Y [3:0] }
+      New connections: { $procmux$1912_Y [15:6] $procmux$1912_Y [4] } = { $procmux$1912_Y [5] 5'00000 $procmux$1912_Y [5] 4'0000 }
+    Consolidated identical input bits for $pmux cell $procmux$1882:
+      Old ports: A={ \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95:84] }, B={ \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95:89] \if_id_if.out [75:71] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [71] \if_id_if.out [94:89] \if_id_if.out [75:72] 1'0 \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [83:76] \if_id_if.out [84] \if_id_if.out [94:85] 1'0 \if_id_if.out [95:76] 12'000000000000 }, Y=\immext_if.immext
+      New ports: A={ \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95:84] }, B={ \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95:89] \if_id_if.out [75:71] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [71] \if_id_if.out [94:89] \if_id_if.out [75:72] 1'0 \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [95] \if_id_if.out [83:76] \if_id_if.out [84] \if_id_if.out [94:85] 1'0 \if_id_if.out [94:76] 12'000000000000 }, Y=\immext_if.immext [30:0]
+      New connections: \immext_if.immext [31] = \if_id_if.out [95]
+  Optimizing cells in module \riscv_top.
+    Consolidated identical input bits for $mux cell $procmux$1638:
+      Old ports: A=$procmux$1590_Y, B={ 33'000000000000000000000000000000000 $347y }, Y=$procmux$1638_Y
+      New ports: A=$procmux$1590_Y [31:0], B=$347y, Y=$procmux$1638_Y [31:0]
+      New connections: $procmux$1638_Y [64:32] = 33'000000000000000000000000000000000
+  Optimizing cells in module \riscv_top.
+    Consolidated identical input bits for $mux cell $procmux$1728:
+      Old ports: A=$procmux$1638_Y, B={ 1'0 $procmux$1431_Y }, Y=$procmux$1728_Y
+      New ports: A={ 32'00000000000000000000000000000000 $procmux$1638_Y [31:0] }, B=$procmux$1431_Y, Y=$procmux$1728_Y [63:0]
+      New connections: $procmux$1728_Y [64] = 1'0
+  Optimizing cells in module \riscv_top.
+Performed a total of 11 changes.
+
+2.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 594 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 593 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 592 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+2.19.6. Executing OPT_SHARE pass.
+
+2.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 101 unused wires.
+<suppressed ~1 debug messages>
+
+2.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~1 debug messages>
+
+2.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~385 debug messages>
+
+2.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 591 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.19.14. Executing OPT_SHARE pass.
+
+2.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\u_reg_file.reg_mem[0]$2345 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[0]).
+Adding EN signal on $memory\u_reg_file.reg_mem[1]$2347 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[1]).
+Adding EN signal on $memory\u_reg_file.reg_mem[2]$2349 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[2]).
+Adding EN signal on $memory\u_reg_file.reg_mem[3]$2351 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[3]).
+Adding EN signal on $memory\u_reg_file.reg_mem[4]$2353 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[4]).
+Adding EN signal on $memory\u_reg_file.reg_mem[5]$2355 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[5]).
+Adding EN signal on $memory\u_reg_file.reg_mem[6]$2357 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[6]).
+Adding EN signal on $memory\u_reg_file.reg_mem[7]$2359 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[7]).
+Adding EN signal on $memory\u_reg_file.reg_mem[8]$2361 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[8]).
+Adding EN signal on $memory\u_reg_file.reg_mem[9]$2363 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[9]).
+Adding EN signal on $memory\u_reg_file.reg_mem[10]$2365 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[10]).
+Adding EN signal on $memory\u_reg_file.reg_mem[11]$2367 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[11]).
+Adding EN signal on $memory\u_reg_file.reg_mem[12]$2369 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[12]).
+Adding EN signal on $memory\u_reg_file.reg_mem[13]$2371 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[13]).
+Adding EN signal on $memory\u_reg_file.reg_mem[14]$2373 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[14]).
+Adding EN signal on $memory\u_reg_file.reg_mem[15]$2375 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[15]).
+Adding EN signal on $memory\u_reg_file.reg_mem[16]$2377 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[16]).
+Adding EN signal on $memory\u_reg_file.reg_mem[17]$2379 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[17]).
+Adding EN signal on $memory\u_reg_file.reg_mem[18]$2381 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[18]).
+Adding EN signal on $memory\u_reg_file.reg_mem[19]$2383 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[19]).
+Adding EN signal on $memory\u_reg_file.reg_mem[20]$2385 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[20]).
+Adding EN signal on $memory\u_reg_file.reg_mem[21]$2387 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[21]).
+Adding EN signal on $memory\u_reg_file.reg_mem[22]$2389 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[22]).
+Adding EN signal on $memory\u_reg_file.reg_mem[23]$2391 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[23]).
+Adding EN signal on $memory\u_reg_file.reg_mem[24]$2393 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[24]).
+Adding EN signal on $memory\u_reg_file.reg_mem[25]$2395 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[25]).
+Adding EN signal on $memory\u_reg_file.reg_mem[26]$2397 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[26]).
+Adding EN signal on $memory\u_reg_file.reg_mem[27]$2399 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[27]).
+Adding EN signal on $memory\u_reg_file.reg_mem[28]$2401 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[28]).
+Adding EN signal on $memory\u_reg_file.reg_mem[29]$2403 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[29]).
+Adding EN signal on $memory\u_reg_file.reg_mem[30]$2405 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[30]).
+Adding EN signal on $memory\u_reg_file.reg_mem[31]$2407 ($dff) from module riscv_top (D = \reg_store_mux_if.writedata, Q = \u_reg_file.reg_mem[31]).
+
+2.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 32 unused cells and 33 unused wires.
+<suppressed ~33 debug messages>
+
+2.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.19.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.19.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \riscv_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~282 debug messages>
+
+2.19.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \riscv_top.
+Performed a total of 0 changes.
+
+2.19.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 559 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.19.22. Executing OPT_SHARE pass.
+
+2.19.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+
+2.19.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.19.26. Finished fast OPT passes. (There is nothing left to do.)
+
+2.20. Executing TECHMAP pass (map to technology primitives).
+
+2.20.1. Executing Verilog-2005 frontend: /home/aditya-mehta/Downloads/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/aditya-mehta/Downloads/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$44a13d10af618e7fbe7b9aad2f6151ffcee1e2fa\_90_alu for cells of type $alu.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$2653f68ddb8eab7b1907b4a20767b72a824a7a36\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$cc80a4e89b0341cb117f5d28b0e7244620640141\_90_alu for cells of type $alu.
+Using template $paramod$857150d3a9b7fb38b73bbaa31ff652415e553f98\_90_alu for cells of type $alu.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod$a04dd9d4d8b430140c4ff94b50470fb380fda2a0\_90_alu for cells of type $alu.
+Using template $paramod$ba2b8c117ce4915aa78c6334bae512cf5c3ff68e\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $or.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \mem_wb_if.out [71:40] (32 bits, unsigned)
+  add \mem_wb_if.out [39:8] (32 bits, unsigned)
+  add 32'11111111111111111111111111111100 (32 bits, unsigned)
+  add \ex_mem_if.out [109:78] (32 bits, unsigned)
+  add \ex_mem_if.out [45:14] (32 bits, unsigned)
+  add 32'11111111111111111111111111111100 (32 bits, unsigned)
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$constmap:6111415c3ecfd9bb520e2072bfee38e7d8bfb139$paramod$335cfd09f1afa8139c4aafcbbe5f361887b79c5e\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:6111415c3ecfd9bb520e2072bfee38e7d8bfb139$paramod$feecc7a0dbd012970970f2858f15e786e251f677\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:6111415c3ecfd9bb520e2072bfee38e7d8bfb139$paramod$e765c459d3029c22a22a27989e94858fd9ebfa9c\_90_shift_ops_shr_shl_sshl_sshr for cells of type $sshr.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $pmux.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000001000000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001000000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~5075 debug messages>
+
+2.21. Executing OPT pass (performing simple optimizations).
+
+2.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~5699 debug messages>
+
+2.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 13131 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12534 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12372 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12311 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12279 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12265 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12251 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12237 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12226 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12221 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 12220 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~2733 debug messages>
+Removed a total of 911 cells.
+
+2.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$4309 ($_SDFFE_PP0P_) from module riscv_top (D = \u_mdu.next_pdt_rem [32], Q = \u_mdu.pdt_rem [32]).
+Adding EN signal on $auto$ff.cc:337:slice$4391 ($_SDFFE_PP0P_) from module riscv_top (D = \u_mdu.next_pdt_rem [0], Q = \u_mdu.pdt_rem [0]).
+
+2.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 337 unused cells and 2641 unused wires.
+<suppressed ~338 debug messages>
+
+2.21.5. Rerunning OPT passes. (Removed registers in this run.)
+
+2.21.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~12 debug messages>
+
+2.21.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 11896 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 11890 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 11888 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 11887 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+2.21.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~1 debug messages>
+
+2.21.10. Finished fast OPT passes.
+
+2.22. Executing ABC pass (technology mapping using ABC).
+
+2.22.1. Extracting gate netlist of module `\riscv_top' to `<abc-temp-dir>/input.blif'..
+Replacing 68 occurrences of constant undef bits with constant zero bits
+
+2.22.1.1. Executed ABC.
+Extracted 10222 gates and 11954 wires to a netlist network with 1729 inputs and 674 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+2.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:     2882
+ABC RESULTS:            ANDNOT cells:      352
+ABC RESULTS:               MUX cells:     1410
+ABC RESULTS:              NAND cells:     4011
+ABC RESULTS:               NOR cells:      150
+ABC RESULTS:               NOT cells:       74
+ABC RESULTS:                OR cells:     1569
+ABC RESULTS:             ORNOT cells:      442
+ABC RESULTS:              XNOR cells:      360
+ABC RESULTS:               XOR cells:      211
+ABC RESULTS:              ZERO cells:        1
+ABC RESULTS:        internal signals:     9551
+ABC RESULTS:           input signals:     1729
+ABC RESULTS:          output signals:      674
+Removing temp directory.
+Removing global temp directory.
+
+2.23. Executing OPT pass (performing simple optimizations).
+
+2.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~41 debug messages>
+
+2.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 13126 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+Handling never-active EN on $auto$ff.cc:337:slice$3965 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3934 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3935 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3936 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3937 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3938 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3939 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3940 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3941 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3942 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3943 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3944 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3945 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3946 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3947 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3948 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3949 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3950 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3951 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3952 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3953 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3954 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3955 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3956 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3957 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3958 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3959 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3960 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3961 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3962 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3963 ($_DFFE_PP_) from module riscv_top (removing D path).
+Handling never-active EN on $auto$ff.cc:337:slice$3964 ($_DFFE_PP_) from module riscv_top (removing D path).
+
+2.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 4905 unused wires.
+<suppressed ~24 debug messages>
+
+2.23.5. Rerunning OPT passes. (Removed registers in this run.)
+
+2.23.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+
+2.23.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 13094 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Removed a total of 0 cells.
+
+2.23.8. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$4492 ($_SDFFE_PP0P_) from module riscv_top (D = \u_mdu.next_mul_div_reg2 [27], Q = \u_mdu.mul_div_reg2 [27]).
+Adding EN signal on $auto$ff.cc:337:slice$4493 ($_SDFFE_PP0P_) from module riscv_top (D = \u_mdu.next_mul_div_reg2 [28], Q = \u_mdu.mul_div_reg2 [28]).
+
+2.23.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+2.23.10. Rerunning OPT passes. (Removed registers in this run.)
+
+2.23.11. Executing OPT_EXPR pass (perform const folding).
+Optimizing module riscv_top.
+<suppressed ~6 debug messages>
+
+2.23.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\riscv_top'.
+Computing hashes of 13104 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 13102 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 13101 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 13100 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+Computing hashes of 13099 cells of `\riscv_top'.
+Finding duplicate cells in `\riscv_top'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+2.23.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.23.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~1 debug messages>
+
+2.23.15. Finished fast OPT passes.
+
+2.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `riscv_top'. Setting top module to riscv_top.
+
+2.24.1. Analyzing design hierarchy..
+Top module:  \riscv_top
+
+2.24.2. Analyzing design hierarchy..
+Top module:  \riscv_top
+Removed 0 unused modules.
+
+2.25. Printing statistics.
+
+=== riscv_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    11360 wires
+    15575 wire bits
+      122 public wires
+     4337 public wire bits
+       10 ports
+      168 port bits
+    13099 cells
+      352   $_ANDNOT_
+     2883   $_AND_
+      288   $_DFFE_PP0N_
+      992   $_DFFE_PP_
+      214   $_DFF_PP0_
+        3   $_DFF_P_
+     1410   $_MUX_
+     4011   $_NAND_
+      150   $_NOR_
+       76   $_NOT_
+      442   $_ORNOT_
+     1571   $_OR_
+       30   $_SDFFE_PP0N_
+      105   $_SDFFE_PP0P_
+        1   $_SDFFE_PP1P_
+      360   $_XNOR_
+      211   $_XOR_
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module riscv_top...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_1 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  cell sky130_fd_sc_hd__dlxtn_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_N_.
+  cell sky130_fd_sc_hd__lpflow_inputisolatch_1 (noninv, pins=3, area=13.76) is a direct match for cell type $_DLATCH_P_.
+  cell sky130_fd_sc_hd__dlrtn_1 (noninv, pins=4, area=17.52) is a direct match for cell type $_DLATCH_NN0_.
+  cell sky130_fd_sc_hd__dlrtp_1 (noninv, pins=4, area=16.27) is a direct match for cell type $_DLATCH_PN0_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_1 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    \sky130_fd_sc_hd__dlxtn_1 _DLATCH_N_ (.D( D), .GATE_N( E), .Q( Q));
+    \sky130_fd_sc_hd__lpflow_inputisolatch_1 _DLATCH_P_ (.D( D), .Q( Q), .SLEEP_B( E));
+    \sky130_fd_sc_hd__dlrtn_1 _DLATCH_NN0_ (.D( D), .GATE_N( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    \sky130_fd_sc_hd__dlrtp_1 _DLATCH_PN0_ (.D( D), .GATE( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF/DLATCH cells in module `\riscv_top':
+  mapped 992 $_DFFE_PP_ cells to \sky130_fd_sc_hd__edfxtp_1 cells.
+  mapped 502 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+  mapped 139 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\riscv_top' to `<abc-temp-dir>/input.blif'..
+Replacing 66 occurrences of constant undef bits with constant zero bits
+
+4.1.1. Executed ABC.
+Extracted 12528 gates and 14228 wires to a netlist network with 1697 inputs and 1166 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_efc5f7f4.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 20000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 20000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:      102
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:       48
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      952
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       53
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:      199
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       90
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__a311o_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__a31o_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:      209
+ABC RESULTS:   sky130_fd_sc_hd__a32o_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__a41o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:      141
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       55
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__and4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:      611
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       65
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       91
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      998
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       72
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:      169
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:       36
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand4bb_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:     1257
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:       64
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:      134
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nor4bb_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:      104
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:       74
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:     1416
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__o221a_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:      490
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:      150
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o311a_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:       30
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:       26
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       73
+ABC RESULTS:   sky130_fd_sc_hd__o32a_1 cells:       20
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_1 cells:      102
+ABC RESULTS:   sky130_fd_sc_hd__o41a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__or2_0 cells:       60
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:       68
+ABC RESULTS:   sky130_fd_sc_hd__or3b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      321
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:      117
+ABC RESULTS:        internal signals:    11365
+ABC RESULTS:           input signals:     1697
+ABC RESULTS:          output signals:     1166
+Removing temp directory.
+Removing global temp directory.
+
+5. Executing HILOMAP pass (mapping to constant drivers).
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \riscv_top..
+Removed 0 unused cells and 14155 unused wires.
+<suppressed ~63 debug messages>
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module riscv_top...
+Warning: Wire riscv_top.\imem_addr [31] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [30] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [29] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [28] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [27] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [26] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [25] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [24] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [23] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [22] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [21] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [20] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [19] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [18] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [17] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [16] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [15] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [14] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [13] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [12] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [11] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [10] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [9] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [8] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [7] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [6] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [5] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [4] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [3] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [2] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [1] is used but has no driver.
+Warning: Wire riscv_top.\imem_addr [0] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [31] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [30] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [29] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [28] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [27] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [26] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [25] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [24] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [23] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [22] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [21] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [20] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [19] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [18] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [17] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [16] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [15] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [14] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [13] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [12] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [11] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [10] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [9] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [8] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [7] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [6] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [5] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [4] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [3] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [2] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [1] is used but has no driver.
+Warning: Wire riscv_top.\dmem_addr [0] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [31] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [30] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [29] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [28] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [27] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [26] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [25] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [24] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [23] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [22] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [21] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [20] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [19] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [18] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [17] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [16] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [15] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [14] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [13] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [12] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [11] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [10] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [9] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [8] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [7] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [6] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [5] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [4] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [3] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [2] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [1] is used but has no driver.
+Warning: Wire riscv_top.\dmem_wdata [0] is used but has no driver.
+Warning: Wire riscv_top.\dmem_instr_sel [3] is used but has no driver.
+Warning: Wire riscv_top.\dmem_instr_sel [2] is used but has no driver.
+Warning: Wire riscv_top.\dmem_instr_sel [1] is used but has no driver.
+Warning: Wire riscv_top.\dmem_instr_sel [0] is used but has no driver.
+Warning: Wire riscv_top.\dmem_re is used but has no driver.
+Warning: Wire riscv_top.\dmem_we is used but has no driver.
+Found and reported 102 problems.
+
+8. Printing statistics.
+
+=== riscv_top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     8646        - wires
+    11074        - wire bits
+       60        - public wires
+     2488        - public wire bits
+       10        - ports
+      168        - port bits
+    10315 9.43E+04 cells
+        1   11.261   sky130_fd_sc_hd__a2111o_1
+        8   70.067   sky130_fd_sc_hd__a2111oi_0
+       11   96.342   sky130_fd_sc_hd__a211o_1
+      102  765.734   sky130_fd_sc_hd__a211oi_1
+        1    10.01   sky130_fd_sc_hd__a21bo_1
+       19  142.637   sky130_fd_sc_hd__a21boi_0
+       48  360.346   sky130_fd_sc_hd__a21o_1
+      952  4764.57   sky130_fd_sc_hd__a21oi_1
+       16  160.154   sky130_fd_sc_hd__a221o_1
+       53  464.195   sky130_fd_sc_hd__a221oi_1
+        6   60.058   sky130_fd_sc_hd__a222oi_1
+      199 1.74E+03   sky130_fd_sc_hd__a22o_1
+       90  675.648   sky130_fd_sc_hd__a22oi_1
+       12  105.101   sky130_fd_sc_hd__a2bb2oi_1
+        4   40.038   sky130_fd_sc_hd__a311o_1
+       15  131.376   sky130_fd_sc_hd__a311oi_1
+        7   61.309   sky130_fd_sc_hd__a31o_1
+      209 1.31E+03   sky130_fd_sc_hd__a31oi_1
+        3   30.029   sky130_fd_sc_hd__a32o_1
+       13  113.859   sky130_fd_sc_hd__a32oi_1
+        1    10.01   sky130_fd_sc_hd__a41o_1
+        1    8.758   sky130_fd_sc_hd__a41oi_1
+      141  882.096   sky130_fd_sc_hd__and2_0
+       55   344.08   sky130_fd_sc_hd__and3_1
+        5   43.792   sky130_fd_sc_hd__and4_1
+        1    10.01   sky130_fd_sc_hd__and4b_1
+      611  2293.45   sky130_fd_sc_hd__clkinv_1
+      502 1.26E+04   sky130_fd_sc_hd__dfrtp_1
+      139 2.78E+03   sky130_fd_sc_hd__dfxtp_1
+      992 2.98E+04   sky130_fd_sc_hd__edfxtp_1
+       65  650.624   sky130_fd_sc_hd__maj3_1
+        7   78.826   sky130_fd_sc_hd__mux2_1
+       91  910.874   sky130_fd_sc_hd__mux2i_1
+        6   135.13   sky130_fd_sc_hd__mux4_2
+      998 3.75E+03   sky130_fd_sc_hd__nand2_1
+       72  450.432   sky130_fd_sc_hd__nand2b_1
+      169  845.811   sky130_fd_sc_hd__nand3_1
+       10   75.072   sky130_fd_sc_hd__nand3b_1
+       36  225.216   sky130_fd_sc_hd__nand4_1
+        4   35.034   sky130_fd_sc_hd__nand4b_1
+        1   11.261   sky130_fd_sc_hd__nand4bb_1
+     1257 4.72E+03   sky130_fd_sc_hd__nor2_1
+       64  400.384   sky130_fd_sc_hd__nor2b_1
+      134  670.643   sky130_fd_sc_hd__nor3_1
+       10   75.072   sky130_fd_sc_hd__nor3b_1
+       28  175.168   sky130_fd_sc_hd__nor4_1
+        3   26.275   sky130_fd_sc_hd__nor4b_1
+        1    10.01   sky130_fd_sc_hd__nor4bb_1
+        1   11.261   sky130_fd_sc_hd__o2111a_1
+       18  157.651   sky130_fd_sc_hd__o2111ai_1
+        5   50.048   sky130_fd_sc_hd__o211a_1
+      104  780.749   sky130_fd_sc_hd__o211ai_1
+       74  555.533   sky130_fd_sc_hd__o21a_1
+     1416 7.09E+03   sky130_fd_sc_hd__o21ai_0
+        2   20.019   sky130_fd_sc_hd__o21ba_1
+       10   75.072   sky130_fd_sc_hd__o21bai_1
+       12   135.13   sky130_fd_sc_hd__o221a_1
+      490 4.29E+03   sky130_fd_sc_hd__o221ai_1
+       12  105.101   sky130_fd_sc_hd__o22a_1
+      150    938.4   sky130_fd_sc_hd__o22ai_1
+        5   43.792   sky130_fd_sc_hd__o2bb2ai_1
+        2   20.019   sky130_fd_sc_hd__o311a_1
+       30  262.752   sky130_fd_sc_hd__o311ai_0
+       26  227.718   sky130_fd_sc_hd__o31a_1
+       73  548.026   sky130_fd_sc_hd__o31ai_1
+       20  200.192   sky130_fd_sc_hd__o32a_1
+      102  893.357   sky130_fd_sc_hd__o32ai_1
+        1   11.261   sky130_fd_sc_hd__o41a_1
+        4   35.034   sky130_fd_sc_hd__o41ai_1
+       60   375.36   sky130_fd_sc_hd__or2_0
+       68  425.408   sky130_fd_sc_hd__or3_1
+        2   17.517   sky130_fd_sc_hd__or3b_1
+       17  127.622   sky130_fd_sc_hd__or4_1
+      321 2.81E+03   sky130_fd_sc_hd__xnor2_1
+      117 1.02E+03   sky130_fd_sc_hd__xor2_1
+
+   Chip area for module '\riscv_top': 94310.451200
+     of which used for sequential elements: 45133.286400 (47.86%)
+
+9. Executing Verilog backend.
+Dumping module `\riscv_top'.
+
+Warnings: 102 unique messages, 102 total
+End of script. Logfile hash: 90f341eae6, time: 5.46s, user: 1.98s, system: 0.06s, MEM: 78.80 MB peak
+Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 66% 2x abc (3 sec), 9% 30x opt_clean (0 sec), ...

@@ -1,0 +1,183 @@
+Startpoint: _1209_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: out[124] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.83    0.83   clock network delay (propagated)
+           0.30    0.00    0.83 ^ _1209_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.05    1.69    2.50    3.33 ^ _1209_/Q (sky130_fd_sc_hd__dfxtp_1)
+           1.69    0.00    3.33 ^ place265/A (sky130_fd_sc_hd__buf_4)
+   0.08    0.90    1.64    4.98 ^ place265/X (sky130_fd_sc_hd__buf_4)
+           0.90    0.01    4.99 ^ place264/A (sky130_fd_sc_hd__buf_4)
+   0.06    0.70    1.17    6.15 ^ place264/X (sky130_fd_sc_hd__buf_4)
+           0.70    0.00    6.15 ^ _0906_/S (sky130_fd_sc_hd__mux2i_1)
+   0.07    6.88    5.87   12.02 ^ _0906_/Y (sky130_fd_sc_hd__mux2i_1)
+           6.88    0.01   12.03 ^ _0995_/A (sky130_fd_sc_hd__nor2_1)
+   0.00    0.66    2.09   14.12 v _0995_/Y (sky130_fd_sc_hd__nor2_1)
+           0.66    0.00   14.12 v place56/A (sky130_fd_sc_hd__buf_4)
+   0.06    0.18    0.98   15.10 v place56/X (sky130_fd_sc_hd__buf_4)
+           0.18    0.00   15.10 v out[124] (out)
+                          15.10   data arrival time
+
+                  10.00   10.00   clock core_clock (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                  -0.25    9.75   clock uncertainty
+                   0.00    9.75   clock reconvergence pessimism
+                  -1.50    8.25   output external delay
+                           8.25   data required time
+-----------------------------------------------------------------------
+                           8.25   data required time
+                         -15.10   data arrival time
+-----------------------------------------------------------------------
+                          -6.85   slack (VIOLATED)
+
+
+Startpoint: _1209_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: out[13] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.83    0.83   clock network delay (propagated)
+           0.30    0.00    0.83 ^ _1209_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.05    1.69    2.50    3.33 ^ _1209_/Q (sky130_fd_sc_hd__dfxtp_1)
+           1.69    0.00    3.33 ^ place265/A (sky130_fd_sc_hd__buf_4)
+   0.08    0.90    1.64    4.98 ^ place265/X (sky130_fd_sc_hd__buf_4)
+           0.90    0.01    4.99 ^ place264/A (sky130_fd_sc_hd__buf_4)
+   0.06    0.70    1.17    6.15 ^ place264/X (sky130_fd_sc_hd__buf_4)
+           0.70    0.00    6.15 ^ _0906_/S (sky130_fd_sc_hd__mux2i_1)
+   0.07    6.88    5.87   12.02 ^ _0906_/Y (sky130_fd_sc_hd__mux2i_1)
+           6.88    0.01   12.03 ^ _0907_/B (sky130_fd_sc_hd__nor2_1)
+   0.00    0.75    1.94   13.98 v _0907_/Y (sky130_fd_sc_hd__nor2_1)
+           0.75    0.00   13.98 v place121/A (sky130_fd_sc_hd__buf_4)
+   0.05    0.17    1.03   15.01 v place121/X (sky130_fd_sc_hd__buf_4)
+           0.17    0.00   15.01 v out[13] (out)
+                          15.01   data arrival time
+
+                  10.00   10.00   clock core_clock (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                  -0.25    9.75   clock uncertainty
+                   0.00    9.75   clock reconvergence pessimism
+                  -1.50    8.25   output external delay
+                           8.25   data required time
+-----------------------------------------------------------------------
+                           8.25   data required time
+                         -15.01   data arrival time
+-----------------------------------------------------------------------
+                          -6.76   slack (VIOLATED)
+
+
+Startpoint: _1209_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: out[120] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.83    0.83   clock network delay (propagated)
+           0.30    0.00    0.83 ^ _1209_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.05    1.69    2.50    3.33 ^ _1209_/Q (sky130_fd_sc_hd__dfxtp_1)
+           1.69    0.00    3.33 ^ place265/A (sky130_fd_sc_hd__buf_4)
+   0.08    0.90    1.64    4.98 ^ place265/X (sky130_fd_sc_hd__buf_4)
+           0.90    0.01    4.99 ^ place264/A (sky130_fd_sc_hd__buf_4)
+   0.06    0.70    1.17    6.15 ^ place264/X (sky130_fd_sc_hd__buf_4)
+           0.70    0.00    6.15 ^ _0914_/S (sky130_fd_sc_hd__mux2i_1)
+   0.06    5.99    5.19   11.35 ^ _0914_/Y (sky130_fd_sc_hd__mux2i_1)
+           5.99    0.01   11.35 ^ _0999_/A (sky130_fd_sc_hd__nor2_2)
+   0.07    1.13    2.87   14.23 v _0999_/Y (sky130_fd_sc_hd__nor2_2)
+           1.13    0.01   14.24 v out[120] (out)
+                          14.24   data arrival time
+
+                  10.00   10.00   clock core_clock (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                  -0.25    9.75   clock uncertainty
+                   0.00    9.75   clock reconvergence pessimism
+                  -1.50    8.25   output external delay
+                           8.25   data required time
+-----------------------------------------------------------------------
+                           8.25   data required time
+                         -14.24   data arrival time
+-----------------------------------------------------------------------
+                          -5.99   slack (VIOLATED)
+
+
+Startpoint: _1209_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: out[9] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.83    0.83   clock network delay (propagated)
+           0.30    0.00    0.83 ^ _1209_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.05    1.69    2.50    3.33 ^ _1209_/Q (sky130_fd_sc_hd__dfxtp_1)
+           1.69    0.00    3.33 ^ place265/A (sky130_fd_sc_hd__buf_4)
+   0.08    0.90    1.64    4.98 ^ place265/X (sky130_fd_sc_hd__buf_4)
+           0.90    0.01    4.99 ^ place264/A (sky130_fd_sc_hd__buf_4)
+   0.06    0.70    1.17    6.15 ^ place264/X (sky130_fd_sc_hd__buf_4)
+           0.70    0.00    6.15 ^ _0914_/S (sky130_fd_sc_hd__mux2i_1)
+   0.06    5.99    5.19   11.35 ^ _0914_/Y (sky130_fd_sc_hd__mux2i_1)
+           5.99    0.00   11.35 ^ _0915_/B (sky130_fd_sc_hd__nor2_1)
+   0.00    0.67    1.76   13.11 v _0915_/Y (sky130_fd_sc_hd__nor2_1)
+           0.67    0.00   13.11 v place117/A (sky130_fd_sc_hd__buf_4)
+   0.08    0.23    1.02   14.13 v place117/X (sky130_fd_sc_hd__buf_4)
+           0.24    0.02   14.14 v out[9] (out)
+                          14.14   data arrival time
+
+                  10.00   10.00   clock core_clock (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                  -0.25    9.75   clock uncertainty
+                   0.00    9.75   clock reconvergence pessimism
+                  -1.50    8.25   output external delay
+                           8.25   data required time
+-----------------------------------------------------------------------
+                           8.25   data required time
+                         -14.14   data arrival time
+-----------------------------------------------------------------------
+                          -5.89   slack (VIOLATED)
+
+
+Startpoint: _1209_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: out[10] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.83    0.83   clock network delay (propagated)
+           0.30    0.00    0.83 ^ _1209_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.05    1.69    2.50    3.33 ^ _1209_/Q (sky130_fd_sc_hd__dfxtp_1)
+           1.69    0.00    3.33 ^ place265/A (sky130_fd_sc_hd__buf_4)
+   0.08    0.90    1.64    4.98 ^ place265/X (sky130_fd_sc_hd__buf_4)
+           0.90    0.01    4.99 ^ place264/A (sky130_fd_sc_hd__buf_4)
+   0.06    0.70    1.17    6.15 ^ place264/X (sky130_fd_sc_hd__buf_4)
+           0.70    0.00    6.15 ^ _0912_/S (sky130_fd_sc_hd__mux2i_1)
+   0.06    5.90    5.13   11.28 ^ _0912_/Y (sky130_fd_sc_hd__mux2i_1)
+           5.90    0.01   11.29 ^ _0913_/B (sky130_fd_sc_hd__nor2_1)
+   0.00    0.68    1.85   13.14 v _0913_/Y (sky130_fd_sc_hd__nor2_1)
+           0.68    0.00   13.14 v place118/A (sky130_fd_sc_hd__buf_4)
+   0.05    0.17    0.99   14.13 v place118/X (sky130_fd_sc_hd__buf_4)
+           0.17    0.00   14.13 v out[10] (out)
+                          14.13   data arrival time
+
+                  10.00   10.00   clock core_clock (rise edge)
+                   0.00   10.00   clock network delay (propagated)
+                  -0.25    9.75   clock uncertainty
+                   0.00    9.75   clock reconvergence pessimism
+                  -1.50    8.25   output external delay
+                           8.25   data required time
+-----------------------------------------------------------------------
+                           8.25   data required time
+                         -14.13   data arrival time
+-----------------------------------------------------------------------
+                          -5.88   slack (VIOLATED)
+
+

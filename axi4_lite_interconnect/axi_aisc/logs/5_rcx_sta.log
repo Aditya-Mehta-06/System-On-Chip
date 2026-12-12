@@ -1,0 +1,43 @@
+OpenROAD d5e057f916db9bc8741b23eb923f88a1b045bf85 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Using RCX Rules: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd.rcx_rules
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd.rcx_rules ...
+[INFO RCX-0436] RC segment generation axi_lite_interconnect_wrap (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 6068 rc segments
+[INFO RCX-0439] Coupling Cap extraction axi_lite_interconnect_wrap ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 58% of 14491 wires extracted
+[INFO RCX-0442] 100% of 14491 wires extracted
+[INFO RCX-0045] Extract 1382 nets, 7450 rsegs, 7450 caps, 15707 ccs
+[INFO RCX-0443] 1382 nets finished
+Design area 8989 um^2 12% utilization.
+================ POST-ROUTE TT SIGNOFF SUMMARY ================
+worst slack max 4.77
+worst slack min 0.26
+wns max 0.00
+tns max 0.00
+Clock core_clock
+   0.28 source latency _1220_/CLK ^
+  -0.28 target latency _1217_/CLK ^
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.25 setup skew
+
+Design area 8989 um^2 12% utilization.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             9.71e-05   1.24e-05   1.81e-10   1.09e-04   9.7%
+Combinational          1.67e-04   7.69e-04   2.58e-09   9.36e-04  82.5%
+Clock                  5.37e-05   3.47e-05   6.98e-10   8.84e-05   7.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.18e-04   8.16e-04   3.46e-09   1.13e-03 100.0%
+                          28.0%      72.0%       0.0%

@@ -1,0 +1,150 @@
+Startpoint: _18794_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _18898_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.74    0.74   clock network delay (propagated)
+           0.05    0.00    0.74 ^ _18794_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.02    0.11    0.27    1.01 ^ _18794_/Q (sky130_fd_sc_hd__dfrtp_1)
+           0.11    0.00    1.01 ^ _18898_/D (sky130_fd_sc_hd__dfrtp_1)
+                           1.01   data arrival time
+
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.74    0.74   clock network delay (propagated)
+                   0.25    0.99   clock uncertainty
+                   0.00    0.99   clock reconvergence pessimism
+                           0.99 ^ _18898_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                  -0.03    0.97   library hold time
+                           0.97   data required time
+-----------------------------------------------------------------------
+                           0.97   data required time
+                          -1.01   data arrival time
+-----------------------------------------------------------------------
+                           0.04   slack (MET)
+
+
+Startpoint: _18752_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _18862_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.73    0.73   clock network delay (propagated)
+           0.05    0.00    0.73 ^ _18752_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.02    0.12    0.27    1.00 ^ _18752_/Q (sky130_fd_sc_hd__dfrtp_1)
+           0.12    0.00    1.00 ^ _18862_/D (sky130_fd_sc_hd__dfrtp_1)
+                           1.00   data arrival time
+
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.73    0.73   clock network delay (propagated)
+                   0.25    0.98   clock uncertainty
+                   0.00    0.98   clock reconvergence pessimism
+                           0.98 ^ _18862_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                  -0.03    0.95   library hold time
+                           0.95   data required time
+-----------------------------------------------------------------------
+                           0.95   data required time
+                          -1.00   data arrival time
+-----------------------------------------------------------------------
+                           0.05   slack (MET)
+
+
+Startpoint: _18605_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _18479_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.72    0.72   clock network delay (propagated)
+           0.05    0.00    0.72 ^ _18605_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.01    0.06    0.23    0.95 ^ _18605_/Q (sky130_fd_sc_hd__dfrtp_1)
+           0.06    0.00    0.95 ^ _12965_/B2 (sky130_fd_sc_hd__a22o_1)
+   0.00    0.03    0.07    1.02 ^ _12965_/X (sky130_fd_sc_hd__a22o_1)
+           0.03    0.00    1.02 ^ _18479_/D (sky130_fd_sc_hd__dfrtp_1)
+                           1.02   data arrival time
+
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.74    0.74   clock network delay (propagated)
+                   0.25    0.99   clock uncertainty
+                   0.00    0.99   clock reconvergence pessimism
+                           0.99 ^ _18479_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                  -0.02    0.97   library hold time
+                           0.97   data required time
+-----------------------------------------------------------------------
+                           0.97   data required time
+                          -1.02   data arrival time
+-----------------------------------------------------------------------
+                           0.05   slack (MET)
+
+
+Startpoint: _18395_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _18395_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.71    0.71   clock network delay (propagated)
+           0.04    0.00    0.71 ^ _18395_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.01    0.03    0.20    0.91 v _18395_/Q (sky130_fd_sc_hd__dfxtp_1)
+           0.03    0.00    0.91 v _15170_/A (sky130_fd_sc_hd__nand2_1)
+   0.00    0.03    0.03    0.94 ^ _15170_/Y (sky130_fd_sc_hd__nand2_1)
+           0.03    0.00    0.94 ^ _15171_/A2 (sky130_fd_sc_hd__a211oi_1)
+   0.00    0.03    0.04    0.98 v _15171_/Y (sky130_fd_sc_hd__a211oi_1)
+           0.03    0.00    0.98 v _18395_/D (sky130_fd_sc_hd__dfxtp_1)
+                           0.98   data arrival time
+
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.71    0.71   clock network delay (propagated)
+                   0.25    0.96   clock uncertainty
+                   0.00    0.96   clock reconvergence pessimism
+                           0.96 ^ _18395_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                  -0.04    0.93   library hold time
+                           0.93   data required time
+-----------------------------------------------------------------------
+                           0.93   data required time
+                          -0.98   data arrival time
+-----------------------------------------------------------------------
+                           0.05   slack (MET)
+
+
+Startpoint: _18545_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _18545_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+    Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.74    0.74   clock network delay (propagated)
+           0.05    0.00    0.74 ^ _18545_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.01    0.05    0.22    0.97 ^ _18545_/Q (sky130_fd_sc_hd__dfrtp_1)
+           0.05    0.00    0.97 ^ _13794_/A (sky130_fd_sc_hd__nand2_1)
+   0.00    0.02    0.03    0.99 v _13794_/Y (sky130_fd_sc_hd__nand2_1)
+           0.02    0.00    0.99 v _13833_/B1 (sky130_fd_sc_hd__o21ai_0)
+   0.00    0.03    0.04    1.03 ^ _13833_/Y (sky130_fd_sc_hd__o21ai_0)
+           0.03    0.00    1.03 ^ _18545_/D (sky130_fd_sc_hd__dfrtp_1)
+                           1.03   data arrival time
+
+                   0.00    0.00   clock core_clock (rise edge)
+                   0.74    0.74   clock network delay (propagated)
+                   0.25    0.99   clock uncertainty
+                   0.00    0.99   clock reconvergence pessimism
+                           0.99 ^ _18545_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                  -0.02    0.97   library hold time
+                           0.97   data required time
+-----------------------------------------------------------------------
+                           0.97   data required time
+                          -1.03   data arrival time
+-----------------------------------------------------------------------
+                           0.06   slack (MET)
+
+

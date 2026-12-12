@@ -1,0 +1,3 @@
+Vtb_riscv_system_reg_store_mux_inf__DepSet_h792fa5ed__0.o: \
+ Vtb_riscv_system_reg_store_mux_inf__DepSet_h792fa5ed__0.cpp \
+ Vtb_riscv_system__pch.h Vtb_riscv_system_reg_store_mux_inf.h

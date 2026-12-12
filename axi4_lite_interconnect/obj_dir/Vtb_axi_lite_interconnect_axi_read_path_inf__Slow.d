@@ -1,0 +1,4 @@
+Vtb_axi_lite_interconnect_axi_read_path_inf__Slow.o: \
+ Vtb_axi_lite_interconnect_axi_read_path_inf__Slow.cpp \
+ Vtb_axi_lite_interconnect__pch.h Vtb_axi_lite_interconnect__Syms.h \
+ Vtb_axi_lite_interconnect_axi_read_path_inf.h

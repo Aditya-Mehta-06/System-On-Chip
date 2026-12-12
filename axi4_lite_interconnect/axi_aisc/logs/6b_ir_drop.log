@@ -1,0 +1,32 @@
+OpenROAD d5e057f916db9bc8741b23eb923f88a1b045bf85 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+=== Checking VDD Power Grid ===
+[INFO PSM-0040] All shapes on net VDD are connected.
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 1.13e-03 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 3.48e-06 V
+Worstcase IR drop: 2.48e-05 V
+Percentage drop  : 0.00 %
+######################################
+=== Checking VSS Ground Grid ===
+[INFO PSM-0040] All shapes on net VSS are connected.
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 1.13e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 3.90e-05 V
+Average voltage  : 3.83e-06 V
+Average IR drop  : 3.83e-06 V
+Worstcase IR drop: 3.90e-05 V
+Percentage drop  : 0.00 %
+######################################
