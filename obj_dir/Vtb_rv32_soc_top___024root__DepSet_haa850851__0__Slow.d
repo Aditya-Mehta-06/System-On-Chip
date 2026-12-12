@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top___024root__DepSet_haa850851__0__Slow.o: \
- Vtb_rv32_soc_top___024root__DepSet_haa850851__0__Slow.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top___024root.h

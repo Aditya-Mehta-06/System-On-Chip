@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_result_mux_inf__DepSet_h4b2513b2__0.o: \
- Vtb_rv32_soc_top_result_mux_inf__DepSet_h4b2513b2__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_result_mux_inf.h

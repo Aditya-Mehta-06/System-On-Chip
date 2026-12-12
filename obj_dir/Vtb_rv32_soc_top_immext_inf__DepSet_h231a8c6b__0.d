@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_immext_inf__DepSet_h231a8c6b__0.o: \
- Vtb_rv32_soc_top_immext_inf__DepSet_h231a8c6b__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_immext_inf.h

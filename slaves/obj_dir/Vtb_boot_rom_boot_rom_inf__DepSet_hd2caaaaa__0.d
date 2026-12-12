@@ -1,3 +1,0 @@
-Vtb_boot_rom_boot_rom_inf__DepSet_hd2caaaaa__0.o: \
- Vtb_boot_rom_boot_rom_inf__DepSet_hd2caaaaa__0.cpp Vtb_boot_rom__pch.h \
- Vtb_boot_rom_boot_rom_inf.h

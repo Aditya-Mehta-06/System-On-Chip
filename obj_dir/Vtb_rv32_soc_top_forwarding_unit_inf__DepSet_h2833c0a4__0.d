@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_forwarding_unit_inf__DepSet_h2833c0a4__0.o: \
- Vtb_rv32_soc_top_forwarding_unit_inf__DepSet_h2833c0a4__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_forwarding_unit_inf.h

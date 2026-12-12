@@ -1,3 +1,0 @@
-Vtb_riscv_system_alusrc_mux_inf__DepSet_h9673f54f__0.o: \
- Vtb_riscv_system_alusrc_mux_inf__DepSet_h9673f54f__0.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system_alusrc_mux_inf.h

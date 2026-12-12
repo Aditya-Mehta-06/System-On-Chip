@@ -1,3 +1,0 @@
-Vtb_riscv_system_reg_file_inf__DepSet_h483f8da8__0.o: \
- Vtb_riscv_system_reg_file_inf__DepSet_h483f8da8__0.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system_reg_file_inf.h

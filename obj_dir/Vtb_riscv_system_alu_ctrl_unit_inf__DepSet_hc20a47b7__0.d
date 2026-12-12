@@ -1,3 +1,0 @@
-Vtb_riscv_system_alu_ctrl_unit_inf__DepSet_hc20a47b7__0.o: \
- Vtb_riscv_system_alu_ctrl_unit_inf__DepSet_hc20a47b7__0.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system_alu_ctrl_unit_inf.h

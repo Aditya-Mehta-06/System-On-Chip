@@ -1,3 +1,0 @@
-Vtb_riscv_system_result_mux_inf__DepSet_hf5fcd674__0__Slow.o: \
- Vtb_riscv_system_result_mux_inf__DepSet_hf5fcd674__0__Slow.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system_result_mux_inf.h

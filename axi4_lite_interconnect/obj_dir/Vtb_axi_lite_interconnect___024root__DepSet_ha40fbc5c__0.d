@@ -1,4 +1,0 @@
-Vtb_axi_lite_interconnect___024root__DepSet_ha40fbc5c__0.o: \
- Vtb_axi_lite_interconnect___024root__DepSet_ha40fbc5c__0.cpp \
- Vtb_axi_lite_interconnect__pch.h Vtb_axi_lite_interconnect__Syms.h \
- Vtb_axi_lite_interconnect___024root.h

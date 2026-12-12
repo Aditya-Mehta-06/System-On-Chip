@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_mem_wb_inf__DepSet_hb052e0a0__0.o: \
- Vtb_rv32_soc_top_mem_wb_inf__DepSet_hb052e0a0__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_mem_wb_inf.h

@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_mdu_inf__DepSet_hdca363c0__0__Slow.o: \
- Vtb_rv32_soc_top_mdu_inf__DepSet_hdca363c0__0__Slow.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_mdu_inf.h

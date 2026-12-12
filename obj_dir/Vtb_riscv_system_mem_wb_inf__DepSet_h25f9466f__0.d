@@ -1,3 +1,0 @@
-Vtb_riscv_system_mem_wb_inf__DepSet_h25f9466f__0.o: \
- Vtb_riscv_system_mem_wb_inf__DepSet_h25f9466f__0.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system_mem_wb_inf.h

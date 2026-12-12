@@ -1,3 +1,0 @@
-Vtb_riscv_system___024root__DepSet_h320522b9__0.o: \
- Vtb_riscv_system___024root__DepSet_h320522b9__0.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system___024root.h

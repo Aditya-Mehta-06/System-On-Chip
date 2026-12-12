@@ -1,3 +1,0 @@
-Vtb_riscv_system_pc_inf__DepSet_h3f28a06e__0.o: \
- Vtb_riscv_system_pc_inf__DepSet_h3f28a06e__0.cpp Vtb_riscv_system__pch.h \
- Vtb_riscv_system_pc_inf.h

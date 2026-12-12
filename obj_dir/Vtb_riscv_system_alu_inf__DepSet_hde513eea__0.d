@@ -1,3 +1,0 @@
-Vtb_riscv_system_alu_inf__DepSet_hde513eea__0.o: \
- Vtb_riscv_system_alu_inf__DepSet_hde513eea__0.cpp \
- Vtb_riscv_system__pch.h Vtb_riscv_system_alu_inf.h

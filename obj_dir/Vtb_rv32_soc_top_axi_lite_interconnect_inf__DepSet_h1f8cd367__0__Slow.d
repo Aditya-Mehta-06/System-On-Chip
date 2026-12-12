@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_axi_lite_interconnect_inf__DepSet_h1f8cd367__0__Slow.o: \
- Vtb_rv32_soc_top_axi_lite_interconnect_inf__DepSet_h1f8cd367__0__Slow.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_axi_lite_interconnect_inf.h

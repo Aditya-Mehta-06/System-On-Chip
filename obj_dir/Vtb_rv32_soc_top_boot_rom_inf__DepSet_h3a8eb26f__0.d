@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_boot_rom_inf__DepSet_h3a8eb26f__0.o: \
- Vtb_rv32_soc_top_boot_rom_inf__DepSet_h3a8eb26f__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_boot_rom_inf.h

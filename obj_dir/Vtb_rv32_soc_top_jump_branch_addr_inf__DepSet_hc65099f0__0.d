@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_jump_branch_addr_inf__DepSet_hc65099f0__0.o: \
- Vtb_rv32_soc_top_jump_branch_addr_inf__DepSet_hc65099f0__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_jump_branch_addr_inf.h

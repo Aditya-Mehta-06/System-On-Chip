@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_csr_reg_inf__DepSet_h0684b888__0__Slow.o: \
- Vtb_rv32_soc_top_csr_reg_inf__DepSet_h0684b888__0__Slow.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_csr_reg_inf.h

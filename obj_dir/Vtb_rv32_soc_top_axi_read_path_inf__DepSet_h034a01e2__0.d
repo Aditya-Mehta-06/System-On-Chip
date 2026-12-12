@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_axi_read_path_inf__DepSet_h034a01e2__0.o: \
- Vtb_rv32_soc_top_axi_read_path_inf__DepSet_h034a01e2__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_axi_read_path_inf.h

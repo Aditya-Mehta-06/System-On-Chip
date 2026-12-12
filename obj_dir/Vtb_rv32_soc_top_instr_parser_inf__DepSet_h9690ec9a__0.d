@@ -1,3 +1,0 @@
-Vtb_rv32_soc_top_instr_parser_inf__DepSet_h9690ec9a__0.o: \
- Vtb_rv32_soc_top_instr_parser_inf__DepSet_h9690ec9a__0.cpp \
- Vtb_rv32_soc_top__pch.h Vtb_rv32_soc_top_instr_parser_inf.h
