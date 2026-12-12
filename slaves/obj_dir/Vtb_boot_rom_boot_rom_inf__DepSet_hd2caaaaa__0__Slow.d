@@ -1,0 +1,3 @@
+Vtb_boot_rom_boot_rom_inf__DepSet_hd2caaaaa__0__Slow.o: \
+ Vtb_boot_rom_boot_rom_inf__DepSet_hd2caaaaa__0__Slow.cpp \
+ Vtb_boot_rom__pch.h Vtb_boot_rom_boot_rom_inf.h
