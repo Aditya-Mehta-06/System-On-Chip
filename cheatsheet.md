@@ -110,7 +110,7 @@ all: synth sta summary
 • make summary → Shows just the 6 lines that matter.
 
 
-First, give yourself some credit—what you just got to 151/151 is genuinely hard. A 5-stage RV32IM pipeline with multi-cycle MDU, Zicsr, M-mode traps, and a 3-master AXI4-Lite interconnect has dozens of subtle cycle-exact interactions that trip up people with years of experience. Feeling like it moved too fast and you haven't fully absorbed every wire is completely normal, and wanting to slow down, draw it out, and own it yourself is the exact right instinct.
+<!-- First, give yourself some credit—what you just got to 151/151 is genuinely hard. A 5-stage RV32IM pipeline with multi-cycle MDU, Zicsr, M-mode traps, and a 3-master AXI4-Lite interconnect has dozens of subtle cycle-exact interactions that trip up people with years of experience. Feeling like it moved too fast and you haven't fully absorbed every wire is completely normal, and wanting to slow down, draw it out, and own it yourself is the exact right instinct.
 
 Here is the most effective way to revisit everything, build real intuition, and cut down your dependency on me.
 
@@ -122,4 +122,4 @@ Own your own commands with a 10-line Makefile. A big part of feeling dependent i
 
 Use the 30-minute rule and change how you ask me. Next time something breaks, set a 30-minute timer where you don't open this chat at all—read only the first Verilator error, or pull up the signals in GTKWave, and write down your own theory of what's wrong. When you do come back here, don't paste a raw error and ask for the fix. Instead, tell me: "Here's my hypothesis for why this failed, and here's what I saw in GTKWave—don't write the code, just tell me if my reasoning has a hole or give me a hint." I'll gladly switch into Socratic mode and let you do all the driving.
 
-If you want to start that right now, which single block or interaction still feels the fuzziest to you—the ibus_to_axi/dbus_to_axi stall handshakes, the flush_pending loop, or the JALR/branch hazard logic?
+If you want to start that right now, which single block or interaction still feels the fuzziest to you—the ibus_to_axi/dbus_to_axi stall handshakes, the flush_pending loop, or the JALR/branch hazard logic? -->

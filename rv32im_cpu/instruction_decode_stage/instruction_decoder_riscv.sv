@@ -4,7 +4,9 @@ import cpu_pkg_riscv::*;
     instruction_decoder_inf.instruction_decoder_mp bus
 );
 
-    reg [17:0] controls;
+    localparam int CONTROL_W = 18;
+
+    reg [CONTROL_W-1:0] controls;
 
     always_comb
     begin
@@ -12,7 +14,7 @@ import cpu_pkg_riscv::*;
         bus.out.mdu_en = 1'b0;
         bus.out.illegal = 1'b0;
         bus.out.ecall = 1'b0;
-        bus.out.csr_op = 2'b0;
+        bus.out.csr_op = csr_op_e'(2'b00);
         bus.out.csr_we = 1'b0;
 
         case (bus.in.opcode)
@@ -92,19 +94,29 @@ import cpu_pkg_riscv::*;
                     3'b000:
                     begin
                         controls = 18'b0;
+
                         if (bus.in.ecall)
+                        begin
                             bus.out.ecall = 1'b1;
+                        end
+
                         else if (bus.in.mret)
+                        begin
                             ; // Valid MRET (handled via parser mret flag -> WB)
+                        end
+
                         else
+                        begin
                             bus.out.illegal = 1'b1;
+                        end
+
                     end
 
                     // Register-form CSR: CSRRW, CSRRS, CSRRC
                     3'b001, 3'b010, 3'b011:
                     begin
                         bus.out.csr_we = 1'b1;
-                        bus.out.csr_op = bus.in.funct3[1:0];
+                        bus.out.csr_op = csr_op_e'(bus.in.funct3[1:0]);
                         controls       = 18'b00_100_1_0_0_0_0_x_000_xxxx;
                     end
 
@@ -112,7 +124,7 @@ import cpu_pkg_riscv::*;
                     3'b101, 3'b110, 3'b111:
                     begin
                         bus.out.csr_we = 1'b1;
-                        bus.out.csr_op = bus.in.funct3[1:0];
+                        bus.out.csr_op = csr_op_e'(bus.in.funct3[1:0]);
                         controls       = 18'b11_100_1_0_0_0_0_1_101_1100;
                     end
 

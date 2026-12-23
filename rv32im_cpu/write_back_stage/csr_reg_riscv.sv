@@ -1,26 +1,30 @@
 module csr_reg_riscv
+import cpu_pkg_riscv::*;
 (
     csr_reg_inf.csr_reg_mp bus
 );
 
+    localparam int IRQ_W = 5;
+    localparam int PCBASE_W = 30;
+
     logic mstatus_mie, mstatus_mpie;
     logic mie_msie, mie_mtie, mie_meie;
-    logic [29:0] mtvec_base;
-    logic [29:0] mepc_base;
-    logic [4:0]  mcause_code;
+    logic [PCBASE_W-1:0] mtvec_base;
+    logic [PCBASE_W-1:0] mepc_base;
+    logic [IRQ_W-1:0]  mcause_code;
     logic        mcause_irq;
 
     logic illegal_csr, illegal_csr_write;
     logic is_write_attempt;
 
-    logic [31:0] csr_next_val;
-    logic [31:0] trap_cause;
+    logic [XLEN-1:0] csr_next_val;
+    logic [XLEN-1:0] trap_cause;
     logic        irq_active;
-    logic [4:0]  irq_code;
+    logic [IRQ_W-1:0]  irq_code;
     logic        csr_write_en;
 
-    logic [31:0] mstatus, mie, mtvec, mepc, mcause, mip;
-    logic [31:0] pending_irq;
+    logic [XLEN-1:0] mstatus, mie, mtvec, mepc, mcause, mip;
+    logic [XLEN-1:0] pending_irq;
 
     logic trap_pending;
     logic mret_pending;
@@ -37,6 +41,13 @@ module csr_reg_riscv
     assign illegal_csr_write = is_write_attempt && (bus.in.csr_addr == 12'h344);
     assign pending_irq       = mip & mie;
 
+       // Commit/flush signals gated by !bus_stall outside always_comb
+    assign bus.out.trap_taken = trap_pending && !bus.bus_stall;
+    assign mret_taken         = mret_pending && !bus.bus_stall;
+    assign bus.out.flush      = bus.out.trap_taken || mret_taken;
+    assign csr_write_en       = is_write_attempt && bus.in.wb_valid && !bus.bus_stall
+                                && !illegal_csr && !illegal_csr_write && !trap_pending;
+
     logic _unused_ok;
     assign _unused_ok = &{1'b0, bus.in.wb_pc[1:0], trap_cause[30:5], csr_next_val[1:0]};
 
@@ -49,9 +60,9 @@ module csr_reg_riscv
             mie_msie     <= 1'b0;
             mie_mtie     <= 1'b0;
             mie_meie     <= 1'b0;
-            mtvec_base   <= 30'b0;
-            mepc_base    <= 30'b0;
-            mcause_code  <= 5'b0;
+            mtvec_base   <= '0;
+            mepc_base    <= '0;
+            mcause_code  <= '0;
             mcause_irq   <= 1'b0;
         end
         else if (bus.out.trap_taken)
@@ -84,8 +95,8 @@ module csr_reg_riscv
     begin
         illegal_csr  = 1'b0;
         irq_active   = 1'b0;
-        irq_code     = 5'b0;
-        trap_cause   = 32'b0;
+        irq_code     = '0;
+        trap_cause   = '0;
         trap_pending = 1'b0;
         mret_pending = 1'b0;
 
@@ -104,9 +115,9 @@ module csr_reg_riscv
         endcase
 
         case (bus.in.csr_op)
-            2'b01   : csr_next_val = bus.in.csr_wdata;
-            2'b10   : csr_next_val = (bus.in.csr_wdata | bus.out.csr_rdata);
-            2'b11   : csr_next_val = (~bus.in.csr_wdata & bus.out.csr_rdata);
+            CSR_RW   : csr_next_val = bus.in.csr_wdata;
+            CSR_RS   : csr_next_val = (bus.in.csr_wdata | bus.out.csr_rdata);
+            CSR_RC   : csr_next_val = (~bus.in.csr_wdata & bus.out.csr_rdata);
             default : csr_next_val = 32'b0;
         endcase
 
@@ -144,15 +155,8 @@ module csr_reg_riscv
         end
 
         mret_pending          = bus.in.mret && bus.in.wb_valid && !trap_pending;
-        bus.out.flush_pending = trap_pending || mret_pending;
+        bus.flush_pending = trap_pending || mret_pending;
         bus.out.trap_pc       = mret_pending ? mepc : mtvec;
     end
-
-    // Commit/flush signals gated by !bus_stall outside always_comb
-    assign bus.out.trap_taken = trap_pending && !bus.in.bus_stall;
-    assign mret_taken         = mret_pending && !bus.in.bus_stall;
-    assign bus.out.flush      = bus.out.trap_taken || mret_taken;
-    assign csr_write_en       = is_write_attempt && bus.in.wb_valid && !bus.in.bus_stall
-                                && !illegal_csr && !illegal_csr_write && !trap_pending;
 
 endmodule

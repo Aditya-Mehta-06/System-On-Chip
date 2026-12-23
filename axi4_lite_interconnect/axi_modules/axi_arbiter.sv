@@ -11,7 +11,7 @@ import axi_pkg::*;
         if(bus.in.req_i[0] == 1'b1)
         begin
             bus.out.grant_valid_o = 1'b1;
-            bus.out.grant_id_o = 2'b00;
+            bus.out.grant_id_o = '0;
         end
 
         else if((bus.in.req_i[1] == 1'b1) && (bus.in.req_i[0] == 1'b0))
@@ -29,7 +29,7 @@ import axi_pkg::*;
         else
         begin
             bus.out.grant_valid_o = 1'b0;
-            bus.out.grant_id_o = 2'b00;
+            bus.out.grant_id_o = '0;
         end
 
     end

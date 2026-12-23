@@ -1,8 +1,3 @@
 Clock core_clock
-   1.01 source latency _17465_/CLK ^
-  -0.95 target latency _18529_/CLK ^
-   0.25 clock uncertainty
-   0.00 CRPR
---------------
-   0.31 setup skew
+No launch/capture paths found.
 

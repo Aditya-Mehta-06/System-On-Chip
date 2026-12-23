@@ -1,7 +1,7 @@
 /* INTERFACE FOR AXI4-LITE INTERCONNECT */
 
 // ARBITER
-
+/* verilator lint_off DECLFILENAME */
 
 interface arbiter_axi_inf ;
 

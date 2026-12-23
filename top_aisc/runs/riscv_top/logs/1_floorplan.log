@@ -1,0 +1,35 @@
+OpenROAD d5e057f916db9bc8741b23eb923f88a1b045bf85 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+DESIGN: riscv_top
+TLEF:   /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd.tlef
+SCLEF:  /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_std_cell.lef
+LIB_TT: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib
+[INFO ODB-0227] LEF file: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_std_cell.lef, created 437 library cells
+[WARNING STA-0366] port 'clk' not found.
+[INFO IFP-0107] Defining die area using utilization: 45.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 179 rows of 1062 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 508.890 508.890 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 498.640 497.760 ) um
+[INFO IFP-0102] Core area:                       237850.618 um^2
+[INFO IFP-0103] Total instances area:            107555.654 um^2
+[INFO IFP-0104] Effective utilization:                0.452
+[INFO IFP-0105] Number of instances:                  12003
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 1842
+[INFO PPL-0002] Number of I/O             230
+[INFO PPL-0003] Number of I/O w/sink      230
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 68512.60 um.
+[INFO TAP-0004] Inserted 358 endcaps.
+[INFO TAP-0005] Inserted 3167 tapcells.
+[INFO PDN-0001] Inserting grid: core_grid
+[INFO PDN-0500] Runtime: 0.09s
+Design area 113310 um^2 48% utilization.
+Design area 113310 um^2 48% utilization.

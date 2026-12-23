@@ -1,4 +1,5 @@
 module alusrc_mux_riscv
+import cpu_pkg_riscv::*;
 (
     alusrc_mux_inf.alusrc_mux_mp bus
 );
@@ -7,11 +8,11 @@ module alusrc_mux_riscv
     begin
         case (bus.in.alusrc)
 
-            1'd0 : bus.out.reg2 = bus.in.data2;
+            ALUSRC_DATA2 : bus.out.reg2 = bus.in.data2;
 
-            1'd1 : bus.out.reg2 = bus.in.immext;
+            ALUSRC_IMM : bus.out.reg2 = bus.in.immext;
 
-            default: bus.out.reg2 = 0;
+            default: bus.out.reg2 = '0;
         endcase
     end
 

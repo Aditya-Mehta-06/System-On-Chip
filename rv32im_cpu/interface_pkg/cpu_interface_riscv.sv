@@ -21,12 +21,11 @@ endinterface
 interface pc_mux_inf;
     import cpu_pkg_riscv::*;
 
-    logic flush;
 
     pc_mux_in_t in;
     pc_mux_out_t out;
 
-    modport pc_mux_mp (input in, output flush, output out);
+    modport pc_mux_mp (input in, output out);
 
 endinterface
 
@@ -44,6 +43,7 @@ endinterface
 // 4. IF_ID_REGISTER
 interface if_id_inf;
     import cpu_pkg_riscv::*;
+
     logic clk_i;
     logic rst_ni ;
 
@@ -64,7 +64,7 @@ endinterface
 interface instr_parser_inf;
     import cpu_pkg_riscv::*;
 
-    logic [31:0] instruction;
+    logic [ILEN-1:0] instruction;
     instruction_parser_out_t out;
 
     modport instr_parser_mp (input instruction, output out);
@@ -97,10 +97,11 @@ endinterface
 
 // IMMEDIATE EXTENDED
 interface immext_inf;
+    import cpu_pkg_riscv::*;
 
-    logic [31:7]    instruction;
-    logic [2:0]     immsrc;
-    logic [31:0] immext;
+    logic [ILEN-1:7]    instruction;
+    immext_e     immsrc;
+    logic [XLEN-1:0] immext;
 
     modport immext_mp (input instruction, input immsrc, output immext);
 endinterface
@@ -246,7 +247,6 @@ endinterface
 
 // MEM_WB_REGISTER
 interface mem_wb_inf;
-
     import cpu_pkg_riscv::*;
 
     logic clk_i ;
@@ -267,7 +267,7 @@ interface reg_store_mux_inf;
     import cpu_pkg_riscv::*;
 
     reg_store_mux_in_t in;
-    logic [31:0] writedata;
+    logic [XLEN-1:0] writedata;
 
     modport reg_store_mux_mp (input in, output writedata);
 
@@ -276,11 +276,12 @@ endinterface
 
 // AUIPC DATA
 interface auipc_data_inf;
+    import cpu_pkg_riscv::*;
 
-    logic [31:0] wb_aluresult;
-    logic [31:0] wb_pc4;
+    logic [XLEN-1:0] wb_aluresult;
+    logic [XLEN-1:0] wb_pc4;
 
-    logic [31:0] auipc_value;
+    logic [XLEN-1:0] auipc_value;
 
     modport auipc_data_mp (input wb_aluresult, input wb_pc4, output auipc_value);
 
@@ -295,10 +296,13 @@ interface csr_reg_inf;
     logic clk_i;
     logic rst_ni;
 
+    logic bus_stall;
+    logic flush_pending;
+
     csr_reg_in_t in;
     csr_reg_out_t out;
 
-    modport csr_reg_mp (input clk_i, input rst_ni, input in, output out);
+    modport csr_reg_mp (input clk_i, input rst_ni, input bus_stall, input in, output flush_pending, output out);
 
 endinterface
 

@@ -1,0 +1,1320 @@
+Using Liberty: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib (target 10.0 ns / 10000 ps)
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+1. Executing SLANG frontend.
+Top level design units:
+    dbus_to_axi
+
+
+Build succeeded: 0 errors, 0 warnings
+
+1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\dbus_to_axi.$46'.
+Found and cleaned up 1 empty switch in `\dbus_to_axi.$31'.
+Cleaned up 2 empty switches.
+
+1.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 14 switch rules as full_case in process $46 in module dbus_to_axi.
+Marked 1 switch rules as full_case in process $31 in module dbus_to_axi.
+Removed a total of 0 dead cases.
+
+1.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 17 redundant assignments.
+Promoted 0 assignments to connections.
+
+1.4. Executing PROC_INIT pass (extract init attributes).
+
+1.5. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~22 debug messages>
+
+1.6. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\dbus_to_axi.$46'.
+     1/52: $next_state$102
+     2/52: $bready_next$100
+     3/52: $err_next$99
+     4/52: $next_state$98
+     5/52: $bready_next$95
+     6/52: $next_state$94
+     7/52: $wvalid_next$88
+     8/52: $awvalid_next$87
+     9/52: $err_next$86
+    10/52: $rdata_next$85
+    11/52: $rready_next$84
+    12/52: $next_state$83
+    13/52: $rready_next$79
+    14/52: $arvalid_next$78
+    15/52: $next_state$77
+    16/52: $next_state$103
+    17/52: $wstrb_next$57
+    18/52: $wdata_next$56
+    19/52: $awaddr_next$55
+    20/52: $wvalid_next$54
+    21/52: $awvalid_next$53
+    22/52: $next_state$52
+    23/52: $next_state$58
+    24/52: $wstrb_next$66
+    25/52: $wdata_next$65
+    26/52: $awaddr_next$64
+    27/52: $wvalid_next$63
+    28/52: $awvalid_next$62
+    29/52: $addr_lo_next$61
+    30/52: $araddr_next$60
+    31/52: $arvalid_next$59
+    32/52: $next_state$67
+    33/52: $wstrb_next$75
+    34/52: $wdata_next$74
+    35/52: $awaddr_next$73
+    36/52: $wvalid_next$72
+    37/52: $awvalid_next$71
+    38/52: $addr_lo_next$70
+    39/52: $araddr_next$69
+    40/52: $arvalid_next$68
+    41/52: $bready_next$115
+    42/52: $wstrb_next$114
+    43/52: $wdata_next$113
+    44/52: $awaddr_next$112
+    45/52: $wvalid_next$111
+    46/52: $awvalid_next$110
+    47/52: $addr_lo_next$109
+    48/52: $err_next$108
+    49/52: $rdata_next$107
+    50/52: $araddr_next$106
+    51/52: $rready_next$105
+    52/52: $arvalid_next$104
+Creating decoders for process `\dbus_to_axi.$31'.
+     1/13: $bready_reg$45
+     2/13: $wstrb_reg$44
+     3/13: $wdata_reg$43
+     4/13: $awaddr_reg$42
+     5/13: $wvalid_reg$41
+     6/13: $awvalid_reg$40
+     7/13: $addr_lo_reg$39
+     8/13: $err_reg$38
+     9/13: $rdata_reg$37
+    10/13: $araddr_reg$36
+    11/13: $rready_reg$35
+    12/13: $arvalid_reg$34
+    13/13: $present_state$33
+
+1.7. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 21 empty switches in `\dbus_to_axi.$46'.
+Removing empty process `dbus_to_axi.$46'.
+Found and cleaned up 1 empty switch in `\dbus_to_axi.$31'.
+Removing empty process `dbus_to_axi.$31'.
+Cleaned up 22 empty switches.
+
+1.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~60 debug messages>
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \dbus_to_axi
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \dbus_to_axi
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.4. Executing CHECK pass (checking for obvious problems).
+Checking module dbus_to_axi...
+Found and reported 0 problems.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 1 unused cells and 164 unused wires.
+<suppressed ~19 debug messages>
+
+2.6. Executing OPT pass (performing simple optimizations).
+
+2.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 249 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 162 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+<suppressed ~261 debug messages>
+Removed a total of 87 cells.
+
+2.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$283.
+    dead port 1/2 on $mux $procmux$281.
+    dead port 2/2 on $mux $procmux$268.
+    dead port 1/2 on $mux $procmux$266.
+    dead port 2/2 on $mux $procmux$253.
+    dead port 2/2 on $mux $procmux$463.
+    dead port 1/2 on $mux $procmux$251.
+    dead port 2/2 on $mux $procmux$238.
+    dead port 1/2 on $mux $procmux$236.
+    dead port 2/2 on $mux $procmux$223.
+    dead port 1/2 on $mux $procmux$221.
+    dead port 1/2 on $mux $procmux$218.
+    dead port 2/2 on $mux $procmux$207.
+    dead port 2/2 on $mux $procmux$451.
+    dead port 1/2 on $mux $procmux$205.
+    dead port 1/2 on $mux $procmux$202.
+    dead port 2/2 on $mux $procmux$191.
+    dead port 1/2 on $mux $procmux$189.
+    dead port 1/2 on $mux $procmux$186.
+    dead port 2/2 on $mux $procmux$175.
+    dead port 1/2 on $mux $procmux$173.
+    dead port 1/2 on $mux $procmux$170.
+    dead port 2/2 on $mux $procmux$159.
+    dead port 2/2 on $mux $procmux$439.
+    dead port 1/2 on $mux $procmux$157.
+    dead port 1/2 on $mux $procmux$154.
+    dead port 2/2 on $mux $procmux$143.
+    dead port 1/2 on $mux $procmux$141.
+    dead port 1/2 on $mux $procmux$138.
+    dead port 2/2 on $mux $procmux$427.
+    dead port 2/2 on $mux $procmux$415.
+    dead port 2/2 on $mux $procmux$113.
+    dead port 2/2 on $mux $procmux$104.
+    dead port 2/2 on $mux $procmux$403.
+    dead port 2/2 on $mux $procmux$95.
+    dead port 2/2 on $mux $procmux$86.
+    dead port 2/2 on $mux $procmux$78.
+    dead port 2/2 on $mux $procmux$391.
+    dead port 2/2 on $mux $procmux$70.
+    dead port 2/2 on $mux $procmux$62.
+    dead port 2/2 on $mux $procmux$54.
+    dead port 2/2 on $mux $procmux$379.
+    dead port 2/2 on $mux $procmux$47.
+    dead port 2/2 on $mux $procmux$39.
+    dead port 2/2 on $mux $procmux$31.
+    dead port 2/2 on $mux $procmux$367.
+    dead port 2/2 on $mux $procmux$23.
+    dead port 2/2 on $mux $procmux$17.
+    dead port 2/2 on $mux $procmux$11.
+    dead port 2/2 on $mux $procmux$355.
+    dead port 2/2 on $mux $procmux$5.
+    dead port 1/2 on $mux $procmux$353.
+    dead port 2/2 on $mux $procmux$341.
+    dead port 1/2 on $mux $procmux$339.
+    dead port 2/2 on $mux $procmux$327.
+    dead port 1/2 on $mux $procmux$325.
+    dead port 2/2 on $mux $procmux$313.
+    dead port 1/2 on $mux $procmux$311.
+    dead port 2/2 on $mux $procmux$298.
+    dead port 1/2 on $mux $procmux$296.
+Removed 60 multiplexer ports.
+<suppressed ~140 debug messages>
+
+2.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+    New ctrl vector for $pmux cell $procmux$503: { $auto$opt_reduce.cc:137:opt_pmux$617 $procmux$536_CMP $procmux$556_CMP }
+    New ctrl vector for $pmux cell $procmux$513: { $auto$opt_reduce.cc:137:opt_pmux$619 $procmux$536_CMP $procmux$556_CMP }
+    New ctrl vector for $pmux cell $procmux$558: { $auto$opt_reduce.cc:137:opt_pmux$621 $procmux$547_CMP $procmux$539_CMP }
+    New ctrl vector for $pmux cell $procmux$532: { $auto$opt_reduce.cc:137:opt_pmux$623 $procmux$535_CMP $procmux$547_CMP }
+    New ctrl vector for $pmux cell $procmux$568: { $auto$opt_reduce.cc:137:opt_pmux$625 $procmux$539_CMP $procmux$556_CMP }
+    New ctrl vector for $pmux cell $procmux$466: { $auto$opt_reduce.cc:137:opt_pmux$627 $procmux$535_CMP $procmux$536_CMP }
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 6 changes.
+
+2.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 108 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 107 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 0 unused cells and 148 unused wires.
+<suppressed ~1 debug messages>
+
+2.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~80 debug messages>
+
+2.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 0 changes.
+
+2.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 107 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.7. Executing FSM pass (extract and optimize FSM).
+
+2.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register dbus_to_axi.present_state.
+
+2.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\present_state' from module `\dbus_to_axi'.
+  found $dff cell for state register: $driver$present_state
+  root of input selection tree: $present_state$33
+  found reset state: 3'000 (guessed from mux tree)
+  found ctrl input: \rst_ni
+  found state code: 3'000
+  found ctrl input: $11y
+  found ctrl input: $23y
+  found ctrl input: $21y
+  found ctrl input: $19y
+  found ctrl input: $17y
+  found ctrl input: $14y
+  found ctrl input: \ibus_stall_i
+  found state code: 3'101
+  found ctrl input: \bvalid_i
+  found ctrl input: $93y
+  found state code: 3'100
+  found ctrl input: \rvalid_i
+  found ctrl input: \arready_i
+  found state code: 3'010
+  found ctrl input: $49y
+  found ctrl input: \dmem_re_i
+  found ctrl input: \dmem_we_i
+  found state code: 3'011
+  found state code: 3'001
+  found ctrl output: $23y
+  found ctrl output: $21y
+  found ctrl output: $17y
+  found ctrl output: $19y
+  found ctrl output: $14y
+  found ctrl output: $11y
+  ctrl inputs: { $93y $49y \bvalid_i \rvalid_i \arready_i \ibus_stall_i \dmem_we_i \dmem_re_i \rst_ni }
+  ctrl outputs: { $present_state$33 $23y $21y $19y $17y $14y $11y }
+  transition:      3'000 9'--------0 ->      3'000 9'000000010
+  transition:      3'000 9'-0----001 ->      3'000 9'000000010
+  transition:      3'000 9'-0----101 ->      3'011 9'011000010
+  transition:      3'000 9'-0-----11 ->      3'001 9'001000010
+  transition:      3'000 9'-1------1 ->      3'000 9'000000010
+  transition:      3'100 9'--------0 ->      3'000 9'000100000
+  transition:      3'100 9'--0-----1 ->      3'100 9'100100000
+  transition:      3'100 9'--1-----1 ->      3'101 9'101100000
+  transition:      3'010 9'--------0 ->      3'000 9'000001000
+  transition:      3'010 9'---0----1 ->      3'010 9'010001000
+  transition:      3'010 9'---1----1 ->      3'101 9'101001000
+  transition:      3'001 9'--------0 ->      3'000 9'000000100
+  transition:      3'001 9'----0---1 ->      3'001 9'001000100
+  transition:      3'001 9'----1---1 ->      3'010 9'010000100
+  transition:      3'101 9'--------0 ->      3'000 9'000000001
+  transition:      3'101 9'-----0--1 ->      3'000 9'000000001
+  transition:      3'101 9'-----1--1 ->      3'101 9'101000001
+  transition:      3'011 9'--------0 ->      3'000 9'000010000
+  transition:      3'011 9'0-------1 ->      3'011 9'011010000
+  transition:      3'011 9'1-------1 ->      3'100 9'100010000
+
+2.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\present_state$628' from module `\dbus_to_axi'.
+
+2.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 17 unused cells and 17 unused wires.
+<suppressed ~19 debug messages>
+
+2.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\present_state$628' from module `\dbus_to_axi'.
+  Removing unused output signal $present_state$33 [0].
+  Removing unused output signal $present_state$33 [1].
+  Removing unused output signal $present_state$33 [2].
+
+2.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\present_state$628' from module `\dbus_to_axi' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> -----1
+  100 -> ----1-
+  010 -> ---1--
+  001 -> --1---
+  101 -> -1----
+  011 -> 1-----
+
+2.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\present_state$628' from module `dbus_to_axi':
+-------------------------------------
+
+  Information on FSM $fsm$\present_state$628 (\present_state):
+
+  Number of input signals:    9
+  Number of output signals:   6
+  Number of state bits:       6
+
+  Input signals:
+    0: \rst_ni
+    1: \dmem_re_i
+    2: \dmem_we_i
+    3: \ibus_stall_i
+    4: \arready_i
+    5: \rvalid_i
+    6: \bvalid_i
+    7: $49y
+    8: $93y
+
+  Output signals:
+    0: $11y
+    1: $14y
+    2: $17y
+    3: $19y
+    4: $21y
+    5: $23y
+
+  State encoding:
+    0:   6'-----1  <RESET STATE>
+    1:   6'----1-
+    2:   6'---1--
+    3:   6'--1---
+    4:   6'-1----
+    5:   6'1-----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 9'--------0   ->     0 6'000010
+      1:     0 9'-0----001   ->     0 6'000010
+      2:     0 9'-1------1   ->     0 6'000010
+      3:     0 9'-0-----11   ->     3 6'000010
+      4:     0 9'-0----101   ->     5 6'000010
+      5:     1 9'--------0   ->     0 6'100000
+      6:     1 9'--0-----1   ->     1 6'100000
+      7:     1 9'--1-----1   ->     4 6'100000
+      8:     2 9'--------0   ->     0 6'001000
+      9:     2 9'---0----1   ->     2 6'001000
+     10:     2 9'---1----1   ->     4 6'001000
+     11:     3 9'--------0   ->     0 6'000100
+     12:     3 9'----1---1   ->     2 6'000100
+     13:     3 9'----0---1   ->     3 6'000100
+     14:     4 9'--------0   ->     0 6'000001
+     15:     4 9'-----0--1   ->     0 6'000001
+     16:     4 9'-----1--1   ->     4 6'000001
+     17:     5 9'--------0   ->     0 6'010000
+     18:     5 9'1-------1   ->     1 6'010000
+     19:     5 9'0-------1   ->     5 6'010000
+
+-------------------------------------
+
+2.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\present_state$628' from module `\dbus_to_axi'.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~1 debug messages>
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 126 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~69 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 0 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 126 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $driver$arvalid_reg ($dff) from module dbus_to_axi (D = \arvalid_next, Q = \arvalid_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$704 ($sdff) from module dbus_to_axi (D = \arvalid_next, Q = \arvalid_reg).
+Adding SRST signal on $driver$rready_reg ($dff) from module dbus_to_axi (D = \rready_next, Q = \rready_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$716 ($sdff) from module dbus_to_axi (D = \rready_next, Q = \rready_reg).
+Adding SRST signal on $driver$araddr_reg ($dff) from module dbus_to_axi (D = \araddr_next, Q = \araddr_reg, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$726 ($sdff) from module dbus_to_axi (D = { \dmem_addr_i [31:2] 2'00 }, Q = \araddr_reg).
+Adding SRST signal on $driver$rdata_reg ($dff) from module dbus_to_axi (D = \rdata_next, Q = \rdata_reg, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$732 ($sdff) from module dbus_to_axi (D = $81y, Q = \rdata_reg).
+Adding SRST signal on $driver$err_reg ($dff) from module dbus_to_axi (D = \err_next, Q = \err_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$736 ($sdff) from module dbus_to_axi (D = \err_next, Q = \err_reg).
+Adding SRST signal on $driver$addr_lo_reg ($dff) from module dbus_to_axi (D = \addr_lo_next, Q = \addr_lo_reg, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$746 ($sdff) from module dbus_to_axi (D = \dmem_addr_i [1:0], Q = \addr_lo_reg).
+Adding SRST signal on $driver$awvalid_reg ($dff) from module dbus_to_axi (D = \awvalid_next, Q = \awvalid_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$752 ($sdff) from module dbus_to_axi (D = \awvalid_next, Q = \awvalid_reg).
+Adding SRST signal on $driver$wvalid_reg ($dff) from module dbus_to_axi (D = \wvalid_next, Q = \wvalid_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$766 ($sdff) from module dbus_to_axi (D = \wvalid_next, Q = \wvalid_reg).
+Adding SRST signal on $driver$awaddr_reg ($dff) from module dbus_to_axi (D = \awaddr_next, Q = \awaddr_reg, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$780 ($sdff) from module dbus_to_axi (D = { \dmem_addr_i [31:2] 2'00 }, Q = \awaddr_reg).
+Adding SRST signal on $driver$wdata_reg ($dff) from module dbus_to_axi (D = \wdata_next, Q = \wdata_reg, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$788 ($sdff) from module dbus_to_axi (D = \dmem_wdata_i, Q = \wdata_reg).
+Adding SRST signal on $driver$wstrb_reg ($dff) from module dbus_to_axi (D = \wstrb_next, Q = \wstrb_reg, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$796 ($sdff) from module dbus_to_axi (D = \dmem_wstrb_i, Q = \wstrb_reg).
+Adding SRST signal on $driver$bready_reg ($dff) from module dbus_to_axi (D = \bready_next, Q = \bready_reg, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$804 ($sdff) from module dbus_to_axi (D = \bready_next, Q = \bready_reg).
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$781 ($sdffe) from module dbus_to_axi.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$781 ($sdffe) from module dbus_to_axi.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$727 ($sdffe) from module dbus_to_axi.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$727 ($sdffe) from module dbus_to_axi.
+
+2.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 32 unused cells and 41 unused wires.
+<suppressed ~39 debug messages>
+
+2.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~6 debug messages>
+
+2.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+2.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 0 changes.
+
+2.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 137 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 122 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 118 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 117 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+<suppressed ~60 debug messages>
+Removed a total of 20 cells.
+
+2.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 0 unused cells and 20 unused wires.
+<suppressed ~1 debug messages>
+
+2.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+2.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 0 changes.
+
+2.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 117 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.8.23. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$simple.cc:194:make_patterns_logic$811 ($ne).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$simple.cc:194:make_patterns_logic$777 ($ne).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$simple.cc:194:make_patterns_logic$763 ($ne).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$700 ($eq).
+Removed top 1 bits (of 4) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$696 ($eq).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$678 ($eq).
+Removed top 1 bits (of 3) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$674 ($eq).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$669 ($eq).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$656 ($eq).
+Removed top 1 bits (of 2) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$647 ($eq).
+Removed top 3 bits (of 4) from port B of cell dbus_to_axi.$auto$fsm_map.cc:77:implement_pattern_cache$643 ($eq).
+
+2.10. Executing PEEPOPT pass (run peephole optimizers).
+
+2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module dbus_to_axi:
+  created 0 $alu and 0 $macc cells.
+
+2.13. Executing SHARE pass (SAT-based resource sharing).
+
+2.14. Executing OPT pass (performing simple optimizations).
+
+2.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 117 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 0 changes.
+
+2.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 117 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.15. Executing MEMORY pass.
+
+2.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.17. Executing OPT pass (performing simple optimizations).
+
+2.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~21 debug messages>
+
+2.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 103 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 102 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+2.17.5. Finished fast OPT passes.
+
+2.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.19. Executing OPT pass (performing simple optimizations).
+
+2.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 102 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+2.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+    New ctrl vector for $pmux cell $procmux$503: \present_state [0]
+    New ctrl vector for $pmux cell $procmux$558: \present_state [3]
+    New ctrl vector for $pmux cell $procmux$568: \present_state [0]
+    New ctrl vector for $pmux cell $procmux$466: \present_state [5]
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 4 changes.
+
+2.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 102 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 101 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.19.6. Executing OPT_SHARE pass.
+
+2.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~3 debug messages>
+
+2.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \dbus_to_axi..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \dbus_to_axi.
+Performed a total of 0 changes.
+
+2.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 98 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.19.14. Executing OPT_SHARE pass.
+
+2.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+
+2.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+
+2.19.18. Finished fast OPT passes. (There is nothing left to do.)
+
+2.20. Executing TECHMAP pass (map to technology primitives).
+
+2.20.1. Executing Verilog-2005 frontend: /home/aditya-mehta/Downloads/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/aditya-mehta/Downloads/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$constmap:1162b7083853f3373224b05485cc6d947075aea6$paramod$feecc7a0dbd012970970f2858f15e786e251f677\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $pmux.
+No more expansions possible.
+<suppressed ~718 debug messages>
+
+2.21. Executing OPT pass (performing simple optimizations).
+
+2.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~53 debug messages>
+
+2.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 374 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 345 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Computing hashes of 344 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+<suppressed ~90 debug messages>
+Removed a total of 30 cells.
+
+2.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 0 unused cells and 100 unused wires.
+<suppressed ~1 debug messages>
+
+2.21.5. Finished fast OPT passes.
+
+2.22. Executing ABC pass (technology mapping using ABC).
+
+2.22.1. Extracting gate netlist of module `\dbus_to_axi' to `<abc-temp-dir>/input.blif'..
+
+2.22.1.1. Executed ABC.
+Extracted 202 gates and 259 wires to a netlist network with 56 inputs and 50 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+2.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       42
+ABC RESULTS:            ANDNOT cells:       11
+ABC RESULTS:               MUX cells:       42
+ABC RESULTS:              NAND cells:       18
+ABC RESULTS:               NOR cells:        7
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:                OR cells:        4
+ABC RESULTS:             ORNOT cells:       10
+ABC RESULTS:        internal signals:      153
+ABC RESULTS:           input signals:       56
+ABC RESULTS:          output signals:       50
+Removing temp directory.
+Removing global temp directory.
+
+2.23. Executing OPT pass (performing simple optimizations).
+
+2.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module dbus_to_axi.
+<suppressed ~6 debug messages>
+
+2.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\dbus_to_axi'.
+Computing hashes of 278 cells of `\dbus_to_axi'.
+Finding duplicate cells in `\dbus_to_axi'.
+Removed a total of 0 cells.
+
+2.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 0 unused cells and 215 unused wires.
+<suppressed ~3 debug messages>
+
+2.23.5. Finished fast OPT passes.
+
+2.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `dbus_to_axi'. Setting top module to dbus_to_axi.
+
+2.24.1. Analyzing design hierarchy..
+Top module:  \dbus_to_axi
+
+2.24.2. Analyzing design hierarchy..
+Top module:  \dbus_to_axi
+Removed 0 unused modules.
+
+2.25. Printing statistics.
+
+=== dbus_to_axi ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      151 wires
+      544 wire bits
+       49 public wires
+      411 public wire bits
+       30 ports
+      259 port bits
+      278 cells
+       11   $_ANDNOT_
+       42   $_AND_
+        6   $_DFF_P_
+       42   $_MUX_
+       18   $_NAND_
+        7   $_NOR_
+        2   $_NOT_
+       10   $_ORNOT_
+        4   $_OR_
+      136   $_SDFFE_PN0P_
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module dbus_to_axi...
+Found and reported 0 problems.
+
+3. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_1 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  cell sky130_fd_sc_hd__dlxtn_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_N_.
+  cell sky130_fd_sc_hd__lpflow_inputisolatch_1 (noninv, pins=3, area=13.76) is a direct match for cell type $_DLATCH_P_.
+  cell sky130_fd_sc_hd__dlrtn_1 (noninv, pins=4, area=17.52) is a direct match for cell type $_DLATCH_NN0_.
+  cell sky130_fd_sc_hd__dlrtp_1 (noninv, pins=4, area=16.27) is a direct match for cell type $_DLATCH_PN0_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_1 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    \sky130_fd_sc_hd__dlxtn_1 _DLATCH_N_ (.D( D), .GATE_N( E), .Q( Q));
+    \sky130_fd_sc_hd__lpflow_inputisolatch_1 _DLATCH_P_ (.D( D), .Q( Q), .SLEEP_B( E));
+    \sky130_fd_sc_hd__dlrtn_1 _DLATCH_NN0_ (.D( D), .GATE_N( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    \sky130_fd_sc_hd__dlrtp_1 _DLATCH_PN0_ (.D( D), .GATE( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF/DLATCH cells in module `\dbus_to_axi':
+  mapped 142 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\dbus_to_axi' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache-1000/yosys_merged_efc5f7f4.scl (1 files)
+
+4.1.1. Executed ABC.
+Extracted 408 gates and 664 wires to a netlist network with 255 inputs and 144 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_efc5f7f4.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       30
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      210
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      104
+ABC RESULTS:   sky130_fd_sc_hd__o221a_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__or2_0 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        9
+ABC RESULTS:        internal signals:      265
+ABC RESULTS:           input signals:      255
+ABC RESULTS:          output signals:      144
+Removing temp directory.
+Removing global temp directory.
+
+5. Executing HILOMAP pass (mapping to constant drivers).
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \dbus_to_axi..
+Removed 4 unused cells and 661 unused wires.
+<suppressed ~21 debug messages>
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module dbus_to_axi...
+Warning: Wire dbus_to_axi.\dmem_rdata_o [31] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [30] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [29] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [28] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [27] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [26] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [25] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [24] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [23] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [22] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [21] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [20] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [19] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [18] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [17] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [16] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [15] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [14] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [13] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [12] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [11] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [10] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [9] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [8] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [7] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [6] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [5] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [4] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [3] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\dmem_rdata_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\dbus_stall_o is used but has no driver.
+Warning: Wire dbus_to_axi.\dbus_err_o is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [31] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [30] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [29] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [28] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [27] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [26] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [25] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [24] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [23] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [22] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [21] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [20] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [19] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [18] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [17] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [16] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [15] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [14] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [13] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [12] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [11] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [10] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [9] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [8] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [7] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [6] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [5] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [4] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [3] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\araddr_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\arprot_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\arprot_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\arprot_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\arvalid_o is used but has no driver.
+Warning: Wire dbus_to_axi.\rready_o is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [31] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [30] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [29] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [28] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [27] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [26] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [25] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [24] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [23] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [22] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [21] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [20] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [19] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [18] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [17] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [16] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [15] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [14] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [13] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [12] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [11] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [10] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [9] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [8] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [7] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [6] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [5] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [4] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [3] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\awaddr_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\awprot_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\awprot_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\awprot_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\awvalid_o is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [31] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [30] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [29] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [28] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [27] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [26] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [25] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [24] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [23] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [22] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [21] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [20] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [19] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [18] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [17] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [16] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [15] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [14] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [13] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [12] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [11] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [10] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [9] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [8] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [7] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [6] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [5] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [4] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [3] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\wdata_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\wstrb_o [3] is used but has no driver.
+Warning: Wire dbus_to_axi.\wstrb_o [2] is used but has no driver.
+Warning: Wire dbus_to_axi.\wstrb_o [1] is used but has no driver.
+Warning: Wire dbus_to_axi.\wstrb_o [0] is used but has no driver.
+Warning: Wire dbus_to_axi.\wvalid_o is used but has no driver.
+Warning: Wire dbus_to_axi.\bready_o is used but has no driver.
+Found and reported 145 problems.
+
+8. Printing statistics.
+
+=== dbus_to_axi ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      498        - wires
+      733        - wire bits
+       33        - public wires
+      268        - public wire bits
+       30        - ports
+      259        - port bits
+      619 5.21E+03 cells
+        1    7.507   sky130_fd_sc_hd__a211oi_1
+        2   15.014   sky130_fd_sc_hd__a21o_1
+       30  150.144   sky130_fd_sc_hd__a21oi_1
+       10   75.072   sky130_fd_sc_hd__a22oi_1
+        4   35.034   sky130_fd_sc_hd__a2bb2oi_1
+        2   17.517   sky130_fd_sc_hd__a311oi_1
+        4   25.024   sky130_fd_sc_hd__a31oi_1
+        3   26.275   sky130_fd_sc_hd__a32oi_1
+        2   12.512   sky130_fd_sc_hd__and2_0
+        2   12.512   sky130_fd_sc_hd__and3_1
+        8   30.029   sky130_fd_sc_hd__clkinv_1
+       10   37.536   sky130_fd_sc_hd__conb_1
+      142 2.84E+03   sky130_fd_sc_hd__dfxtp_1
+        3   33.782   sky130_fd_sc_hd__mux2_1
+       17  170.163   sky130_fd_sc_hd__mux2i_1
+       15   56.304   sky130_fd_sc_hd__nand2_1
+        3   18.768   sky130_fd_sc_hd__nand2b_1
+        1    5.005   sky130_fd_sc_hd__nand3_1
+        4   25.024   sky130_fd_sc_hd__nand4_1
+        1    8.758   sky130_fd_sc_hd__nand4b_1
+      210  788.256   sky130_fd_sc_hd__nor2_1
+        7   43.792   sky130_fd_sc_hd__nor2b_1
+        2    10.01   sky130_fd_sc_hd__nor3_1
+        1    7.507   sky130_fd_sc_hd__nor3b_1
+        1    6.256   sky130_fd_sc_hd__nor4_1
+        4   30.029   sky130_fd_sc_hd__o211ai_1
+        1    7.507   sky130_fd_sc_hd__o21a_1
+      104  520.499   sky130_fd_sc_hd__o21ai_0
+        2   22.522   sky130_fd_sc_hd__o221a_1
+        5   43.792   sky130_fd_sc_hd__o221ai_1
+        4   35.034   sky130_fd_sc_hd__o22a_1
+        5    31.28   sky130_fd_sc_hd__or2_0
+        9   56.304   sky130_fd_sc_hd__or3_1
+
+   Chip area for module '\dbus_to_axi': 5207.494400
+     of which used for sequential elements: 2842.726400 (54.59%)
+
+9. Executing Verilog backend.
+Dumping module `\dbus_to_axi'.
+
+Warnings: 145 unique messages, 145 total
+End of script. Logfile hash: 6bad182127, time: 0.59s, user: 0.36s, system: 0.04s, MEM: 59.81 MB peak
+Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 37% 2x abc (0 sec), 17% 1x dfflibmap (0 sec), ...

@@ -23,18 +23,13 @@ set sv_files [concat \
   ] \
   [lsort [glob "$rtl/instruction_fetch_stage/*.sv"]] \
   [lsort [glob "$rtl/instruction_decode_stage/*.sv"]] \
-  [list \
-    "$rtl/execution_stage/alu_decoder_riscv.sv" \
-    "$rtl/execution_stage/alu_riscv.sv" \
-    "$rtl/execution_stage/alusrc_mux_riscv.sv" \
-    "$rtl/execution_stage/ex_mem_register_riscv.sv" \
-    "$rtl/execution_stage/mdu_riscv.sv" \
-    "$rtl/execution_stage/result_mux_riscv.sv" \
-  ] \
+  [lsort [glob "$rtl/execution_stage/*.sv"]] \
   [lsort [glob "$rtl/memory_stage/*.sv"]] \
   [lsort [glob "$rtl/write_back_stage/*.sv"]] \
   [lsort [glob "$rtl/forwarding_hazard_unit/*.sv"]] \
   [list "$rtl/top_module/riscv_top.sv"] \
+  [list "$rtl/cpu_to_axi/dbus_to_axi.sv"] \
+  [list "$rtl/cpu_to_axi/ibus_to_axi.sv"] \
 ]
 
 yosys "read_slang --top $design [join $sv_files { }]"

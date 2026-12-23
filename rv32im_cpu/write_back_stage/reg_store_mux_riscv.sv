@@ -8,15 +8,15 @@ import cpu_pkg_riscv::*;
     begin
         case(bus.in.memtoreg)
 
-            3'b000 : bus.writedata = bus.in.aluresult;
+            WB_ALU : bus.writedata = bus.in.aluresult;
 
-            3'b001 : bus.writedata = bus.in.readdata;
+            WB_MEM : bus.writedata = bus.in.readdata;
 
-            3'b010 : bus.writedata = bus.in.pc4;
+            WB_PC4 : bus.writedata = bus.in.pc4;
 
-            3'b011 : bus.writedata = bus.in.auipc_value;
+            WB_AUIPC : bus.writedata = bus.in.auipc_value;
 
-            3'b100 : bus.writedata = bus.in.csr_rdata;
+            WB_CSR : bus.writedata = bus.in.csr_rdata;
 
             default : bus.writedata = bus.in.aluresult;
         endcase

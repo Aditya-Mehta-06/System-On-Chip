@@ -11,7 +11,7 @@ import cpu_pkg_riscv::*;
     begin
         if(!bus.rst_ni)
         begin
-            bus.out.pc <= 0;
+            bus.out.pc <= '0;
         end
 
         else if (bus.bus_stall)

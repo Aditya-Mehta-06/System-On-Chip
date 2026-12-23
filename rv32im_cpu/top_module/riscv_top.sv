@@ -126,11 +126,11 @@ module riscv_top (
 
     // Hold IBus buffer whenever IF cannot advance (unless WB CSR trap/MRET flushes IF)
     assign if_hold = dbus_stall ||
-                 (!csr_if.out.flush_pending &&
+                 (!csr_if.flush_pending &&
                   (mdu_if.out.mdu_stall || hazard_if.out.if_id_stall || jalr_hazard_stall));
 
     // Flush IBus only on the exact cycle PC actually redirects (not while frozen by bus_stall)
-    assign ibus_flush = csr_if.out.flush_pending || ex_branch_taken || id_jump_eff;
+    assign ibus_flush = csr_if.flush_pending || ex_branch_taken || id_jump_eff;
 
     // 1. Gate rs1/rs2 by opcode so immediate/CSR-addr bits never trigger false hazards
     always_comb begin
@@ -205,7 +205,7 @@ module riscv_top (
     always_comb begin
         if (ex_mem_if.out.mem_regwrite && ex_mem_if.out.ex_mem_valid_o &&
             !ex_mem_if.out.mem_memread && !ex_mem_if.out.mem_csr_we &&
-            (ex_mem_if.out.mem_writereg != 5'd0) && !csr_if.out.flush_pending &&
+            (ex_mem_if.out.mem_writereg != 5'd0) && !csr_if.flush_pending &&
             (ex_mem_if.out.mem_writereg == id_rs1_eff)) begin
             jalr_rs1_data = mem_fwd_mux_if.writedata;
         end else if (mem_wb_if.out.wb_regwrite && mem_wb_if.out.mem_wb_valid_o &&
@@ -306,7 +306,7 @@ module riscv_top (
     assign id_ex_if.in.id_branch     = instr_dec_if.out.branch;
     assign id_ex_if.in.id_opb5       = instr_parser_if.out.opcode[5];
     assign id_ex_if.in.id_mdu_en     = instr_dec_if.out.mdu_en;
-    assign id_ex_if.in.id_memtoreg   = instr_dec_if.out.memtoreg;
+    assign id_ex_if.in.id_memtoreg   = memtoreg_e'(instr_dec_if.out.memtoreg);
     assign id_ex_if.in.id_funct7b5   = instr_parser_if.out.funct7[5];
     assign id_ex_if.in.id_funct3     = instr_parser_if.out.funct3;
     assign id_ex_if.in.id_instr_sel  = instr_dec_if.out.instr_sel;
@@ -338,7 +338,7 @@ module riscv_top (
     assign fwd_if.in.ex_readreg2   = id_ex_if.out.ex_rt;
     assign fwd_if.in.mem_regwrite  = ex_mem_if.out.mem_regwrite && ex_mem_if.out.ex_mem_valid_o;
     assign fwd_if.in.wb_regwrite = mem_wb_if.out.wb_regwrite && mem_wb_if.out.mem_wb_valid_o &&
-                                    !csr_if.out.flush_pending;
+                                    !csr_if.flush_pending;
     assign fwd_if.in.mem_writereg  = ex_mem_if.out.mem_writereg;
     assign fwd_if.in.wb_writereg   = mem_wb_if.out.wb_writereg;
     assign fwd_if.in.mem_aluresult = mem_fwd_mux_if.writedata;
@@ -408,8 +408,8 @@ module riscv_top (
     assign dmem_wdata = store_red_if.out.store_red;
     assign dmem_wstrb = store_red_if.out.wstrb;
     // Suppress new DBus transactions if WB has a pending trap/MRET (loop-free via flush_pending)
-    assign dmem_re    = ex_mem_if.out.mem_memread  && ex_mem_if.out.ex_mem_valid_o && !csr_if.out.flush_pending;
-    assign dmem_we    = ex_mem_if.out.mem_memwrite && ex_mem_if.out.ex_mem_valid_o && !csr_if.out.flush_pending;
+    assign dmem_re    = ex_mem_if.out.mem_memread  && ex_mem_if.out.ex_mem_valid_o && !csr_if.flush_pending;
+    assign dmem_we    = ex_mem_if.out.mem_memwrite && ex_mem_if.out.ex_mem_valid_o && !csr_if.flush_pending;
 
     assign load_ext_if.in.mem_instr_sel = ex_mem_if.out.mem_instr_sel;
     assign load_ext_if.in.mem_data      = dmem_rdata;
@@ -466,7 +466,7 @@ module riscv_top (
     assign csr_if.in.sw_irq    = sw_irq_i;
     assign csr_if.in.timer_irq = timer_irq_i;
     assign csr_if.in.ext_irq   = ext_irq_i;
-    assign csr_if.in.bus_stall = bus_stall;
+    assign csr_if.bus_stall = bus_stall;
     assign csr_if.in.wb_valid  = mem_wb_if.out.mem_wb_valid_o;
     assign csr_if.in.rs1_zero  = mem_wb_if.out.wb_rs1_zero;
     assign csr_if.in.mem_store = ex_mem_if.out.mem_memwrite && ex_mem_if.out.ex_mem_valid_o;

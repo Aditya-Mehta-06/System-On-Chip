@@ -10,7 +10,7 @@ axi4_lite_interconnect/axi_modules/axi_error_slave.sv
 axi4_lite_interconnect/axi_modules/axi_read_path.sv
 axi4_lite_interconnect/axi_modules/axi_write_path.sv
 axi4_lite_interconnect/axi_top_tb/axi_lite_interconnect.sv
-rv32im_cpu/dbus_to_axi.sv
+rv32im_cpu/cpu_to_axi/dbus_to_axi.sv
 rv32im_cpu/execution_stage/alu_decoder_riscv.sv
 rv32im_cpu/execution_stage/alu_riscv.sv
 rv32im_cpu/execution_stage/alusrc_mux_riscv.sv
@@ -19,7 +19,7 @@ rv32im_cpu/execution_stage/mdu_riscv.sv
 rv32im_cpu/execution_stage/result_mux_riscv.sv
 rv32im_cpu/forwarding_hazard_unit/forwarding_unit_riscv.sv
 rv32im_cpu/forwarding_hazard_unit/hazard_detection_unit_riscv.sv
-rv32im_cpu/ibus_to_axi.sv
+rv32im_cpu/cpu_to_axi/ibus_to_axi.sv
 rv32im_cpu/instruction_decode_stage/id_ex_register_riscv.sv
 rv32im_cpu/instruction_decode_stage/immext_riscv.sv
 rv32im_cpu/instruction_decode_stage/instruction_decoder_riscv.sv
@@ -30,8 +30,6 @@ rv32im_cpu/instruction_fetch_stage/if_id_register_riscv.sv
 rv32im_cpu/instruction_fetch_stage/pc4_riscv.sv
 rv32im_cpu/instruction_fetch_stage/pc_mux_riscv.sv
 rv32im_cpu/instruction_fetch_stage/pc_riscv.sv
-rv32im_cpu/memory_modules/dmem_riscv.sv
-rv32im_cpu/memory_modules/imem_riscv.sv
 rv32im_cpu/memory_stage/load_ext_riscv.sv
 rv32im_cpu/memory_stage/mem_wb_register_riscv.sv
 rv32im_cpu/memory_stage/store_red_riscv.sv
@@ -41,5 +39,6 @@ rv32im_cpu/write_back_stage/csr_reg_riscv.sv
 rv32im_cpu/write_back_stage/reg_store_mux_riscv.sv
 slaves/boot_rom.sv
 slaves/sram.sv
+slaves/apb_slaves/fifo_uart.sv
 rv32_soc_top.sv
 tb_rv32_soc_top.sv

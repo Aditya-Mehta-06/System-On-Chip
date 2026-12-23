@@ -1,0 +1,52 @@
+
+8. Printing statistics.
+
+=== dbus_to_axi ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      498        - wires
+      733        - wire bits
+       33        - public wires
+      268        - public wire bits
+       30        - ports
+      259        - port bits
+      619 5.21E+03 cells
+        1    7.507   sky130_fd_sc_hd__a211oi_1
+        2   15.014   sky130_fd_sc_hd__a21o_1
+       30  150.144   sky130_fd_sc_hd__a21oi_1
+       10   75.072   sky130_fd_sc_hd__a22oi_1
+        4   35.034   sky130_fd_sc_hd__a2bb2oi_1
+        2   17.517   sky130_fd_sc_hd__a311oi_1
+        4   25.024   sky130_fd_sc_hd__a31oi_1
+        3   26.275   sky130_fd_sc_hd__a32oi_1
+        2   12.512   sky130_fd_sc_hd__and2_0
+        2   12.512   sky130_fd_sc_hd__and3_1
+        8   30.029   sky130_fd_sc_hd__clkinv_1
+       10   37.536   sky130_fd_sc_hd__conb_1
+      142 2.84E+03   sky130_fd_sc_hd__dfxtp_1
+        3   33.782   sky130_fd_sc_hd__mux2_1
+       17  170.163   sky130_fd_sc_hd__mux2i_1
+       15   56.304   sky130_fd_sc_hd__nand2_1
+        3   18.768   sky130_fd_sc_hd__nand2b_1
+        1    5.005   sky130_fd_sc_hd__nand3_1
+        4   25.024   sky130_fd_sc_hd__nand4_1
+        1    8.758   sky130_fd_sc_hd__nand4b_1
+      210  788.256   sky130_fd_sc_hd__nor2_1
+        7   43.792   sky130_fd_sc_hd__nor2b_1
+        2    10.01   sky130_fd_sc_hd__nor3_1
+        1    7.507   sky130_fd_sc_hd__nor3b_1
+        1    6.256   sky130_fd_sc_hd__nor4_1
+        4   30.029   sky130_fd_sc_hd__o211ai_1
+        1    7.507   sky130_fd_sc_hd__o21a_1
+      104  520.499   sky130_fd_sc_hd__o21ai_0
+        2   22.522   sky130_fd_sc_hd__o221a_1
+        5   43.792   sky130_fd_sc_hd__o221ai_1
+        4   35.034   sky130_fd_sc_hd__o22a_1
+        5    31.28   sky130_fd_sc_hd__or2_0
+        9   56.304   sky130_fd_sc_hd__or3_1
+
+   Chip area for module '\dbus_to_axi': 5207.494400
+     of which used for sequential elements: 2842.726400 (54.59%)
+

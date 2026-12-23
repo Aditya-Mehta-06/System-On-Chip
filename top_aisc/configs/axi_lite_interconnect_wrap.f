@@ -1,0 +1,11 @@
+$SOC_DIR/axi4_lite_interconnect/axi_pkg_interface/axi_pkg.sv
+$SOC_DIR/slaves/slave_pkg.sv
+$SOC_DIR/axi4_lite_interconnect/axi_pkg_interface/axi_interface.sv
+$SOC_DIR/slaves/slave_interface.sv
+$SOC_DIR/axi4_lite_interconnect/axi_modules/axi_addr_decoder.sv
+$SOC_DIR/axi4_lite_interconnect/axi_modules/axi_arbiter.sv
+$SOC_DIR/axi4_lite_interconnect/axi_modules/axi_error_slave.sv
+$SOC_DIR/axi4_lite_interconnect/axi_modules/axi_read_path.sv
+$SOC_DIR/axi4_lite_interconnect/axi_modules/axi_write_path.sv
+$SOC_DIR/axi4_lite_interconnect/axi_top_tb/axi_lite_interconnect.sv
+$SOC_DIR/axi4_lite_interconnect/axi_aisc/axi_lite_interconnect_wrap.sv

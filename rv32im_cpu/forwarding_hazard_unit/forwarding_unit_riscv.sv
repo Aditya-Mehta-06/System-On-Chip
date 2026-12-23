@@ -9,10 +9,10 @@ import cpu_pkg_riscv::*;
     logic wb_stage2;
 
 
-    assign mem_stage1 = bus.in.mem_regwrite && (bus.in.mem_writereg != 0) && (bus.in.mem_writereg == bus.in.ex_readreg1);
-    assign mem_stage2 = bus.in.mem_regwrite && (bus.in.mem_writereg != 0) && (bus.in.mem_writereg == bus.in.ex_readreg2);
-    assign wb_stage1 = bus.in.wb_regwrite && (bus.in.wb_writereg != 0) && (bus.in.wb_writereg == bus.in.ex_readreg1);
-    assign wb_stage2 = bus.in.wb_regwrite && (bus.in.wb_writereg != 0) && (bus.in.wb_writereg == bus.in.ex_readreg2);
+    assign mem_stage1 = bus.in.mem_regwrite && (bus.in.mem_writereg != '0) && (bus.in.mem_writereg == bus.in.ex_readreg1);
+    assign mem_stage2 = bus.in.mem_regwrite && (bus.in.mem_writereg != '0) && (bus.in.mem_writereg == bus.in.ex_readreg2);
+    assign wb_stage1 = bus.in.wb_regwrite && (bus.in.wb_writereg != '0) && (bus.in.wb_writereg == bus.in.ex_readreg1);
+    assign wb_stage2 = bus.in.wb_regwrite && (bus.in.wb_writereg != '0) && (bus.in.wb_writereg == bus.in.ex_readreg2);
 
 
     always_comb

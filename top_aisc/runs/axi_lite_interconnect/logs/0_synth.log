@@ -1,0 +1,29 @@
+Using Liberty: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib (target 10.0 ns / 10000 ps)
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+1. Executing SLANG frontend.
+ERROR: Design elaboration failed; see full log for details
+Top level design units:
+    axi_lite_interconnect
+
+../axi4_lite_interconnect/axi_top_tb/axi_lite_interconnect.sv:4:51: error: top-level module 'axi_lite_interconnect' has unconnected interface port 'bus'
+    axi_lite_interconnect_inf.axi_interconnect_mp bus
+                                                  ^
+../axi4_lite_interconnect/axi_top_tb/axi_lite_interconnect.sv:27:5: error: unknown module 'axi_read_path'
+    axi_read_path   u_read_path   (.bus(read_if.axi_read_path_mp));
+    ^~~~~~~~~~~~~
+../axi4_lite_interconnect/axi_top_tb/axi_lite_interconnect.sv:28:5: error: unknown module 'axi_write_path'
+    axi_write_path  u_write_path  (.bus(write_if.axi_write_path_mp));
+    ^~~~~~~~~~~~~~
+../axi4_lite_interconnect/axi_top_tb/axi_lite_interconnect.sv:29:5: error: unknown module 'axi_error_slave'
+    axi_error_slave u_error_slave (.bus(err_slave_if.err_slave_axi_mp));
+    ^~~~~~~~~~~~~~~
+
+Build failed: 4 errors, 0 warnings
+ERROR: TCL interpreter returned an error: Yosys command produced an error

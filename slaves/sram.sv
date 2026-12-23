@@ -1,28 +1,50 @@
 module sram
+import slave_pkg::*;
 (
     sram_inf.sram_mp bus
 );
+
+`ifdef SYNTHESIS
+  localparam int MEM_WORDS = 64;     // 256 B for standard-cell flow
+`else
+  localparam int MEM_WORDS = 16384;  // 64 KB for simulation
+`endif
+
+    localparam int ADDR_W = $clog2(MEM_WORDS);
 
     /* verilator lint_off UNUSEDSIGNAL */
     logic unused_ok;
     assign unused_ok = &{1'b0, bus.in.s1_arprot_i, bus.in.s1_awprot_i};
     /* verilator lint_on UNUSEDSIGNAL */
 
-    logic [31:0] sram_reg [0:16383];
+    logic [DATA_W-1:0] sram_reg [MEM_WORDS-1]; // SRAM FF
 
     logic rvalid_reg, rvalid_next;
     logic ar_handshake, r_handshake;
-    logic [31:0] temp_rdata, temp_rdata_next;
-    logic [13:0] temp_addr;
+    logic [DATA_W-1:0] temp_rdata, temp_rdata_next;
+    logic [ADDR_W-1:0] temp_addr;
 
     logic aw_seen, w_seen;
     logic bvalid_reg;
-    logic [13:0] aw_addr_reg;
-    logic [13:0] eff_waddr;
-    logic [31:0] w_data_reg, eff_wdata;
-    logic [3:0] w_strb_reg, eff_wstrb;
+    logic [ADDR_W-1:0] aw_addr_reg;
+    logic [ADDR_W-1:0] eff_waddr;
+    logic [DATA_W-1:0] w_data_reg, eff_wdata;
+    logic [WSTRB_W-1:0] w_strb_reg, eff_wstrb;
     logic do_write;
     logic aw_handshake, w_handshake, b_handshake;
+
+    assign bus.out.s1_arready_o = ~rvalid_reg;
+    assign bus.out.s1_rvalid_o = rvalid_reg;
+    assign bus.out.s1_rdata_o = temp_rdata;
+    assign bus.out.s1_rresp_o = '0;
+
+
+    assign bus.out.s1_awready_o = (~aw_seen & ~bvalid_reg);
+    assign bus.out.s1_wready_o = (~w_seen & ~bvalid_reg);
+    assign bus.out.s1_bvalid_o = bvalid_reg;
+    assign bus.out.s1_bresp_o = '0;
+
+
 
 
     always_ff @(posedge bus.clk_i)
@@ -42,15 +64,6 @@ module sram
 
     always_comb
     begin
-
-        bus.out.s1_arready_o = ~rvalid_reg;
-
-        bus.out.s1_rvalid_o = rvalid_reg;
-
-        bus.out.s1_rdata_o = temp_rdata;
-
-        bus.out.s1_rresp_o = 2'b00;
-
         temp_addr = bus.in.s1_araddr_i[15:2];
 
         rvalid_next = rvalid_reg;
@@ -83,9 +96,9 @@ module sram
             aw_seen <= 1'b0;
             w_seen <= 1'b0;
             bvalid_reg <= 1'b0;
-            w_data_reg <= 32'd0;
-            aw_addr_reg <= 14'b0;
-            w_strb_reg <= 4'b0;
+            w_data_reg <= '0;
+            aw_addr_reg <= '0;
+            w_strb_reg <= '0;
         end
 
         else if(do_write)
@@ -144,14 +157,6 @@ module sram
 
     always_comb
     begin
-
-        bus.out.s1_awready_o = (~aw_seen & ~bvalid_reg);
-
-        bus.out.s1_wready_o = (~w_seen & ~bvalid_reg);
-
-        bus.out.s1_bvalid_o = bvalid_reg;
-
-        bus.out.s1_bresp_o = 2'b00;
 
         aw_handshake = bus.out.s1_awready_o & bus.in.s1_awvalid_i;
 

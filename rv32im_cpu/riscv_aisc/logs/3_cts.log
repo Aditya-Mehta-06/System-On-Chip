@@ -2,6 +2,7 @@ OpenROAD d5e057f916db9bc8741b23eb923f88a1b045bf85
 Features included (+) or not (-): +GPU +GUI +Python
 This program is licensed under the BSD-3 license. See the LICENSE file for details.
 Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-0366] port 'clk' not found.
 [INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_8.
 [INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
 [INFO CTS-0052] The following clock buffers will be used for CTS:
@@ -10,60 +11,15 @@ Components of this program may be licensed under more restrictive licenses which
                     sky130_fd_sc_hd__clkbuf_4
                     sky130_fd_sc_hd__clkbuf_8
 [INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
-[INFO CTS-0007] Net "clk" found for clock "core_clock".
-[INFO CTS-0010]  Clock net "clk" has 1633 sinks.
-[INFO CTS-0008] TritonCTS found 1 clock nets.
-[INFO CTS-0097] Characterization used 4 buffer(s) types.
-[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
-[INFO CTS-0027] Generating H-Tree topology for net clk.
-[INFO CTS-0028]  Total number of sinks: 1633.
-[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
-[INFO CTS-0030]  Number of static layers: 0.
-[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
-[INFO CTS-0206] Best clustering solution was found from max clustering size of 10 and max clustering diameter of 100.
-[INFO CTS-0019]  Total number of sinks after clustering: 218.
-[INFO CTS-0024]  Normalized sink region: [(1.0261, 1.35777), (33.2612, 33.6985)].
-[INFO CTS-0025]     Width:  32.2351.
-[INFO CTS-0026]     Height: 32.3408.
- Level 1
-    Direction: Vertical
-    Sinks per sub-region: 109
-    Sub-region size: 32.2351 X 16.1704
-[INFO CTS-0034]     Segment length (rounded): 8.
- Level 2
-    Direction: Horizontal
-    Sinks per sub-region: 55
-    Sub-region size: 16.1176 X 16.1704
-[INFO CTS-0034]     Segment length (rounded): 8.
- Level 3
-    Direction: Vertical
-    Sinks per sub-region: 28
-    Sub-region size: 16.1176 X 8.0852
-[INFO CTS-0034]     Segment length (rounded): 4.
- Level 4
-    Direction: Horizontal
-    Sinks per sub-region: 14
-    Sub-region size: 8.0588 X 8.0852
-[INFO CTS-0034]     Segment length (rounded): 4.
-[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2505.716 um) and max number of sinks is 15.
-[INFO CTS-0035]  Number of sinks covered: 218.
-[INFO CTS-0018]     Created 235 clock buffers.
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
-[INFO CTS-0015]     Created 235 clock nets.
-[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 4:2, 5:11, 6:21, 7:68, 8:76, 9:37, 10:6, 12:1, 14:5, 15:1, 16:2, 17:2, 19:1..
-[INFO CTS-0017]     Max level of the clock tree: 4.
-[INFO CTS-0098] Clock net "clk"
-[INFO CTS-0099]  Sinks 1832
-[INFO CTS-0100]  Leaf buffers 218
-[INFO CTS-0101]  Average sink wire length 633.20 um
-[INFO CTS-0102]  Path depth 2 - 3
-[INFO CTS-0207]  Dummy loads inserted 199
-[INFO CTS-0500] Runtime: 5.75s
-[INFO DPL-0006] Core area: 207696.70 um^2
-[INFO DPL-0007] Movable instances area: 105487.42 um^2
-[INFO DPL-0008] Fixed instances area within core: 5054.85 um^2
-[INFO DPL-0009] Utilization: 53.2%
+[WARNING CTS-0083] No clock nets have been found.
+[INFO CTS-0008] TritonCTS found 0 clock nets.
+[WARNING CTS-0082] No valid clock nets in the design.
+[INFO CTS-0500] Runtime: 5.88s
+[WARNING STA-0450] virtual clock core_clock can not be propagated.
+[INFO DPL-0006] Core area: 237850.62 um^2
+[INFO DPL-0007] Movable instances area: 115513.29 um^2
+[INFO DPL-0008] Fixed instances area within core: 5754.27 um^2
+[INFO DPL-0009] Utilization: 51.0%
 [INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
 [INFO DPL-1102] Legalizing using negotiation legalizer.
 [INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
@@ -71,58 +27,46 @@ Components of this program may be licensed under more restrictive licenses which
 	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
 [INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
 [INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
-[INFO DPL-0393]   height 1 row(s): 14617 cells
-          |      Total |  Illegal |  Illegal
-Iteration | Violations |    Cells |    Sites
----------------------------------------------
-        0 |        124 |        18 |       106
-        1 |         29 |         3 |        26
-        2 |          0 |         0 |         0
-Negotiation phase 1 converged at iteration 2.
-[INFO DPL-0500] Runtime: 0.10s
-Placement Analysis
----------------------------------
-total displacement       2886.9 u
-average displacement        0.2 u
-max displacement           17.3 u
-original HPWL          401433.8 u
-legalized HPWL         402410.2 u
-delta HPWL                    0 %
-
-[INFO RSZ-0033] No hold violations found.
-[INFO RSZ-0506] Runtime: 0.41s
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
-[INFO RSZ-0098] No setup violations found
-[INFO RSZ-0505] Runtime: 0.06s
-[INFO DPL-0006] Core area: 207696.70 um^2
-[INFO DPL-0007] Movable instances area: 105487.42 um^2
-[INFO DPL-0008] Fixed instances area within core: 5054.85 um^2
-[INFO DPL-0009] Utilization: 53.2%
-[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
-[INFO DPL-1102] Legalizing using negotiation legalizer.
-[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
-	Automatic search window extension enabled.
-	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
-[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
-[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
-[INFO DPL-0393]   height 1 row(s): 14617 cells
-[INFO DPL-0500] Runtime: 0.05s
+[INFO DPL-0393]   height 1 row(s): 16494 cells
+[INFO DPL-0500] Runtime: 0.07s
 Placement Analysis
 ---------------------------------
 total displacement          0.0 u
 average displacement        0.0 u
 max displacement            0.0 u
-original HPWL          402410.2 u
-legalized HPWL         402410.2 u
+original HPWL          456171.4 u
+legalized HPWL         456171.4 u
+delta HPWL                    0 %
+
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.51s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.09s
+[INFO DPL-0006] Core area: 237850.62 um^2
+[INFO DPL-0007] Movable instances area: 115513.29 um^2
+[INFO DPL-0008] Fixed instances area within core: 5754.27 um^2
+[INFO DPL-0009] Utilization: 51.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 16494 cells
+[INFO DPL-0500] Runtime: 0.27s
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          456171.4 u
+legalized HPWL         456171.4 u
 delta HPWL                    0 %
 
 Clock core_clock
-   1.01 source latency _17465_/CLK ^
-  -0.95 target latency _18529_/CLK ^
-   0.25 clock uncertainty
-   0.00 CRPR
---------------
-   0.31 setup skew
+No launch/capture paths found.
 
 wns max 0.00
 tns max 0.00

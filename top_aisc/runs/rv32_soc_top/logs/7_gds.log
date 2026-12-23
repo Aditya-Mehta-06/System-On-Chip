@@ -1,0 +1,20 @@
+Warning: Reading layer map file /home/aditya-mehta/System_on_Chip_SoC/top_aisc/scripts/sky130hd.map, line 6: purpose OBS ignored for layer li1
+Warning: Reading layer map file /home/aditya-mehta/System_on_Chip_SoC/top_aisc/scripts/sky130hd.map, line 11: purpose OBS ignored for layer met1
+Warning: Reading layer map file /home/aditya-mehta/System_on_Chip_SoC/top_aisc/scripts/sky130hd.map, line 16: purpose OBS ignored for layer met2
+Warning: Reading layer map file /home/aditya-mehta/System_on_Chip_SoC/top_aisc/scripts/sky130hd.map, line 21: purpose OBS ignored for layer met3
+Warning: Reading layer map file /home/aditya-mehta/System_on_Chip_SoC/top_aisc/scripts/sky130hd.map, line 26: purpose OBS ignored for layer met4
+Warning: Reading layer map file /home/aditya-mehta/System_on_Chip_SoC/top_aisc/scripts/sky130hd.map, line 31: purpose OBS ignored for layer met5
+Warning: No mapping for layer 'li1', purpose 'LEFPIN' - layer is ignored
+Warning: No mapping for layer 'li1', purpose 'LEFLABEL' - layer is ignored
+Warning: No mapping for layer 'met1', purpose 'LEFPIN' - layer is ignored
+Warning: No mapping for layer 'met1', purpose 'LEFLABEL' - layer is ignored
+Warning: No mapping for layer 'met5', purpose 'LABEL' - layer is ignored
+Warning: No mapping for layer 'met3', purpose 'LABEL' - layer is ignored
+Warning: No mapping for layer 'met4', purpose 'VIA' - layer is ignored
+Warning: No mapping for layer 'met5', purpose 'VIA' - layer is ignored
+Warning: No mapping for layer 'met3', purpose 'VIA' - layer is ignored
+Warning: No mapping for layer 'met2', purpose 'VIA' - layer is ignored
+Warning: No mapping for layer 'met1', purpose 'VIA' - layer is ignored
+Warning: No mapping for layer 'li1', purpose 'VIA' - layer is ignored
+Wrote GDSII successfully: /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/rv32_soc_top.gds
+-rw-rw-r-- 1 aditya-mehta aditya-mehta 29M Dec 22 00:55 /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/rv32_soc_top.gds

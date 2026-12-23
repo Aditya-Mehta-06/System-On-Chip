@@ -1,4 +1,5 @@
 module jump_branch_addr_riscv
+import cpu_pkg_riscv::*;
 (
     jump_branch_addr_inf.jump_branch_addr_mp bus
 

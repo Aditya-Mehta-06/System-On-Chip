@@ -1,0 +1,9 @@
+`verilator_config
+
+// Packed-struct false loops in interface wrappers
+lint_off -rule UNOPTFLAT -file "*slave_interface.sv"
+lint_off -rule UNOPTFLAT -file "*axi_interface.sv"
+lint_off -rule UNOPTFLAT -file "*cpu_interface_riscv.sv"
+
+// Unconnected S2 slave port (remove once APB bridge is attached)
+lint_off -rule UNUSEDSIGNAL -file "*axi_interface.sv"

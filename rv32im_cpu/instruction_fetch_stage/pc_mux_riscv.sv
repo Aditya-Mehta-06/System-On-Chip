@@ -15,7 +15,6 @@ import cpu_pkg_riscv::*;
     begin
         bus.out.next_pc = bus.in.pc4;
 
-        bus.flush = branch_detect | bus.in.jump;
 
         if (bus.in.flush_csr)
         begin
