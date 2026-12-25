@@ -4,7 +4,7 @@ This program is licensed under the BSD-3 license. See the LICENSE file for detai
 Components of this program may be licensed under more restrictive licenses which must be honored.
 Running FF corner STA for rv32_soc_top using: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130_fd_sc_hd__ff_n40C_1v95.lib
 ================ CORNER SIGNOFF (rv32_soc_top): FF ================
-worst slack max 10.17
-worst slack min 0.03
+worst slack max 10.15
+worst slack min 0.02
 wns max 0.00
 tns max 0.00

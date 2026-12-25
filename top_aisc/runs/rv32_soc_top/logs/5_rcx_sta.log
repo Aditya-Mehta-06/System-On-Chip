@@ -8,36 +8,36 @@ Using RCX Rules: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd.rcx_rule
 [WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
 [INFO RCX-0435] Reading extraction model file /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd.rcx_rules ...
 [INFO RCX-0436] RC segment generation rv32_soc_top (max_merge_res 50.0) ...
-[INFO RCX-0040] Final 99415 rc segments
+[INFO RCX-0040] Final 99006 rc segments
 [INFO RCX-0439] Coupling Cap extraction rv32_soc_top ...
 [INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
-[INFO RCX-0442] 54% of 216187 wires extracted
-[INFO RCX-0442] 100% of 216187 wires extracted
-[INFO RCX-0045] Extract 20694 nets, 120077 rsegs, 120077 caps, 252147 ccs
-[INFO RCX-0443] 20694 nets finished
-Design area 229147 um^2 48% utilization.
+[INFO RCX-0442] 54% of 213996 wires extracted
+[INFO RCX-0442] 100% of 213996 wires extracted
+[INFO RCX-0045] Extract 20706 nets, 119680 rsegs, 119680 caps, 249024 ccs
+[INFO RCX-0443] 20706 nets finished
+Design area 229132 um^2 47% utilization.
 ================ POST-ROUTE TT SIGNOFF SUMMARY (rv32_soc_top) ================
-worst slack max 4.15
-worst slack min 0.17
+worst slack max 4.12
+worst slack min 0.16
 wns max 0.00
 tns max 0.00
 Clock core_clock
-   1.39 source latency _31407_/CLK ^
-  -1.22 target latency _30364_/CLK ^
+   1.37 source latency _31407_/CLK ^
+  -1.21 target latency _30364_/CLK ^
    0.25 clock uncertainty
    0.00 CRPR
 --------------
-   0.42 setup skew
+   0.41 setup skew
 
-Design area 229147 um^2 48% utilization.
+Design area 229132 um^2 47% utilization.
 Group                  Internal  Switching    Leakage      Total
                           Power      Power      Power      Power (Watts)
 ----------------------------------------------------------------
-Sequential             9.12e-03   1.88e-05   4.04e-08   9.14e-03  53.1%
-Combinational          2.70e-04   8.89e-04   3.24e-08   1.16e-03   6.7%
+Sequential             9.12e-03   1.89e-05   4.04e-08   9.14e-03  53.1%
+Combinational          2.71e-04   8.90e-04   3.25e-08   1.16e-03   6.7%
 Clock                  3.36e-03   3.56e-03   7.45e-09   6.92e-03  40.2%
 Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 ----------------------------------------------------------------
-Total                  1.28e-02   4.46e-03   8.03e-08   1.72e-02 100.0%
+Total                  1.28e-02   4.47e-03   8.04e-08   1.72e-02 100.0%
                           74.1%      25.9%       0.0%

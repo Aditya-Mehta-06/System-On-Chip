@@ -16265,6 +16265,18 @@ module rv32_soc_top (clk_i,
  wire net4481;
  wire net4482;
  wire net4483;
+ wire net4484;
+ wire net4485;
+ wire net4486;
+ wire net4487;
+ wire net4488;
+ wire net4489;
+ wire net4490;
+ wire net4491;
+ wire net4492;
+ wire net4493;
+ wire net4494;
+ wire net4495;
  wire [265:0] \axi_if.in ;
  wire [39:0] \u_axi_interconnect.err_slave_if.out ;
  wire [1:0] \u_axi_interconnect.u_read_path.active_master_reg ;
@@ -18023,7 +18035,7 @@ module rv32_soc_top (clk_i,
     .A2(net4136),
     .B1(net4134),
     .B2(\u_cpu.u_csr_reg.mtvec [12]),
-    .C1(_10799_),
+    .C1(net4488),
     .X(_10801_));
  sky130_fd_sc_hd__a222oi_1 _14425_ (.A1(\u_cpu.mem_wb_if.out [108]),
     .A2(net4244),
@@ -18063,7 +18075,7 @@ module rv32_soc_top (clk_i,
     .A2(net4134),
     .B1(_10807_),
     .B2(ext_irq_i),
-    .C1(_10799_),
+    .C1(net4488),
     .X(_10808_));
  sky130_fd_sc_hd__nor3_1 _14433_ (.A(\u_cpu.csr_if.in [85]),
     .B(_10684_),
@@ -18189,7 +18201,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__clkinv_1 _14459_ (.A(_10830_),
     .Y(_10831_));
  sky130_fd_sc_hd__a221oi_1 _14460_ (.A1(\u_cpu.u_csr_reg.mstatus [7]),
-    .A2(_10799_),
+    .A2(net4488),
     .B1(_10807_),
     .B2(timer_irq_i),
     .C1(_10831_),
@@ -18296,7 +18308,7 @@ module rv32_soc_top (clk_i,
     .A2(net4136),
     .B1(net4134),
     .B2(\u_cpu.u_csr_reg.mtvec [3]),
-    .C1(_10799_),
+    .C1(net4488),
     .C2(\u_cpu.u_csr_reg.mstatus [3]),
     .Y(_10849_));
  sky130_fd_sc_hd__a222oi_1 _14482_ (.A1(\u_cpu.u_csr_reg.mcause [3]),
@@ -18421,7 +18433,7 @@ module rv32_soc_top (clk_i,
     .Y(_10873_));
  sky130_fd_sc_hd__a21oi_1 _14510_ (.A1(_10871_),
     .A2(_10873_),
-    .B1(_10868_),
+    .B1(net4487),
     .Y(net2619));
  sky130_fd_sc_hd__nand2_1 _14511_ (.A(\axi_if.in [152]),
     .B(net4237),
@@ -18433,7 +18445,7 @@ module rv32_soc_top (clk_i,
     .Y(_10875_));
  sky130_fd_sc_hd__a21oi_1 _14513_ (.A1(_10874_),
     .A2(_10875_),
-    .B1(_10868_),
+    .B1(net4487),
     .Y(net2618));
  sky130_fd_sc_hd__nand2_1 _14514_ (.A(m0_araddr_i[28]),
     .B(net4234),
@@ -18445,7 +18457,7 @@ module rv32_soc_top (clk_i,
     .Y(_10877_));
  sky130_fd_sc_hd__a21oi_1 _14516_ (.A1(_10876_),
     .A2(_10877_),
-    .B1(_10868_),
+    .B1(net4487),
     .Y(net2617));
  sky130_fd_sc_hd__nand2_1 _14517_ (.A(\axi_if.in [261]),
     .B(net4232),
@@ -18529,7 +18541,7 @@ module rv32_soc_top (clk_i,
     .Y(_10891_));
  sky130_fd_sc_hd__a21oi_1 _14537_ (.A1(_10890_),
     .A2(_10891_),
-    .B1(_10868_),
+    .B1(net4487),
     .Y(net2610));
  sky130_fd_sc_hd__nand2_1 _14538_ (.A(\axi_if.in [254]),
     .B(net4232),
@@ -18676,7 +18688,7 @@ module rv32_soc_top (clk_i,
     .Y(_10916_));
  sky130_fd_sc_hd__a21oi_1 _14574_ (.A1(_10914_),
     .A2(_10915_),
-    .B1(_10868_),
+    .B1(net4487),
     .Y(net2600));
  sky130_fd_sc_hd__a22o_1 _14575_ (.A1(m0_araddr_i[8]),
     .A2(net4236),
@@ -18687,7 +18699,7 @@ module rv32_soc_top (clk_i,
     .A2(net4238),
     .B1(_10917_),
     .Y(_10918_));
- sky130_fd_sc_hd__nor2_1 _14577_ (.A(_10868_),
+ sky130_fd_sc_hd__nor2_1 _14577_ (.A(net4487),
     .B(_10918_),
     .Y(s2_araddr_o[8]));
  sky130_fd_sc_hd__nand2_1 _14578_ (.A(\axi_if.in [241]),
@@ -19231,7 +19243,7 @@ module rv32_soc_top (clk_i,
     .B1(_11015_),
     .Y(_11017_));
  sky130_fd_sc_hd__nor2_1 _14721_ (.A(net4174),
-    .B(net4480),
+    .B(net4486),
     .Y(m0_rresp_o[0]));
  sky130_fd_sc_hd__nand3_1 _14722_ (.A(\u_axi_interconnect.u_read_path.active_slave_reg [1]),
     .B(\u_axi_interconnect.err_slave_if.out [39]),
@@ -19445,14 +19457,14 @@ module rv32_soc_top (clk_i,
     .S(net4392),
     .Y(_11052_));
  sky130_fd_sc_hd__nor2_1 _14782_ (.A(net4005),
-    .B(_11052_),
+    .B(net4493),
     .Y(net2423));
  sky130_fd_sc_hd__mux2i_1 _14783_ (.A0(m0_awaddr_i[5]),
     .A1(\axi_if.in [202]),
     .S(net4392),
     .Y(_11053_));
  sky130_fd_sc_hd__nor2_1 _14784_ (.A(net4005),
-    .B(_11053_),
+    .B(net4492),
     .Y(net2422));
  sky130_fd_sc_hd__mux2i_1 _14785_ (.A0(m0_awaddr_i[4]),
     .A1(\axi_if.in [201]),
@@ -19483,7 +19495,7 @@ module rv32_soc_top (clk_i,
     .B(net4391),
     .C_N(m0_awaddr_i[0]),
     .Y(net3956));
- sky130_fd_sc_hd__nor3b_2 _14793_ (.A(_11027_),
+ sky130_fd_sc_hd__nor3b_4 _14793_ (.A(_11027_),
     .B(net4391),
     .C_N(m0_awprot_i[2]),
     .Y(net1011));
@@ -19540,7 +19552,7 @@ module rv32_soc_top (clk_i,
     .S(net4393),
     .Y(_11065_));
  sky130_fd_sc_hd__nor2_1 _14809_ (.A(net4004),
-    .B(net4479),
+    .B(net4485),
     .Y(s2_wdata_o[28]));
  sky130_fd_sc_hd__mux2i_2 _14810_ (.A0(m0_wdata_i[27]),
     .A1(\axi_if.in [188]),
@@ -19624,14 +19636,14 @@ module rv32_soc_top (clk_i,
     .S(\u_axi_interconnect.u_write_path.active_master_reg [0]),
     .Y(_11077_));
  sky130_fd_sc_hd__nor2_1 _14833_ (.A(net4003),
-    .B(_11077_),
+    .B(net4495),
     .Y(s2_wdata_o[16]));
  sky130_fd_sc_hd__mux2i_2 _14834_ (.A0(m0_wdata_i[15]),
     .A1(\axi_if.in [176]),
     .S(net4395),
     .Y(_11078_));
  sky130_fd_sc_hd__nor2_1 _14835_ (.A(net4003),
-    .B(net4482),
+    .B(net4491),
     .Y(s2_wdata_o[15]));
  sky130_fd_sc_hd__mux2i_1 _14836_ (.A0(m0_wdata_i[14]),
     .A1(\axi_if.in [175]),
@@ -19645,7 +19657,7 @@ module rv32_soc_top (clk_i,
     .S(net4395),
     .Y(_11080_));
  sky130_fd_sc_hd__nor2_1 _14839_ (.A(_11061_),
-    .B(net4481),
+    .B(net4490),
     .Y(net3953));
  sky130_fd_sc_hd__mux2i_1 _14840_ (.A0(m0_wdata_i[12]),
     .A1(\axi_if.in [173]),
@@ -19673,7 +19685,7 @@ module rv32_soc_top (clk_i,
     .S(net4394),
     .Y(_11084_));
  sky130_fd_sc_hd__nor2_1 _14847_ (.A(net4003),
-    .B(net4478),
+    .B(net4484),
     .Y(s2_wdata_o[9]));
  sky130_fd_sc_hd__mux2i_1 _14848_ (.A0(m0_wdata_i[8]),
     .A1(\axi_if.in [169]),
@@ -19866,7 +19878,7 @@ module rv32_soc_top (clk_i,
     .B(\u_sram.w_data_reg [28]),
     .Y(_11119_));
  sky130_fd_sc_hd__or3_1 _14902_ (.A(net4170),
-    .B(net4479),
+    .B(net4485),
     .C(_11108_),
     .X(_11120_));
  sky130_fd_sc_hd__o21ai_1 _14903_ (.A1(net4265),
@@ -19968,7 +19980,7 @@ module rv32_soc_top (clk_i,
     .B(\u_sram.w_data_reg [16]),
     .Y(_11133_));
  sky130_fd_sc_hd__or3_1 _14928_ (.A(net4170),
-    .B(_11077_),
+    .B(net4495),
     .C(_11108_),
     .X(_11134_));
  sky130_fd_sc_hd__o21ai_1 _14929_ (.A1(net4261),
@@ -19979,7 +19991,7 @@ module rv32_soc_top (clk_i,
     .B(\u_sram.w_data_reg [15]),
     .Y(_11135_));
  sky130_fd_sc_hd__or3_1 _14931_ (.A(net4170),
-    .B(net4482),
+    .B(net4491),
     .C(_11108_),
     .X(_11136_));
  sky130_fd_sc_hd__o21ai_1 _14932_ (.A1(net4264),
@@ -19998,7 +20010,7 @@ module rv32_soc_top (clk_i,
     .B(\u_sram.w_data_reg [13]),
     .Y(_11138_));
  sky130_fd_sc_hd__o31ai_2 _14936_ (.A1(net4263),
-    .A2(net4481),
+    .A2(net4490),
     .A3(net4001),
     .B1(_11138_),
     .Y(\u_sram.eff_wdata [13]));
@@ -20030,7 +20042,7 @@ module rv32_soc_top (clk_i,
     .B(\u_sram.w_data_reg [9]),
     .Y(_11142_));
  sky130_fd_sc_hd__or3_1 _14944_ (.A(net4170),
-    .B(net4478),
+    .B(net4484),
     .C(_11108_),
     .X(_11143_));
  sky130_fd_sc_hd__o21ai_1 _14945_ (.A1(net4264),
@@ -20177,11 +20189,11 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nand2_1 _14983_ (.A(net4260),
     .B(\u_sram.aw_addr_reg [4]),
     .Y(_11172_));
- sky130_fd_sc_hd__nor2_1 _14984_ (.A(_11052_),
+ sky130_fd_sc_hd__nor2_1 _14984_ (.A(net4493),
     .B(_11160_),
     .Y(_11173_));
  sky130_fd_sc_hd__o31ai_1 _14985_ (.A1(net4260),
-    .A2(_11052_),
+    .A2(net4493),
     .A3(_11160_),
     .B1(_11172_),
     .Y(_11174_));
@@ -20202,16 +20214,16 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nand2_1 _14990_ (.A(net4260),
     .B(\u_sram.aw_addr_reg [3]),
     .Y(_11179_));
- sky130_fd_sc_hd__nor2_1 _14991_ (.A(_11053_),
+ sky130_fd_sc_hd__nor2_1 _14991_ (.A(net4492),
     .B(_11160_),
     .Y(_11180_));
  sky130_fd_sc_hd__o31a_1 _14992_ (.A1(net4260),
-    .A2(_11053_),
+    .A2(net4492),
     .A3(_11160_),
     .B1(_11179_),
     .X(_11181_));
  sky130_fd_sc_hd__o31ai_1 _14993_ (.A1(net4260),
-    .A2(_11053_),
+    .A2(net4492),
     .A3(_11160_),
     .B1(_11179_),
     .Y(_11182_));
@@ -22163,7 +22175,7 @@ module rv32_soc_top (clk_i,
     .D_N(\u_cpu.dmem_rdata [7]),
     .Y(_11553_));
  sky130_fd_sc_hd__a21o_1 _15598_ (.A1(\u_cpu.dmem_rdata [15]),
-    .A2(_11551_),
+    .A2(net4489),
     .B1(net4165),
     .X(_11554_));
  sky130_fd_sc_hd__nor2b_1 _15599_ (.A(\u_cpu.ex_mem_if.out [27]),
@@ -23175,7 +23187,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__a211o_1 _15860_ (.A1(\u_cpu.ex_mem_if.out [29]),
     .A2(_11815_),
     .B1(_11556_),
-    .C1(_11551_),
+    .C1(net4489),
     .X(_11816_));
  sky130_fd_sc_hd__a21oi_1 _15861_ (.A1(\u_cpu.dmem_rdata [15]),
     .A2(_11816_),
@@ -23279,7 +23291,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nor2_2 _15887_ (.A(_11840_),
     .B(_11842_),
     .Y(_11843_));
- sky130_fd_sc_hd__clkinv_1 _15888_ (.A(_11843_),
+ sky130_fd_sc_hd__clkinv_1 _15888_ (.A(net4478),
     .Y(_11844_));
  sky130_fd_sc_hd__o21ai_1 _15889_ (.A1(_11461_),
     .A2(_11464_),
@@ -23332,7 +23344,7 @@ module rv32_soc_top (clk_i,
     .A2(net3382),
     .B1(net3818),
     .Y(_11857_));
- sky130_fd_sc_hd__o22a_1 _15902_ (.A1(net3817),
+ sky130_fd_sc_hd__o22a_2 _15902_ (.A1(net3817),
     .A2(net3245),
     .B1(_11856_),
     .B2(_11857_),
@@ -23341,7 +23353,7 @@ module rv32_soc_top (clk_i,
     .B(_11858_),
     .Y(_11859_));
  sky130_fd_sc_hd__xor2_2 _15904_ (.A(net3235),
-    .B(_11843_),
+    .B(net4478),
     .X(_11860_));
  sky130_fd_sc_hd__or4_1 _15905_ (.A(_11828_),
     .B(_11829_),
@@ -24521,7 +24533,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nand2_1 _16205_ (.A(\u_cpu.if_id_if.out [66]),
     .B(\u_cpu.if_id_if.out [67]),
     .Y(_12161_));
- sky130_fd_sc_hd__nor4bb_1 _16206_ (.A(\u_cpu.if_id_if.out [68]),
+ sky130_fd_sc_hd__nor4bb_2 _16206_ (.A(\u_cpu.if_id_if.out [68]),
     .B(\u_cpu.if_id_if.out [69]),
     .C_N(\u_cpu.if_id_if.out [66]),
     .D_N(\u_cpu.if_id_if.out [67]),
@@ -24841,7 +24853,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nor2_2 _16294_ (.A(_11283_),
     .B(_12237_),
     .Y(_00009_));
- sky130_fd_sc_hd__nor2_2 _16295_ (.A(_12231_),
+ sky130_fd_sc_hd__nor2_4 _16295_ (.A(_12231_),
     .B(_12237_),
     .Y(_00008_));
  sky130_fd_sc_hd__nor2_2 _16296_ (.A(_12232_),
@@ -24898,7 +24910,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nor2_2 _16313_ (.A(_12232_),
     .B(_12242_),
     .Y(_00030_));
- sky130_fd_sc_hd__nor2_1 _16314_ (.A(_11284_),
+ sky130_fd_sc_hd__nor2_2 _16314_ (.A(_11284_),
     .B(_12242_),
     .Y(_00029_));
  sky130_fd_sc_hd__nor2_1 _16315_ (.A(net3361),
@@ -24913,7 +24925,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nor2_1 _16318_ (.A(_12231_),
     .B(_12243_),
     .Y(_00027_));
- sky130_fd_sc_hd__nor2_1 _16319_ (.A(_12232_),
+ sky130_fd_sc_hd__nor2_2 _16319_ (.A(_12232_),
     .B(_12243_),
     .Y(_00026_));
  sky130_fd_sc_hd__nor2_1 _16320_ (.A(_11207_),
@@ -25433,7 +25445,7 @@ module rv32_soc_top (clk_i,
     .B(\u_cpu.alusrc_mux_if.in [15]),
     .Y(_12374_));
  sky130_fd_sc_hd__o21ai_1 _16478_ (.A1(net4366),
-    .A2(_11843_),
+    .A2(net4478),
     .B1(_12374_),
     .Y(_12375_));
  sky130_fd_sc_hd__nor2_1 _16479_ (.A(net3235),
@@ -29735,7 +29747,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__and2_1 _17587_ (.A(net4272),
     .B(net3990),
     .X(_13484_));
- sky130_fd_sc_hd__nand2_1 _17588_ (.A(\u_cpu.id_ex_if.in [3]),
+ sky130_fd_sc_hd__nand2_2 _17588_ (.A(\u_cpu.id_ex_if.in [3]),
     .B(net3990),
     .Y(_13485_));
  sky130_fd_sc_hd__nand2b_1 _17589_ (.A_N(\u_cpu.ex_mem_if.in [34]),
@@ -42606,14 +42618,14 @@ module rv32_soc_top (clk_i,
     .Y(_03850_));
  sky130_fd_sc_hd__nand3_1 _20650_ (.A(_10930_),
     .B(_03842_),
-    .C(net4477),
+    .C(net4483),
     .Y(_03851_));
  sky130_fd_sc_hd__nor3_1 _20651_ (.A(_03841_),
     .B(_03845_),
     .C(_03851_),
     .Y(_03852_));
  sky130_fd_sc_hd__nor2_1 _20652_ (.A(_03843_),
-    .B(net4477),
+    .B(net4483),
     .Y(_03853_));
  sky130_fd_sc_hd__o21ai_1 _20653_ (.A1(net4125),
     .A2(_03849_),
@@ -42637,7 +42649,7 @@ module rv32_soc_top (clk_i,
     .B(_03853_),
     .Y(_03859_));
  sky130_fd_sc_hd__o21ai_1 _20659_ (.A1(_03843_),
-    .A2(net4477),
+    .A2(net4483),
     .B1(net3423),
     .Y(_03860_));
  sky130_fd_sc_hd__a211oi_1 _20660_ (.A1(\axi_if.in [110]),
@@ -43206,7 +43218,7 @@ module rv32_soc_top (clk_i,
     .C(_03956_),
     .Y(_03988_));
  sky130_fd_sc_hd__nor3_1 _20815_ (.A(net3231),
-    .B(_11843_),
+    .B(net4478),
     .C(_03988_),
     .Y(_03989_));
  sky130_fd_sc_hd__and4_1 _20816_ (.A(net3221),
@@ -43258,7 +43270,7 @@ module rv32_soc_top (clk_i,
     .B(net3251),
     .C(_04000_),
     .Y(_04001_));
- sky130_fd_sc_hd__nor3_1 _20828_ (.A(_11843_),
+ sky130_fd_sc_hd__nor3_1 _20828_ (.A(net4478),
     .B(_11916_),
     .C(_04001_),
     .Y(_04002_));
@@ -44299,7 +44311,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nand2_1 _21110_ (.A(net3166),
     .B(_03940_),
     .Y(_04268_));
- sky130_fd_sc_hd__nand3_1 _21111_ (.A(_11843_),
+ sky130_fd_sc_hd__nand3_1 _21111_ (.A(net4478),
     .B(net3166),
     .C(_03940_),
     .Y(_04269_));
@@ -44313,7 +44325,7 @@ module rv32_soc_top (clk_i,
     .A2(net3133),
     .B1(net4157),
     .Y(_04272_));
- sky130_fd_sc_hd__o21ai_1 _21115_ (.A1(_11843_),
+ sky130_fd_sc_hd__o21ai_1 _21115_ (.A1(net4478),
     .A2(_12138_),
     .B1(_04272_),
     .Y(_04273_));
@@ -46272,7 +46284,7 @@ module rv32_soc_top (clk_i,
     .B1(net4145),
     .Y(_04749_));
  sky130_fd_sc_hd__a21oi_1 _21623_ (.A1(net4359),
-    .A2(_11843_),
+    .A2(net4478),
     .B1(_04749_),
     .Y(_04750_));
  sky130_fd_sc_hd__o21ai_1 _21624_ (.A1(\u_cpu.u_mdu.pdt_rem [14]),
@@ -47632,7 +47644,7 @@ module rv32_soc_top (clk_i,
     .B1(_05065_),
     .C1(net4451),
     .X(_00527_));
- sky130_fd_sc_hd__o21ai_1 _21973_ (.A1(net4481),
+ sky130_fd_sc_hd__o21ai_1 _21973_ (.A1(net4490),
     .A2(net4002),
     .B1(net3418),
     .Y(_05066_));
@@ -51396,7 +51408,7 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__nor2_1 _22926_ (.A(net4037),
     .B(net3966),
     .Y(_05915_));
- sky130_fd_sc_hd__nor2_1 _22927_ (.A(\u_cpu.u_dbus_to_axi.addr_lo_reg [1]),
+ sky130_fd_sc_hd__nor2_2 _22927_ (.A(\u_cpu.u_dbus_to_axi.addr_lo_reg [1]),
     .B(_05913_),
     .Y(_05916_));
  sky130_fd_sc_hd__or3_1 _22928_ (.A(\u_cpu.u_dbus_to_axi.addr_lo_reg [1]),
@@ -61897,7 +61909,7 @@ module rv32_soc_top (clk_i,
     .Y(_08201_));
  sky130_fd_sc_hd__nor3_1 _25430_ (.A(m0_awaddr_i[31]),
     .B(m0_awaddr_i[17]),
-    .C(net4483),
+    .C(net4494),
     .Y(_08202_));
  sky130_fd_sc_hd__a21oi_1 _25431_ (.A1(_08201_),
     .A2(_08202_),
@@ -61930,7 +61942,7 @@ module rv32_soc_top (clk_i,
     .C(\axi_if.in [219]),
     .D(\axi_if.in [220]),
     .Y(_08209_));
- sky130_fd_sc_hd__a31oi_1 _25438_ (.A1(net4483),
+ sky130_fd_sc_hd__a31oi_1 _25438_ (.A1(net4494),
     .A2(_08208_),
     .A3(_08209_),
     .B1(_08207_),
@@ -63097,7 +63109,7 @@ module rv32_soc_top (clk_i,
     .Y(_00952_));
  sky130_fd_sc_hd__o21ai_1 _25735_ (.A1(\axi_if.in [211]),
     .A2(\axi_if.in [212]),
-    .B1(net4483),
+    .B1(net4494),
     .Y(_08403_));
  sky130_fd_sc_hd__o21ai_1 _25736_ (.A1(m0_awaddr_i[15]),
     .A2(m0_awaddr_i[14]),
@@ -67986,7 +67998,7 @@ module rv32_soc_top (clk_i,
     .Y(_09461_));
  sky130_fd_sc_hd__o21ai_1 _26909_ (.A1(\axi_if.in [209]),
     .A2(\axi_if.in [210]),
-    .B1(net4483),
+    .B1(net4494),
     .Y(_09462_));
  sky130_fd_sc_hd__o21ai_1 _26910_ (.A1(m0_awaddr_i[13]),
     .A2(m0_awaddr_i[12]),
@@ -71573,7 +71585,7 @@ module rv32_soc_top (clk_i,
     .C1(net3389),
     .Y(_10132_));
  sky130_fd_sc_hd__nor2_1 _27853_ (.A(net2972),
-    .B(_10132_),
+    .B(net4482),
     .Y(_10133_));
  sky130_fd_sc_hd__o21ai_1 _27854_ (.A1(_10130_),
     .A2(_10131_),
@@ -72162,14 +72174,14 @@ module rv32_soc_top (clk_i,
     .B2(net2957),
     .C1(net3130),
     .X(_10250_));
- sky130_fd_sc_hd__a221oi_1 _27991_ (.A1(\u_cpu.u_csr_reg.mepc [11]),
+ sky130_fd_sc_hd__a221oi_2 _27991_ (.A1(\u_cpu.u_csr_reg.mepc [11]),
     .A2(_11305_),
     .B1(net3375),
     .B2(\u_cpu.u_csr_reg.mtvec [11]),
     .C1(net3389),
     .Y(_10251_));
  sky130_fd_sc_hd__nor2_1 _27992_ (.A(net2974),
-    .B(net4476),
+    .B(net4481),
     .Y(_10252_));
  sky130_fd_sc_hd__o21ai_1 _27993_ (.A1(_10249_),
     .A2(_10250_),
@@ -72197,7 +72209,7 @@ module rv32_soc_top (clk_i,
     .Y(_10256_));
  sky130_fd_sc_hd__a211o_1 _27998_ (.A1(net3127),
     .A2(_10255_),
-    .B1(_10256_),
+    .B1(net4480),
     .C1(net2973),
     .X(_10257_));
  sky130_fd_sc_hd__a21oi_1 _27999_ (.A1(_10254_),
@@ -72224,7 +72236,7 @@ module rv32_soc_top (clk_i,
     .Y(_10261_));
  sky130_fd_sc_hd__a211o_1 _28004_ (.A1(_10259_),
     .A2(_10260_),
-    .B1(_10261_),
+    .B1(net4479),
     .C1(net2974),
     .X(_10262_));
  sky130_fd_sc_hd__a21oi_1 _28005_ (.A1(_10258_),
@@ -81972,11 +81984,11 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[22] [16]),
     .CLK(clknet_leaf_153_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30443_ (.D(net3237),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [17]),
     .CLK(clknet_leaf_104_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30444_ (.D(net3239),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [18]),
     .CLK(clknet_leaf_81_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30445_ (.D(net3224),
@@ -81988,15 +82000,15 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[22] [20]),
     .CLK(clknet_leaf_167_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30447_ (.D(net3226),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [21]),
     .CLK(clknet_leaf_101_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30448_ (.D(net3228),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [22]),
     .CLK(clknet_leaf_81_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30449_ (.D(net3217),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [23]),
     .CLK(clknet_leaf_53_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30450_ (.D(net3209),
@@ -82020,11 +82032,11 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[22] [28]),
     .CLK(clknet_leaf_114_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30455_ (.D(net3192),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [29]),
     .CLK(clknet_leaf_94_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30456_ (.D(net3194),
-    .DE(_00013_),
+    .DE(net4477),
     .Q(\u_cpu.u_reg_file.reg_mem[22] [30]),
     .CLK(clknet_leaf_103_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30457_ (.D(net3179),
@@ -82288,23 +82300,23 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[20] [31]),
     .CLK(clknet_leaf_146_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30522_ (.D(net3393),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [0]),
     .CLK(clknet_leaf_227_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30523_ (.D(net3439),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [1]),
     .CLK(clknet_leaf_208_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30524_ (.D(net3442),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [2]),
     .CLK(clknet_leaf_225_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30525_ (.D(net3396),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [3]),
     .CLK(clknet_leaf_185_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30526_ (.D(net3398),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [4]),
     .CLK(clknet_leaf_236_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30527_ (.D(net3401),
@@ -82312,7 +82324,7 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[19] [5]),
     .CLK(clknet_leaf_159_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30528_ (.D(net3371),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [6]),
     .CLK(clknet_leaf_233_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30529_ (.D(net3344),
@@ -82328,7 +82340,7 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[19] [9]),
     .CLK(clknet_leaf_135_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30532_ (.D(net3291),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [10]),
     .CLK(clknet_leaf_167_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30533_ (.D(net3253),
@@ -82336,7 +82348,7 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[19] [11]),
     .CLK(clknet_leaf_238_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30534_ (.D(net3255),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [12]),
     .CLK(clknet_leaf_165_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30535_ (.D(net3257),
@@ -82368,7 +82380,7 @@ module rv32_soc_top (clk_i,
     .Q(\u_cpu.u_reg_file.reg_mem[19] [19]),
     .CLK(clknet_leaf_150_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30542_ (.D(net3214),
-    .DE(_00009_),
+    .DE(net4476),
     .Q(\u_cpu.u_reg_file.reg_mem[19] [20]),
     .CLK(clknet_leaf_166_clk_i));
  sky130_fd_sc_hd__edfxtp_1 _30543_ (.D(net3226),
@@ -89768,6 +89780,8 @@ module rv32_soc_top (clk_i,
  sky130_fd_sc_hd__clkbuf_1 clkload99 (.A(clknet_leaf_536_clk_i));
  sky130_fd_sc_hd__clkdlybuf4s50_1 fanout1456 (.A(rst_ni),
     .X(net1456));
+ sky130_fd_sc_hd__buf_8 load_slew4487 (.A(_10868_),
+    .X(net4487));
  sky130_fd_sc_hd__buf_4 place2177 (.A(net2177),
     .X(s2_awaddr_o[31]));
  sky130_fd_sc_hd__buf_4 place2419 (.A(net2419),
@@ -92340,9 +92354,9 @@ module rv32_soc_top (clk_i,
     .X(net4173));
  sky130_fd_sc_hd__buf_4 place4174 (.A(_10958_),
     .X(net4174));
- sky130_fd_sc_hd__buf_4 place4175 (.A(_10868_),
+ sky130_fd_sc_hd__buf_4 place4175 (.A(net4487),
     .X(net4175));
- sky130_fd_sc_hd__buf_4 place4176 (.A(_10868_),
+ sky130_fd_sc_hd__buf_4 place4176 (.A(net4487),
     .X(net4176));
  sky130_fd_sc_hd__buf_4 place4177 (.A(net4178),
     .X(net4177));
@@ -92956,22 +92970,44 @@ module rv32_soc_top (clk_i,
     .X(s2_bready_o));
  sky130_fd_sc_hd__buf_4 wire4475 (.A(_13511_),
     .X(net4475));
- sky130_fd_sc_hd__buf_4 wire4476 (.A(_10251_),
+ sky130_fd_sc_hd__buf_8 wire4476 (.A(_00009_),
     .X(net4476));
- sky130_fd_sc_hd__buf_16 wire4477 (.A(_03848_),
+ sky130_fd_sc_hd__buf_8 wire4477 (.A(_00013_),
     .X(net4477));
- sky130_fd_sc_hd__buf_6 wire4478 (.A(_11084_),
+ sky130_fd_sc_hd__buf_8 wire4478 (.A(_11843_),
     .X(net4478));
- sky130_fd_sc_hd__buf_6 wire4479 (.A(_11065_),
+ sky130_fd_sc_hd__clkbuf_4 wire4479 (.A(_10261_),
     .X(net4479));
- sky130_fd_sc_hd__buf_8 wire4480 (.A(_11017_),
+ sky130_fd_sc_hd__clkbuf_4 wire4480 (.A(_10256_),
     .X(net4480));
- sky130_fd_sc_hd__buf_6 wire4481 (.A(_11080_),
+ sky130_fd_sc_hd__buf_4 wire4481 (.A(_10251_),
     .X(net4481));
- sky130_fd_sc_hd__buf_6 wire4482 (.A(_11078_),
+ sky130_fd_sc_hd__buf_2 wire4482 (.A(_10132_),
     .X(net4482));
- sky130_fd_sc_hd__buf_8 wire4483 (.A(_08196_),
+ sky130_fd_sc_hd__buf_16 wire4483 (.A(_03848_),
     .X(net4483));
+ sky130_fd_sc_hd__buf_6 wire4484 (.A(_11084_),
+    .X(net4484));
+ sky130_fd_sc_hd__buf_6 wire4485 (.A(_11065_),
+    .X(net4485));
+ sky130_fd_sc_hd__buf_8 wire4486 (.A(_11017_),
+    .X(net4486));
+ sky130_fd_sc_hd__clkbuf_4 wire4488 (.A(_10799_),
+    .X(net4488));
+ sky130_fd_sc_hd__clkbuf_4 wire4489 (.A(_11551_),
+    .X(net4489));
+ sky130_fd_sc_hd__buf_6 wire4490 (.A(_11080_),
+    .X(net4490));
+ sky130_fd_sc_hd__buf_6 wire4491 (.A(_11078_),
+    .X(net4491));
+ sky130_fd_sc_hd__buf_4 wire4492 (.A(_11053_),
+    .X(net4492));
+ sky130_fd_sc_hd__buf_6 wire4493 (.A(_11052_),
+    .X(net4493));
+ sky130_fd_sc_hd__buf_8 wire4494 (.A(_08196_),
+    .X(net4494));
+ sky130_fd_sc_hd__buf_6 wire4495 (.A(_11077_),
+    .X(net4495));
  sky130_fd_sc_hd__buf_8 wire748 (.A(net748),
     .X(m0_awready_o));
 endmodule

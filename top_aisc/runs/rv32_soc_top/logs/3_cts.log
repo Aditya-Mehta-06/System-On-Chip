@@ -69,7 +69,7 @@ Components of this program may be licensed under more restrictive licenses which
 [INFO CTS-0101]  Average sink wire length 899.02 um
 [INFO CTS-0102]  Path depth 3 - 4
 [INFO CTS-0207]  Dummy loads inserted 488
-[INFO CTS-0500] Runtime: 6.05s
+[INFO CTS-0500] Runtime: 5.94s
 [INFO DPL-0006] Core area: 482412.67 um^2
 [INFO DPL-0007] Movable instances area: 217672.52 um^2
 [INFO DPL-0008] Fixed instances area within core: 10591.41 um^2
@@ -88,7 +88,7 @@ Iteration | Violations |    Cells |    Sites
         0 |         76 |        14 |        62
         1 |          0 |         0 |         0
 Negotiation phase 1 converged at iteration 1.
-[INFO DPL-0500] Runtime: 0.18s
+[INFO DPL-0500] Runtime: 0.19s
 Placement Analysis
 ---------------------------------
 total displacement       5888.0 u
@@ -99,10 +99,10 @@ legalized HPWL         796156.7 u
 delta HPWL                    0 %
 
 [INFO RSZ-0033] No hold violations found.
-[INFO RSZ-0506] Runtime: 0.84s
+[INFO RSZ-0506] Runtime: 0.81s
 [INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
 [INFO RSZ-0098] No setup violations found
-[INFO RSZ-0505] Runtime: 0.08s
+[INFO RSZ-0505] Runtime: 0.09s
 [INFO DPL-0006] Core area: 482412.67 um^2
 [INFO DPL-0007] Movable instances area: 217672.52 um^2
 [INFO DPL-0008] Fixed instances area within core: 10591.41 um^2
