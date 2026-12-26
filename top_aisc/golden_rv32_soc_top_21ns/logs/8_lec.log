@@ -1,0 +1,5 @@
+ABC command line: "cec /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/lec_gold.blif /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/lec_gate.blif".
+
+Warning: Constant-0 drivers added to 32 non-driven nets in network "rv32_soc_top":
+u_cpu.alusrc_mux_if.in[33], u_cpu.alusrc_mux_if.in[34], u_cpu.alusrc_mux_if.in[35], u_cpu.alusrc_mux_if.in[36] ...
+Networks are equivalent.  Time =     0.58 sec
