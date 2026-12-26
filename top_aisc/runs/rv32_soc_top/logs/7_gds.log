@@ -13,4 +13,4 @@ Warning: No mapping for layer 'met5', purpose 'LABEL' - layer is ignored
 Warning: No mapping for layer 'met3', purpose 'LABEL' - layer is ignored
 Top-level PIN shapes: 360, port labels written on datatype 5: 311
 Wrote merged GDSII successfully: /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/rv32_soc_top.gds (top=rv32_soc_top)
--rw-rw-r-- 1 aditya-mehta aditya-mehta 29M Dec 25 23:06 /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/rv32_soc_top.gds
+-rw-rw-r-- 1 aditya-mehta aditya-mehta 31M Dec 26 13:15 /home/aditya-mehta/System_on_Chip_SoC/top_aisc/runs/rv32_soc_top/results/rv32_soc_top.gds

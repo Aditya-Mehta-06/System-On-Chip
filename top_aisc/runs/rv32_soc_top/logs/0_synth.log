@@ -5,7 +5,7 @@
  |  Distributed under an ISC-like license, type "license" to see terms        |
  \----------------------------------------------------------------------------/
  Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
-Using Liberty: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib (target 20.0 ns / 20000 ps)
+Using Liberty: /home/aditya-mehta/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib (target 20.0 ns / 20000 ps)
 
 1. Executing SLANG frontend.
 Top level design units:
@@ -4981,7 +4981,7 @@ ABC: UC Berkeley, ABC 1.01 (compiled Sep 10 2026 05:12:07)
 ABC: abc 01> empty
 ABC: abc 01> source <abc-temp-dir>/abc.script
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_11ff8e30.scl 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_a0e42686.scl 
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
 ABC: + &get -n 
@@ -5088,7 +5088,7 @@ Finding unused cells or wires in module \rv32_soc_top..
 Removed 373 unused cells and 25216 unused wires.
 <suppressed ~623 debug messages>
 
-7. Executing Liberty frontend: /home/aditya-mehta/eda/OpenROAD/test/sky130hd/sky130hd_tt.lib
+7. Executing Liberty frontend: /home/aditya-mehta/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
 Imported 428 cell types from liberty file.
 
 8. Executing CHECK pass (checking for obvious problems).
@@ -5191,6 +5191,6 @@ Found and reported 0 problems.
 10. Executing Verilog backend.
 Dumping module `\rv32_soc_top'.
 
-End of script. Logfile hash: dc6929cbb0, time: 8.95s, user: 3.27s, system: 0.12s, MEM: 112.13 MB peak
+End of script. Logfile hash: 2b7eb50d83, time: 9.17s, user: 3.39s, system: 0.09s, MEM: 112.66 MB peak
 Yosys 0.69+10 (git sha1 370a53acf-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
 Time spent: 66% 2x abc (6 sec), 8% 28x opt_clean (0 sec), ...

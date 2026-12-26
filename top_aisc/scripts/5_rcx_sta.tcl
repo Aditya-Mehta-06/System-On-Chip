@@ -20,7 +20,7 @@ read_spef $RES_DIR/${DESIGN}.spef
 write_sdf $RES_DIR/${DESIGN}.sdf
 
 check_setup -verbose > $RPT_DIR/5_check_timing.rpt
-report_checks -path_delay max -group_path_count 10 -fields {slew cap input_pins nets} > $RPT_DIR/5_sta_tt_setup.rpt
+report_checks -path_delay max -group_path_count 10 -fields {slew cap input_pins net} > $RPT_DIR/5_sta_tt_setup.rpt
 report_checks -path_delay min -group_path_count 10 -fields {slew cap input_pins}      > $RPT_DIR/5_sta_tt_hold.rpt
 report_check_types -max_slew -max_capacitance -max_fanout -violators                  > $RPT_DIR/5_sta_tt_drv.rpt
 report_power       > $RPT_DIR/5_power_tt.rpt

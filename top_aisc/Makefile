@@ -149,29 +149,30 @@ lvs: dirs
 	netgen -batch source $(RES_DIR)/lvs.tcl 2>&1 | tee $(LOG_DIR)/8_lvs_netgen.log
 
 lec: dirs
-	@LIB_FUNC=""; \
-	for f in "$(PDK_ROOT)/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" "$(SKY130_DIR)/sky130hd_tt.lib" "$(ORFS_SKY130)/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"; do \
-	  [ -f "$$f" ] && { LIB_FUNC="$$f"; break; }; \
-	done; \
-	test -n "$$LIB_FUNC" || { echo "ERROR: Sky130HD TT liberty not found for LEC"; exit 1; }; \
-	$(YOSYS) -p "read_liberty -ignore_miss_func $$LIB_FUNC; read_liberty -lib -nooverwrite $$LIB_FUNC; \
-	  read_verilog $(RES_DIR)/0_synth.v; hierarchy -check -top $(DESIGN); flatten; proc; opt_expr; opt_clean; \
-	  rename $(DESIGN) gold; design -stash gold_d; \
-	  read_liberty -ignore_miss_func $$LIB_FUNC; read_liberty -lib -nooverwrite $$LIB_FUNC; \
-	  read_verilog $(RES_DIR)/$(DESIGN)_routed.v; hierarchy -check -top $(DESIGN); flatten; proc; opt_expr; opt_clean; \
-	  rename $(DESIGN) gate; \
-	  design -copy-from gold_d -as gold gold; \
-	  equiv_make gold gate equiv; \
-	  delete gold gate; \
-	  equiv_struct -icells; \
-	  equiv_simple -short; \
-	  equiv_induct; \
-	  equiv_status -assert" 2>&1 | tee $(LOG_DIR)/8_lec.log
+	@DESIGN=$(DESIGN) RUN_DIR=$(RUN_DIR) PDK_ROOT=$(PDK_ROOT) YOSYS=$(YOSYS) bash scripts/8_lec.sh
+
 gui_route:
 	openroad -gui scripts/gui_route.tcl
 
 gui_gds:
 	LYP=$(ORFS_SKY130)/sky130hd.lyp; if [ -f "$$LYP" ]; then klayout -l "$$LYP" $(RES_DIR)/$(DESIGN).gds; else klayout $(RES_DIR)/$(DESIGN).gds; fi
+
+.PHONY: report_summary
+report_summary:
+	@echo "=== 1. SYNTH & AREA ($(DESIGN)) ==="
+	@grep -E "Chip area|sequential|Design area" $(RPT_DIR)/0_synth_stat.rpt $(RPT_DIR)/5_final_area.rpt 2>/dev/null || true
+	@echo "=== 2. ROUTE & ANTENNA ==="
+	@grep -E "Number of violations|ANT-000" $(LOG_DIR)/4_route.log $(LOG_DIR)/4b_fix_antennas.log 2>/dev/null || true
+	@echo "=== 3. CONSTRAINTS & DRVs (0 lines = CLEAN) ==="
+	@wc -l $(RPT_DIR)/5_check_timing.rpt $(RPT_DIR)/*_drv.rpt 2>/dev/null || true
+	@echo "=== 4. MULTI-CORNER TIMING (TT / SS / FF) ==="
+	@grep -E "Running |worst slack|wns |tns " $(LOG_DIR)/5_rcx_sta.log $(LOG_DIR)/6a_sta_*.log 2>/dev/null || true
+	@echo "=== 5. IR DROP ==="
+	@grep -E "Net |Worstcase IR drop|Percentage drop|connected" $(LOG_DIR)/6b_ir_drop.log 2>/dev/null || true
+	@echo "=== 6. DRC / LVS / LEC ==="
+	@if [ -f "$(RPT_DIR)/8_drc.lyrdb" ]; then python3 -c "import xml.etree.ElementTree as ET; print('KLayout DRC violations:', len(ET.parse('$(RPT_DIR)/8_drc.lyrdb').getroot().findall('.//item')))"; fi
+	@grep -E "Circuit 1 contains|Final result:" $(RPT_DIR)/8_lvs.rpt 2>/dev/null || true
+	@(grep -E "Networks are equivalent|NOT EQUIVALENT|Equivalence successfully proven|unproven" $(LOG_DIR)/8_lec.log 2>/dev/null || true) | tail -n 3
 
 clean:
 	rm -rf $(RUN_DIR)

@@ -2,7 +2,7 @@ set_thread_count [exec nproc]
 source scripts/common.tcl
 
 read_db $RES_DIR/3_cts.odb
-setup_timing
+setup_timing_mcmm
 if {[llength [all_clocks]] > 0} {
   set_propagated_clock [all_clocks]
 }
@@ -15,9 +15,9 @@ set_global_routing_layer_adjustment met2-met5 0.20
 global_route -congestion_iterations 50 -verbose
 
 estimate_parasitics -global_routing
-repair_design -slew_margin 10 -cap_margin 10
-repair_timing -setup -setup_margin 0.5
-repair_timing -hold -hold_margin 0.05
+repair_design -slew_margin 15 -cap_margin 15
+repair_timing -setup -setup_margin 0.2
+repair_timing -hold -hold_margin 0.15
 detailed_placement
 
 global_route -start_incremental

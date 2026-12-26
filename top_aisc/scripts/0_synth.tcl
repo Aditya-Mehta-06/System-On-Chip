@@ -9,7 +9,10 @@ set clk_period [expr {[info exists ::env(CLK_PERIOD)] && $::env(CLK_PERIOD) ne "
 set clk_ps     [expr {int($clk_period * 1000)}]
 
 set lib ""
+set pdk_root [expr {[info exists ::env(PDK_ROOT)] && $::env(PDK_ROOT) ne "" ? $::env(PDK_ROOT) : "$::env(HOME)/.volare"}]
 foreach cand [list \
+  "$pdk_root/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib" \
+  "$sky130_dir/sky130_fd_sc_hd__ss_100C_1v60.lib" \
   "$sky130_dir/sky130hd_tt.lib" \
   "$sky130_dir/sky130_fd_sc_hd__tt_025C_1v80.lib" \
   "$sky130_fb/sky130_fd_sc_hd__tt_025C_1v80.lib" \

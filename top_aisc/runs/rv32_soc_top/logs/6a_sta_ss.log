@@ -4,7 +4,7 @@ This program is licensed under the BSD-3 license. See the LICENSE file for detai
 Components of this program may be licensed under more restrictive licenses which must be honored.
 Running SS corner STA for rv32_soc_top using: /home/aditya-mehta/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
 ================ CORNER SIGNOFF (rv32_soc_top): SS ================
-worst slack max -12.32
-worst slack min 0.59
-wns max -12.32
-tns max -13359.84
+worst slack max 0.10
+worst slack min 0.82
+wns max 0.00
+tns max 0.00

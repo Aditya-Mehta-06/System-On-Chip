@@ -1,12 +1,12 @@
 source scripts/common.tcl
 
 read_db $RES_DIR/2_place.odb
-setup_timing
+setup_timing_mcmm
 
 if {[llength [all_clocks]] > 0} {
   repair_clock_inverters
 
-  clock_tree_synthesis \
+  clock_tree_synthesis -dont_use_dummy_load \
     -buf_list "sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8" \
     -root_buf sky130_fd_sc_hd__clkbuf_8 \
     -sink_clustering_enable

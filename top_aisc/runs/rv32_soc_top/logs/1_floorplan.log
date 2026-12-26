@@ -29,6 +29,6 @@ Using 2 tracks default min distance between IO pins.
 [INFO TAP-0004] Inserted 510 endcaps.
 [INFO TAP-0005] Inserted 6425 tapcells.
 [INFO PDN-0001] Inserting grid: core_grid
-[INFO PDN-0500] Runtime: 0.13s
+[INFO PDN-0500] Runtime: 0.14s
 Design area 204277 um^2 42% utilization.
 Design area 204277 um^2 42% utilization.

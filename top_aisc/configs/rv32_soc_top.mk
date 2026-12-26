@@ -1,5 +1,5 @@
 CLOCK_PORT    := clk_i
-CLK_PERIOD    := 20.0
+CLK_PERIOD := 21.0
 TOP_FILE      := $(SOC_DIR)/rv32_soc_top.sv
 CORE_UTIL     := 40
 PLACE_DENSITY := 0.55

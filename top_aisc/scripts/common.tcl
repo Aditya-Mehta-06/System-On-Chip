@@ -104,3 +104,34 @@ proc setup_timing {{lib_file ""}} {
   load_sky130_rc
   apply_dont_use
 }
+
+set PDK_ROOT [env_or_default PDK_ROOT "$::env(HOME)/.volare"]
+set PDK_LIB  "$PDK_ROOT/sky130A/libs.ref/sky130_fd_sc_hd/lib"
+
+set LIB_SS [find_first [list \
+  "$PDK_LIB/sky130_fd_sc_hd__ss_100C_1v60.lib" \
+  "$SKY130_DIR/sky130_fd_sc_hd__ss_100C_1v60.lib" \
+  "$SKY130_FB/sky130_fd_sc_hd__ss_100C_1v60.lib" \
+]]
+
+set LIB_FF [find_first [list \
+  "$PDK_LIB/sky130_fd_sc_hd__ff_n40C_1v95.lib" \
+  "$SKY130_DIR/sky130_fd_sc_hd__ff_n40C_1v95.lib" \
+  "$SKY130_FB/sky130_fd_sc_hd__ff_n40C_1v95.lib" \
+]]
+
+proc setup_timing_mcmm {} {
+  global LIB_SS LIB_FF LIB_TT
+  if {$LIB_SS ne "" && $LIB_FF ne ""} {
+    puts "MCMM timing: slow=$LIB_SS  fast=$LIB_FF"
+    define_corners slow fast
+    read_liberty -corner slow $LIB_SS
+    read_liberty -corner fast $LIB_FF
+  } else {
+    puts "WARNING: SS/FF libs missing; falling back to single TT corner."
+    read_liberty $LIB_TT
+  }
+  read_sdc constraints.sdc
+  load_sky130_rc
+  apply_dont_use
+}

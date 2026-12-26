@@ -1,7 +1,7 @@
 source scripts/common.tcl
 
 read_db $RES_DIR/1_floorplan.odb
-setup_timing
+setup_timing_mcmm
 
 set_max_fanout $MAX_FANOUT [current_design]
 

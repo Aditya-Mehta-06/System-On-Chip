@@ -53,7 +53,7 @@ if {[llength [all_clocks]] > 0} {
 }
 read_spef $RES_DIR/${DESIGN}.spef
 
-report_checks -path_delay max -group_path_count 5 -fields {slew cap input_pins nets} > $RPT_DIR/6_sta_${tag}_setup.rpt
+report_checks -path_delay max -group_path_count 5 -fields {slew cap input_pins net} > $RPT_DIR/6_sta_${tag}_setup.rpt
 report_checks -path_delay min -group_path_count 5 -fields {slew cap input_pins}      > $RPT_DIR/6_sta_${tag}_hold.rpt
 report_check_types -max_slew -max_capacitance -max_fanout -violators                 > $RPT_DIR/6_sta_${tag}_drv.rpt
 if {[llength [all_clocks]] > 0} {

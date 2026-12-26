@@ -13,7 +13,7 @@ if {[llength $clk_objs] > 0} {
   create_clock -name core_clock -period $clk_period $clk_objs
   set_clock_uncertainty $clk_unc [get_clocks core_clock]
 
-  set non_clk_inputs [get_ports -quiet -filter "direction == in && name != $clk_port"]
+  set non_clk_inputs [lsearch -inline -all -not -exact [all_inputs] [lindex $clk_objs 0]]
   if {[llength $non_clk_inputs] > 0} {
     set_input_delay $io_delay -clock core_clock $non_clk_inputs
     set_driving_cell -lib_cell sky130_fd_sc_hd__buf_2 -pin X $non_clk_inputs
